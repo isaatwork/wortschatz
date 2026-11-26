@@ -1,9 +1,11 @@
 // Offline support: network first (so updates arrive), cached copy when offline.
-const CACHE = 'wortschatz-v1';
-const SHELL = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-512.png'];
+const CACHE = 'wortschatz-v2';
+const SHELL = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-512.png',
+  'course/a1.txt', 'course/a2.txt', 'course/b1.txt', 'course/b2.txt', 'course/c1.txt'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // cache each file on its own so one missing file doesn't break the install
+  e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));

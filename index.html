@@ -203,6 +203,46 @@ textarea.inp{resize:vertical;line-height:1.4}
 .stack-btns{display:flex;flex-direction:column;gap:8px}
 .warn{color:#ffab6b}
 
+/* sentences on cards */
+.ctx{margin-top:18px;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.5;color:#4a443b;max-width:30ch}
+.ctx-en{margin-top:6px;font-size:14px;color:var(--ink2);line-height:1.4}
+mark{background:linear-gradient(transparent 58%,rgba(242,181,68,.55) 58%);color:inherit;padding:0 1px;font-style:normal;font-weight:650}
+.blank{display:inline-block;border-bottom:2.5px solid var(--ink);min-width:3.2em;height:1em;vertical-align:-2px;margin:0 2px}
+.ex mark{font-style:italic}
+.ex-en{margin-top:8px;font-size:14px;color:var(--ink2);line-height:1.4;display:flex;gap:8px;justify-content:center;align-items:center}
+.say{flex:none;border:0;background:rgba(29,27,24,.07);color:var(--ink2);width:30px;height:30px;border-radius:50%;display:inline-grid;place-items:center;padding:0}
+.say svg{width:15px;height:15px}
+
+/* course */
+.lvl-pick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lvl-pick button{border:1px solid var(--line);background:var(--bg2);border-radius:18px;padding:14px 12px;text-align:left;display:flex;flex-direction:column;gap:3px;transition:transform .12s}
+.lvl-pick button:active{transform:scale(.97)}
+.lvl-pick button:last-child{grid-column:span 2}
+.lvl-pick b{font-size:22px;color:var(--c);font-family:var(--serif)}
+.lvl-pick span{font-size:13px;color:var(--muted);font-weight:600}
+.rung{cursor:pointer}
+.unit{display:flex;gap:14px;align-items:center;padding:14px;border-radius:20px;background:var(--bg2);border:1px solid var(--line);margin-bottom:10px;cursor:pointer}
+.unit:active{background:var(--bg3)}
+.unit .emo,.unit-head .emo{font-size:26px;width:50px;height:50px;border-radius:15px;background:var(--bg3);display:grid;place-items:center;flex:none}
+.unit .m{flex:1;min-width:0}
+.unit .t{font-weight:700;font-size:16px}
+.unit .sub{font-size:12px;color:var(--muted);margin-top:3px}
+.unit .pb{height:6px;border-radius:99px;background:var(--bg3);margin-top:9px;overflow:hidden}
+.unit .pb i{display:block;height:100%;border-radius:99px;background:var(--c)}
+.unit .chev{color:var(--muted);font-size:24px}
+.unit-head{display:flex;gap:14px;align-items:center;margin-top:6px}
+.cw{padding:14px 0;border-bottom:1px solid var(--line)}
+.cw .top{display:flex;align-items:center;gap:8px}
+.cw .de{font-family:var(--serif);font-size:20px;font-weight:650;flex:1}
+.cw .en{color:var(--muted);font-size:14px;margin-top:2px}
+.cw .s{font-family:var(--serif);font-style:italic;font-size:16px;line-height:1.45;margin-top:8px;color:#ddd8cf}
+.cw .s mark{background:none;color:var(--gold2)}
+.cw .se{font-size:13px;color:var(--muted);margin-top:2px}
+.cw .say{background:var(--bg3);color:var(--text)}
+.st{font-size:11px;font-weight:800;padding:3px 8px;border-radius:7px;background:var(--bg3);color:var(--muted)}
+.st.queued{color:#7fb0ff}.st.learning{color:#ff9c7a}.st.known{color:#6fd9a0}
+.btn:disabled{opacity:.5}
+
 /* sheet & toast */
 .sheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center}
 .sheet.hidden{display:none}
@@ -223,6 +263,7 @@ textarea.inp{resize:vertical;line-height:1.4}
   <main id="view"></main>
   <nav class="tabs">
     <button data-tab="learn" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="15" rx="3"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg>Learn</button>
+    <button data-tab="course" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>Course</button>
     <button data-tab="add" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Add</button>
     <button data-tab="words" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>Words</button>
     <button data-tab="stats" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Stats</button>
@@ -254,13 +295,20 @@ const ICON = {
 /* ================= state ================= */
 const defaults = () => ({
   v: 1, words: [], cards: {}, log: {}, lastBackup: 0, lastLevel: 'A1',
-  settings: { newPerDay: 20, mode: 'flip', dir: 'both', autoSpeak: true, rate: 0.9 }
+  settings: { newPerDay: 20, mode: 'flip', dir: 'both', autoSpeak: true, rate: 0.9 },
+  course: { on: false, start: 'A1', added: {} }
 });
+function fromSaved(d) {
+  const x = Object.assign(defaults(), d);
+  x.settings = Object.assign(defaults().settings, d.settings);
+  x.course = Object.assign(defaults().course, d.course);
+  return x;
+}
 let S = load();
 function load() {
   try {
     const d = JSON.parse(localStorage.getItem(KEY));
-    if (d && d.v) { const x = Object.assign(defaults(), d); x.settings = Object.assign(defaults().settings, d.settings); return x; }
+    if (d && d.v) return fromSaved(d);
   } catch (e) {}
   return defaults();
 }
@@ -349,6 +397,7 @@ function counts() {
     else if (c.s === 'review') { if (c.due <= now) due++; }
     else learn++;
   }
+  newAvail += courseRemaining().length;
   return { due, learn, newAvail, newToday: Math.min(newAvail, newLeft()) };
 }
 function wordStrength(w) {
@@ -405,6 +454,15 @@ function check(input, w, d) {
     return { res: 'bad', rec: 1, msg: 'Not quite' };
   }
   const alts = w.de.split(/[,\/;]/).map(x => norm(x)).filter(Boolean);
+  // the form used in the example sentence (e.g. "einen Termin", "heiße") also counts
+  const bf = norm(bracketForm(w.ex));
+  const res = checkDe(inp, w, alts);
+  if (res.res !== 'bad' || !bf) return res;
+  if (inp === bf) return { res: 'ok', rec: 3, msg: 'Correct — the form from the sentence' };
+  if (near(bf, inp)) return { res: 'ok', rec: 3, msg: 'Correct — small typo' };
+  return res;
+}
+function checkDe(inp, w, alts) {
   if (w.art) {
     const m = inp.match(/^(der|die|das) (.+)$/);
     const body = m ? m[2] : inp;
@@ -450,51 +508,80 @@ function parseLine(line, defLvl) {
   return { de, art, pl, en: parts[1], ex, lvl };
 }
 const dupKey = w => norm(w.de) + '|' + (w.art || '');
+let _seq = 0;
 function addWord(w) {
-  const word = { id: uid(), de: w.de, art: w.art || '', pl: w.pl || '', en: w.en, ex: w.ex || '', lvl: w.lvl || 'A1', created: Date.now() };
+  const word = { id: uid(), de: w.de, art: w.art || '', pl: w.pl || '', en: w.en, ex: w.ex || '', exEn: w.exEn || '', lvl: w.lvl || 'A1', created: Date.now() + (_seq++) };
+  if (w.cid) word.cid = w.cid;
   S.words.push(word); ensureCards(word); invalidate(); return word;
 }
 
-/* ================= starter words ================= */
-const STARTER = `das Haus, die Häuser	house	A1	Das Haus ist sehr alt.
-der Hund, die Hunde	dog	A1	Der Hund schläft auf dem Sofa.
-die Katze, die Katzen	cat	A1
-das Wasser	water	A1	Ein Glas Wasser, bitte.
-das Brot, die Brote	bread	A1
-der Apfel, die Äpfel	apple	A1
-die Milch	milk	A1
-der Tag, die Tage	day	A1	Guten Tag!
-die Nacht, die Nächte	night	A1	Gute Nacht!
-das Jahr, die Jahre	year	A1
-die Zeit, die Zeiten	time	A1	Ich habe keine Zeit.
-der Mann, die Männer	man / husband	A1
-die Frau, die Frauen	woman / wife	A1
-das Kind, die Kinder	child	A1
-die Stadt, die Städte	city / town	A1
-das Auto, die Autos	car	A1
-der Zug, die Züge	train	A1	Der Zug hat Verspätung.
-die Schule, die Schulen	school	A1
-das Buch, die Bücher	book	A1
-der Freund, die Freunde	friend	A1
-die Arbeit	work	A1	Ich gehe zur Arbeit.
-das Geld	money	A1
-gehen	to go / to walk	A1	Wir gehen nach Hause.
-kommen	to come	A1	Woher kommst du?
-sprechen	to speak	A1	Sprichst du Deutsch?
-essen	to eat	A1
-trinken	to drink	A1
-schlafen	to sleep	A1
-groß	big / tall	A1
-klein	small / little	A1
-heute	today	A1
-morgen	tomorrow	A1
-der Termin, die Termine	appointment	A2	Ich habe morgen einen Termin beim Arzt.
-sich erinnern an	to remember	A2	Ich erinnere mich an den Urlaub.
-die Erfahrung, die Erfahrungen	experience	B1	Sie hat viel Erfahrung.
-die Umwelt	environment	B1
-die Herausforderung, die Herausforderungen	challenge	B2	Das ist eine echte Herausforderung.
-die Nachhaltigkeit	sustainability	C1
-die Gepflogenheit, die Gepflogenheiten	custom / convention	C2	Er kennt die örtlichen Gepflogenheiten nicht.`;
+/* ================= built-in course ================= */
+const COURSE_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+const LEVEL_NAMES = { A1: 'Beginner', A2: 'Elementary', B1: 'Intermediate', B2: 'Upper-intermediate', C1: 'Advanced' };
+let COURSE = null, courseState = 'idle'; // idle | loading | ready | error
+async function loadCourse() {
+  if (COURSE) return COURSE;
+  courseState = 'loading';
+  try {
+    const txts = await Promise.all(COURSE_LEVELS.map(l => fetch('course/' + l.toLowerCase() + '.txt').then(r => r.ok ? r.text() : '').catch(() => '')));
+    if (!txts.some(t => t.trim())) throw new Error('empty');
+    COURSE = parseCourse(txts); courseState = 'ready';
+  } catch (e) { courseState = 'error'; }
+  return COURSE;
+}
+function parseCourse(txts) {
+  const units = [], words = [];
+  for (const t of txts) {
+    let unit = null;
+    for (const line of t.split(/\r?\n/)) {
+      if (!line.trim()) continue;
+      if (line.startsWith('#')) {
+        const [lvl, emoji, title] = line.slice(1).split('|').map(s => s.trim());
+        unit = { id: lvl + '-' + units.length, lvl, emoji, title, words: [] }; units.push(unit); continue;
+      }
+      const p = line.split('|').map(s => s.trim());
+      if (p.length < 5 || !unit) continue;
+      const { de, art } = splitArt(p[0]);
+      const w = { cid: unit.lvl + ':' + norm(de) + ':' + art, lvl: unit.lvl, unit: unit.id, de, art, pl: p[1] ? 'die ' + p[1] : '', en: p[2], ex: p[3], exEn: p[4] };
+      unit.words.push(w); words.push(w);
+    }
+  }
+  return { units, words };
+}
+const courseOn = () => S.course.on && !!COURSE;
+function courseRemaining() {
+  if (!courseOn()) return [];
+  const si = COURSE_LEVELS.indexOf(S.course.start);
+  return COURSE.words.filter(w => COURSE_LEVELS.indexOf(w.lvl) >= si && !S.course.added[w.cid]);
+}
+function markKnown(w) {
+  const today = dayNum();
+  for (const d of ['r', 'p']) {
+    const c = S.cards[w.id + '|' + d];
+    if (c && c.s === 'new') { c.ease = 2.5; graduate(c, 20 + Math.random() * 25, today); }
+  }
+}
+// turn a course word into a real deck word (skipping words the user already has)
+function materialize(cw, known, haveMap) {
+  haveMap = haveMap || new Map(S.words.map(x => [dupKey(x), x]));
+  let w = haveMap.get(dupKey(cw));
+  if (w) { if (!w.ex) { w.ex = cw.ex; w.exEn = cw.exEn; } }
+  else { w = addWord(cw); haveMap.set(dupKey(w), w); }
+  S.course.added[cw.cid] = w.id;
+  if (known) markKnown(w);
+  return w;
+}
+function courseWordStatus(cw) {
+  const id = S.course.added[cw.cid]; const w = id && getW(id);
+  if (!w) return 'new';
+  const r = S.cards[w.id + '|r'];
+  if (!r || r.s === 'new') return 'queued';
+  return wordStrength(w) >= 4 ? 'known' : 'learning';
+}
+const plainEx = s => String(s || '').replace(/[\[\]]/g, '');
+const markEx = s => esc(s).replace(/\[([^\]]+)\]/g, '<mark>$1</mark>');
+const clozeEx = s => esc(s).replace(/\[([^\]]+)\]/g, (m, x) => `<span class="blank">${' '.repeat(Math.max(4, Math.min(14, x.length)))}</span>`);
+const bracketForm = s => (String(s || '').match(/\[([^\]]+)\]/) || [])[1] || '';
 
 /* ================= UI plumbing ================= */
 let tab = 'learn', sess = null;
@@ -513,6 +600,7 @@ function render(keepScroll) {
   st.title = n + '-day streak';
   const v = $('#view'); const y = v.scrollTop; v.className = '';
   if (tab === 'learn') inSess ? renderSession(v) : renderHome(v);
+  else if (tab === 'course') renderCourse(v);
   else if (tab === 'add') renderAdd(v);
   else if (tab === 'words') renderWords(v);
   else renderStats(v);
@@ -527,11 +615,12 @@ function renderHome(v) {
       <b>Install first:</b> tap <b>Share</b> → <b>Add to Home Screen</b>, then open Wortschatz from there.
       Safari and the Home-Screen app keep <i>separate</i> word lists, and Safari may wipe data after 7 days of no use.</div>`;
   }
-  if (!S.words.length) {
+  if (!S.words.length && !S.course.on) {
     v.innerHTML = html + `<div class="empty"><img src="icon-180.png" alt="" width="96" height="96" style="border-radius:24px;box-shadow:0 18px 40px -14px rgba(242,181,68,.45)"><h2>Willkommen!</h2>
-      <p class="muted" style="line-height:1.5">Add the German words you meet. The app shows each one right before you’d forget it — first German→English, then English→German once you recognise it.</p>
-      <div class="stack-btns" style="margin-top:22px"><button class="btn primary big" data-act="tab" data-tab="add">Add my first word</button>
-      <button class="btn" data-act="starter">Load 39 starter words (A1–C2)</button></div></div>`;
+      <p class="muted" style="line-height:1.5">Learn the everyday words Germans actually use — at work, on the Bahn, at the Bürgeramt — each with a real sentence. Cards come back right before you’d forget them.</p>
+      <h3 style="margin-top:22px">Where are you right now?</h3>
+      <div class="lvl-pick">${COURSE_LEVELS.map(l => `<button style="--c:var(--${l})" data-act="course-start" data-v="${l}"><b>${l}</b><span>${LEVEL_NAMES[l]}</span></button>`).join('')}</div>
+      <button class="btn ghost block" data-act="tab" data-tab="add" style="margin-top:14px">Skip — I’ll add my own words</button></div>`;
     return;
   }
   const c = counts(); const total = c.due + c.learn + c.newToday;
@@ -548,10 +637,16 @@ function renderHome(v) {
   html += `</section><h3>Your ladder · A1 → C2</h3><div class="ladder">`;
   for (const l of LEVELS) {
     const ws = S.words.filter(w => w.lvl === l); const m = ws.filter(isMastered).length; const s = ws.filter(isStarted).length;
-    const pm = ws.length ? m / ws.length * 100 : 0, ps = ws.length ? s / ws.length * 100 : 0;
-    html += `<div class="rung" style="--c:var(--${l})"><div class="bar"><b style="height:${ps}%"></b><i style="height:${pm}%"></i></div><div class="l">${l}</div><div class="n">${m}/${ws.length}</div></div>`;
+    // total = course words of this level not yet in the deck + everything in the deck at this level
+    const si = COURSE_LEVELS.indexOf(S.course.start);
+    const pending = courseOn() ? COURSE.words.filter(cw => cw.lvl === l && COURSE_LEVELS.indexOf(cw.lvl) >= si && !S.course.added[cw.cid]).length : 0;
+    const tot = ws.length + pending;
+    const pm = tot ? m / tot * 100 : 0, ps = tot ? s / tot * 100 : 0;
+    html += `<div class="rung" style="--c:var(--${l})" data-act="tab" data-tab="course" data-lvl="${l}"><div class="bar"><b style="height:${ps}%"></b><i style="height:${pm}%"></i></div><div class="l">${l}</div><div class="n">${m}/${tot}</div></div>`;
   }
-  html += `</div><div class="tip">${tipOfDay()}</div>`;
+  html += `</div>`;
+  if (!S.course.on && COURSE) html += `<div class="tip" data-act="tab" data-tab="course" style="cursor:pointer"><b>📚 Built-in course:</b> ${COURSE.words.length.toLocaleString('en')} everyday words from A1 up, each with a real-life sentence. Turn it on in the Course tab →</div>`;
+  html += `<div class="tip">${tipOfDay()}</div>`;
   v.innerHTML = html;
 }
 function nextDueText() {
@@ -566,7 +661,8 @@ function nextDueText() {
 const TIPS = [
   '<b>Short & daily beats long & rare.</b> 10 minutes every day builds a streak and lets spaced repetition do its job.',
   '<b>Never learn a noun without its article.</b> The colour stripe helps: <span class="art-der">der</span> blue, <span class="art-die">die</span> red, <span class="art-das">das</span> green.',
-  '<b>Add an example sentence</b> for tricky words — context makes words stick far better than isolated pairs.',
+  '<b>Read the sentence, not just the word.</b> Words learned in a real situation stick far better than isolated pairs — say the whole sentence out loud.',
+  '<b>Mix the course with your own words.</b> Anything you hear at work or on the street goes into Add — your own words are always shown first.',
   '<b>Be honest with “Again”.</b> Pressing Good when you weren’t sure makes the card come back too late.',
   '<b>Switch to Type mode</b> in Stats → Settings once a level feels easy. Producing a word is harder than recognising it.',
   '<b>Say it out loud.</b> Tap the speaker and repeat — pronunciation and memory reinforce each other.',
@@ -576,7 +672,8 @@ const tipOfDay = () => TIPS[dayNum() % TIPS.length];
 
 /* ================= SESSION ================= */
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function startSession(extraNew = 0) {
+async function startSession(extraNew = 0) {
+  if (S.course.on) await loadCourse();
   const now = Date.now(), rev = [], nw = [];
   const words = [...S.words].sort((a, b) => a.created - b.created);
   for (const w of words) for (const d of dirs()) {
@@ -585,7 +682,18 @@ function startSession(extraNew = 0) {
     else if (c.s === 'new' && unlocked(w.id, d)) nw.push(k);
   }
   shuffle(rev);
-  const news = nw.slice(0, newLeft() + extraNew);
+  const want = newLeft() + extraNew;
+  // your own (and already-queued) words come first, then fresh words from the course
+  if (nw.length < want && courseOn()) {
+    const haveMap = new Map(S.words.map(x => [dupKey(x), x]));
+    for (const cw of courseRemaining().slice(0, want - nw.length)) {
+      const w = materialize(cw, false, haveMap); const d = dirs()[0];
+      const k = w.id + '|' + d;
+      if (S.cards[k]?.s === 'new' && unlocked(w.id, d) && !nw.includes(k)) nw.push(k);
+    }
+    save();
+  }
+  const news = nw.slice(0, want);
   // interleave: one new card after every few reviews
   const queue = []; const gap = news.length ? Math.max(1, Math.floor(rev.length / news.length)) : 0;
   let ri = 0;
@@ -658,9 +766,14 @@ function renderSession(v) {
   const left = nN + nR + nL; const pct = sess.done + left ? sess.done / (sess.done + left) * 100 : 0;
   const showGender = d === 'r' || sess.revealed;
   const g = showGender && w.art ? `var(--${w.art})` : 'transparent';
+  const hasCloze = !!bracketForm(w.ex);
+  const sayEx = w.ex ? `<button class="say" data-act="speak" data-text="${esc(plainEx(w.ex))}" aria-label="Speak sentence">${ICON.speak}</button>` : '';
+  // DE→EN: word + the German sentence for context.  EN→DE: English word + the sentence with a gap.
   const front = d === 'r'
-    ? `<div class="word">${deHTML(w)}</div>${w.pl ? `<div class="plural">Pl. ${esc(w.pl)}</div>` : ''}`
-    : `<div class="word en">${esc(w.en)}</div><div class="hint">${w.art ? 'noun — say it with der / die / das' : 'in German?'}</div>`;
+    ? `<div class="word">${deHTML(w)}</div>${w.pl ? `<div class="plural">Pl. ${esc(w.pl)}</div>` : ''}
+       ${w.ex ? `<div class="ctx">${markEx(w.ex)}</div>` : ''}`
+    : `<div class="word en">${esc(w.en)}</div><div class="hint">${w.art ? 'noun — say it with der / die / das' : 'in German?'}</div>
+       ${hasCloze && !sess.revealed ? `<div class="ctx">${clozeEx(w.ex)}</div>${w.exEn ? `<div class="ctx-en">${esc(w.exEn)}</div>` : ''}` : ''}`;
   let back = '';
   if (sess.revealed) {
     back = `<div class="ans">` + (d === 'r'
@@ -670,7 +783,9 @@ function renderSession(v) {
       const ch = sess.chk; const k2 = ch.res === 'ok' ? 'ok' : ch.res === 'mid' ? 'mid' : 'bad';
       back += `<div class="fb ${k2}">${ch.res === 'ok' ? '✓' : ch.res === 'mid' ? '≈' : '✗'} ${esc(ch.msg)}${ch.res === 'bad' && ch.input ? ` · you wrote <s>${esc(ch.input)}</s>` : ''}</div>`;
     }
-    if (w.ex) back += `<div class="ex"><span>${esc(w.ex)}</span><button data-act="speak" data-text="${esc(w.ex)}" aria-label="Speak example">${ICON.speak}</button></div>`;
+    if (w.ex && d === 'p') back += `<div class="ex"><span>${markEx(w.ex)}</span>${sayEx}</div>`;
+    if (w.exEn) back += `<div class="ex-en">${esc(w.exEn)}${d === 'r' ? sayEx : ''}</div>`;
+    else if (w.ex && d === 'r') back += `<div class="ex-en">${sayEx}</div>`;
     back += `</div>`;
   }
   const canSpeak = d === 'r' || sess.revealed;
@@ -701,6 +816,52 @@ function renderSession(v) {
   const inp = $('#ans'); if (inp) inp.focus({ preventScroll: true });
 }
 
+/* ================= COURSE ================= */
+let courseLvl = null;
+const ST_LABEL = { new: 'new', queued: 'up next', learning: 'learning', known: 'known' };
+function renderCourse(v) {
+  if (!COURSE) {
+    v.innerHTML = `<h2>Course</h2><p class="muted" style="line-height:1.5">${courseState === 'error'
+      ? 'Couldn’t load the course words. Connect to the internet once — after that they’re saved for offline use.'
+      : 'Loading the course…'}</p>${courseState === 'error' ? '<button class="btn block" data-act="course-retry">Try again</button>' : ''}`;
+    if (courseState === 'idle') loadCourse().then(() => { if (tab === 'course') render(); });
+    return;
+  }
+  const levelsWithUnits = COURSE_LEVELS.filter(l => COURSE.units.some(u => u.lvl === l));
+  const lv = levelsWithUnits.includes(courseLvl) ? courseLvl : levelsWithUnits.includes(S.course.start) ? S.course.start : levelsWithUnits[0];
+  const units = COURSE.units.filter(u => u.lvl === lv);
+  const nWords = units.reduce((a, u) => a + u.words.length, 0);
+  let html = `<h2>Course</h2>
+    <div class="card-panel">
+      <div class="setting"><div><div class="t">Daily course words</div><div class="d">${S.course.on ? `New cards come from here, starting at ${S.course.start}. Your own words go first.` : 'Off — you only study words you add yourself'}</div></div><button class="toggle ${S.course.on ? 'on' : ''}" data-act="course-toggle" aria-label="Daily course words"></button></div>
+      ${S.course.on ? `<div class="setting" style="display:block"><div class="t" style="margin-bottom:8px">Start at level</div><div class="seg lvls">${COURSE_LEVELS.map(l => `<button style="--c:var(--${l})" class="${S.course.start === l ? 'on' : ''}" data-act="course-level" data-v="${l}">${l}</button>`).join('')}</div></div>` : ''}
+    </div>
+    <div class="chips" style="margin-top:14px">${COURSE_LEVELS.map(l => { const has = levelsWithUnits.includes(l);
+      return `<button class="chip ${l === lv ? 'on' : ''}" ${has ? `data-act="course-browse" data-v="${l}"` : 'disabled style="opacity:.4"'}>${l}${has ? '' : ' · soon'}</button>`; }).join('')}</div>
+    <p class="hintline" style="margin:6px 0 12px">${LEVEL_NAMES[lv]} · ${nWords} words in ${units.length} topics · every word comes with an everyday sentence</p>`;
+  for (const u of units) {
+    const st = u.words.map(courseWordStatus);
+    const started = st.filter(s => s === 'learning' || s === 'known').length, known = st.filter(s => s === 'known').length;
+    html += `<div class="unit" data-act="unit" data-id="${u.id}" style="--c:var(--${u.lvl})"><div class="emo">${u.emoji}</div>
+      <div class="m"><div class="t">${esc(u.title)}</div><div class="sub">${u.words.length} words · ${started} started · ${known} known</div>
+      <div class="pb"><i style="width:${started / u.words.length * 100}%"></i></div></div><span class="chev">›</span></div>`;
+  }
+  v.innerHTML = html;
+}
+function openUnit(id) {
+  const u = COURSE.units.find(x => x.id === id); if (!u) return;
+  const fresh = u.words.filter(cw => courseWordStatus(cw) === 'new').length;
+  const rows = u.words.map(cw => { const st = courseWordStatus(cw);
+    return `<div class="cw"><div class="top"><span class="de">${deHTML(cw)}</span><span class="st ${st}">${ST_LABEL[st]}</span>
+      <button class="say" data-act="speak" data-text="${esc(plainEx(cw.ex))}" aria-label="Speak sentence">${ICON.speak}</button></div>
+      <div class="en">${esc(cw.en)}${cw.pl ? ` · Pl. ${esc(cw.pl)}` : ''}</div>
+      <div class="s">${markEx(cw.ex)}</div><div class="se">${esc(cw.exEn)}</div></div>`; }).join('');
+  openSheet(`<div class="unit-head"><span class="emo">${u.emoji}</span><div><div class="muted" style="font-size:13px;font-weight:700">${u.lvl} · ${u.words.length} words</div><h2 style="margin:2px 0 0">${esc(u.title)}</h2></div></div>
+    <div class="row-btns" style="margin:14px 0 4px"><button class="btn primary sm" data-act="unit-learn" data-id="${u.id}" ${fresh ? '' : 'disabled style="opacity:.5"'}>Learn these next</button><button class="btn sm" data-act="unit-known" data-id="${u.id}">I know these</button></div>
+    <p class="hintline" style="margin:4px 0 6px">Tap 🔊 to hear the sentence. Read it out loud — that’s how it sticks.</p>
+    <div>${rows}</div>`);
+}
+
 /* ================= ADD ================= */
 function formHTML(w = {}) {
   const art = w.art || '', lvl = w.lvl || S.lastLevel || 'A1';
@@ -711,8 +872,9 @@ function formHTML(w = {}) {
     <input class="inp" name="pl" placeholder="Plural (optional) — die Hunde" value="${esc(w.pl)}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" lang="de">
     <label class="lbl">English</label>
     <input class="inp" name="en" placeholder="dog" value="${esc(w.en)}" autocomplete="off" autocapitalize="off">
-    <label class="lbl">Example sentence <span>· optional, but it helps a lot</span></label>
-    <textarea class="inp" name="ex" rows="2" placeholder="Der Hund schläft auf dem Sofa." lang="de" autocapitalize="sentences">${esc(w.ex)}</textarea>
+    <label class="lbl">Example sentence <span>· optional — put [brackets] round the word for a fill-the-gap card</span></label>
+    <textarea class="inp" name="ex" rows="2" placeholder="Der [Hund] schläft auf dem Sofa." lang="de" autocapitalize="sentences">${esc(w.ex)}</textarea>
+    <input class="inp" name="exEn" placeholder="Sentence in English (optional)" value="${esc(w.exEn)}" autocomplete="off" autocapitalize="sentences" style="margin-top:8px">
     <label class="lbl">Level</label>
     <div class="seg lvls">${LEVELS.map(l => `<button type="button" style="--c:var(--${l})" class="${lvl === l ? 'on' : ''}" data-act="pick-lvl" data-v="${l}">${l}</button>`).join('')}</div>
   </div>`;
@@ -721,7 +883,7 @@ function readForm(root) {
   const f = $('.wform', root); const g = n => $(`[name=${n}]`, f).value.trim();
   let de = g('de'), art = f.dataset.art;
   const sp = splitArt(de); if (sp.art) { de = sp.de; if (!art) art = sp.art; }
-  return { de, art, pl: g('pl') || sp.pl, en: g('en'), ex: g('ex'), lvl: f.dataset.lvl };
+  return { de, art, pl: g('pl') || sp.pl, en: g('en'), ex: g('ex'), exEn: g('exEn'), lvl: f.dataset.lvl };
 }
 function renderAdd(v) {
   v.innerHTML = `<h2>Add a word</h2><div class="card-panel">${formHTML()}
@@ -835,7 +997,6 @@ function renderStats(v) {
       <button class="btn" data-act="export">⤓ Export backup (.json)</button>
       <button class="btn" data-act="import">⤒ Restore from backup</button>
       <button class="btn" data-act="export-tsv">Export word list for Quizlet / Anki</button>
-      ${S.words.length ? '' : '<button class="btn" data-act="starter">Load 39 starter words</button>'}
       <button class="btn danger" data-act="wipe">Delete everything</button>
     </div>
     <p class="hintline" style="text-align:center;margin-top:18px">Your words live only on this device. Export a backup now and then (save it to Files / iCloud Drive).</p>`;
@@ -855,9 +1016,25 @@ async function shareFile(name, text, mime) {
 
 /* ================= events ================= */
 const ACT = {
-  tab: el => { tab = el.dataset.tab; if (tab !== 'learn' && sess) sess = null; closeSheet(); render(); },
+  tab: el => { tab = el.dataset.tab; if (el.dataset.lvl) courseLvl = el.dataset.lvl; if (tab !== 'learn' && sess) sess = null; closeSheet(); render(); },
   'hide-banner': () => { localStorage.setItem('ws.hideBanner', '1'); render(); },
-  starter: () => { const r = bulkImport(STARTER, 'A1'); toast(`Loaded ${r.added} starter words`); tab = 'learn'; render(); },
+  'course-start': async el => { S.course.on = true; S.course.start = el.dataset.v; courseLvl = el.dataset.v; save(); await loadCourse(); tab = 'learn'; render();
+    toast(courseState === 'ready' ? `Course on — starting at ${el.dataset.v}` : 'Course will load when you’re online'); },
+  'course-toggle': async () => { S.course.on = !S.course.on; save(); if (S.course.on) await loadCourse(); render(true); },
+  'course-level': el => { S.course.start = el.dataset.v; courseLvl = el.dataset.v; save(); render(true); toast(`New course words now start at ${el.dataset.v}`); },
+  'course-browse': el => { courseLvl = el.dataset.v; render(true); },
+  'course-retry': async () => { courseState = 'idle'; await loadCourse(); render(); },
+  unit: el => openUnit(el.dataset.id),
+  'unit-learn': el => { const u = COURSE.units.find(x => x.id === el.dataset.id); const haveMap = new Map(S.words.map(x => [dupKey(x), x])); let n = 0;
+    for (const cw of u.words) if (courseWordStatus(cw) === 'new') { materialize(cw, false, haveMap); n++; }
+    save(); openUnit(u.id); render(true); toast(`${n} words added — they’ll come up in your next sessions`); },
+  'unit-known': el => { const u = COURSE.units.find(x => x.id === el.dataset.id);
+    const todo = u.words.filter(cw => ['new', 'queued'].includes(courseWordStatus(cw)));
+    if (!todo.length) { toast('You’re already learning all of these'); return; }
+    if (!confirm(`Mark ${todo.length} word${todo.length === 1 ? '' : 's'} in “${u.title}” as known? They’ll come back for a quick check in 3–6 weeks.`)) return;
+    const haveMap = new Map(S.words.map(x => [dupKey(x), x]));
+    for (const cw of todo) materialize(cw, true, haveMap);
+    save(); openUnit(u.id); render(true); toast(`${todo.length} words marked as known`); },
   start: () => startSession(),
   'extra-new': () => startSession(10),
   end: () => { sess = null; render(); },
@@ -930,7 +1107,7 @@ $('#importFile').addEventListener('change', async e => {
     const d = JSON.parse(await file.text());
     if (!d || !Array.isArray(d.words) || typeof d.cards !== 'object') throw new Error('bad');
     if (!confirm(`Restore ${d.words.length} words from this backup? Your current list (${S.words.length} words) will be replaced.`)) return;
-    S = Object.assign(defaults(), d); S.settings = Object.assign(defaults().settings, d.settings);
+    S = fromSaved(d);
     S.words.forEach(ensureCards); invalidate(); save(); render(); toast(`Restored ${S.words.length} words`);
   } catch (err) { toast('That file is not a Wortschatz backup'); }
 });
@@ -943,6 +1120,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 render();
+loadCourse().then(() => { if (!sess && tab !== 'add') render(true); });
 </script>
 </body>
 </html>

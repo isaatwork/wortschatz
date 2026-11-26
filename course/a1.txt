@@ -1,0 +1,386 @@
+# A1 | 👋 | Hallo & Kennenlernen
+hallo||hello|[Hallo], ich bin Lena.|Hello, I'm Lena.
+tschüss||bye|[Tschüss], bis morgen!|Bye, see you tomorrow!
+danke||thank you / thanks|[Danke] für deine Hilfe!|Thanks for your help!
+bitte||please / you're welcome|Einen Moment, [bitte].|One moment, please.
+ja||yes|[Ja], das passt mir gut.|Yes, that works for me.
+nein||no|[Nein], heute habe ich keine Zeit.|No, I don't have time today.
+Entschuldigung||excuse me / sorry|[Entschuldigung], wo ist der Bahnhof?|Excuse me, where is the train station?
+der Name|Namen|name|Wie ist [Ihr Name]?|What is your name?
+heißen||to be called|Ich [heiße] Jonas.|My name is Jonas.
+kommen||to come|Ich [komme] aus Indien.|I come from India.
+wohnen||to live (reside)|Wir [wohnen] in München.|We live in Munich.
+sprechen||to speak|[Sprechen] Sie Englisch?|Do you speak English?
+die Sprache|Sprachen|language|Welche [Sprachen] sprichst du?|Which languages do you speak?
+das Land|Länder|country|Aus welchem [Land] kommst du?|Which country are you from?
+die Stadt|Städte|city / town|[Die Stadt] ist klein, aber schön.|The town is small but nice.
+die Adresse|Adressen|address|Wie ist [deine Adresse]?|What's your address?
+die Telefonnummer|Telefonnummern|phone number|Kannst du mir [deine Telefonnummer] geben?|Can you give me your phone number?
+die E-Mail|E-Mails|email|Ich schicke dir [eine E-Mail].|I'll send you an email.
+alt||old|Wie [alt] bist du?|How old are you?
+der Beruf|Berufe|job / profession|Was ist [dein Beruf]?|What do you do for a living?
+arbeiten||to work|Ich [arbeite] als Werkstudent.|I work as a working student.
+studieren||to study (at university)|Sie [studiert] Elektrotechnik in Berlin.|She studies electrical engineering in Berlin.
+lernen||to learn / to study|Ich [lerne] jeden Tag Deutsch.|I learn German every day.
+verheiratet||married|Ist er [verheiratet]?|Is he married?
+der Herr|Herren|Mr / gentleman|Guten Tag, [Herr] Müller!|Good afternoon, Mr Müller!
+die Frau|Frauen|woman / Mrs / wife|Das ist [Frau] Schmidt, meine Chefin.|This is Mrs Schmidt, my boss.
+der Mann|Männer|man / husband|[Der Mann] dort ist mein Nachbar.|The man over there is my neighbour.
+kennen||to know (a person or place)|[Kennst] du Paul?|Do you know Paul?
+freut mich||nice to meet you|[Freut mich], ich bin Sara.|Nice to meet you, I'm Sara.
+wie geht's||how are you?|Hallo Tom, [wie geht's]?|Hi Tom, how are you?
+gut||good / well|Mir geht es [gut], danke.|I'm fine, thanks.
+willkommen||welcome|[Willkommen] im Team!|Welcome to the team!
+
+# A1 | 🕐 | Zeit & Termine
+die Uhr|Uhren|clock / o'clock|Wir treffen uns um acht [Uhr].|We'll meet at eight o'clock.
+die Stunde|Stunden|hour|Das Meeting dauert [eine Stunde].|The meeting lasts an hour.
+die Minute|Minuten|minute|Ich bin in zehn [Minuten] da.|I'll be there in ten minutes.
+der Tag|Tage|day|Ich arbeite acht Stunden [am Tag].|I work eight hours a day.
+die Woche|Wochen|week|Nächste [Woche] habe ich Urlaub.|Next week I'm on holiday.
+der Monat|Monate|month|Die Miete zahle ich jeden [Monat].|I pay the rent every month.
+das Jahr|Jahre|year|Ich wohne seit [einem Jahr] in Deutschland.|I've lived in Germany for a year.
+heute||today|[Heute] ist Montag.|Today is Monday.
+morgen||tomorrow|Bis [morgen]!|See you tomorrow!
+gestern||yesterday|[Gestern] war ich krank.|Yesterday I was ill.
+jetzt||now|Ich habe [jetzt] Feierabend.|I'm done with work now.
+später||later|Ich rufe dich [später] zurück.|I'll call you back later.
+früh||early|Ich stehe immer [früh] auf.|I always get up early.
+spät||late|Es ist schon [spät].|It's already late.
+der Morgen|Morgen|morning|Guten [Morgen]!|Good morning!
+der Abend|Abende|evening|Was machst du heute [Abend]?|What are you doing this evening?
+die Nacht|Nächte|night|Gute [Nacht]!|Good night!
+das Wochenende|Wochenenden|weekend|Schönes [Wochenende]!|Have a nice weekend!
+der Montag|Montage|Monday|Am [Montag] habe ich frei.|I'm off on Monday.
+der Freitag|Freitage|Friday|[Am Freitag] gehen wir essen.|On Friday we're going out to eat.
+der Termin|Termine|appointment|Ich habe morgen [einen Termin] beim Arzt.|I have a doctor's appointment tomorrow.
+die Zeit|Zeiten|time|Hast du morgen [Zeit]?|Do you have time tomorrow?
+immer||always|Der Bus ist [immer] pünktlich.|The bus is always on time.
+oft||often|Wie [oft] trainierst du?|How often do you work out?
+manchmal||sometimes|[Manchmal] arbeite ich von zu Hause.|Sometimes I work from home.
+nie||never|Ich trinke [nie] Kaffee am Abend.|I never drink coffee in the evening.
+wann||when|[Wann] fängt der Kurs an?|When does the course start?
+pünktlich||on time / punctual|Bitte sei [pünktlich]!|Please be on time!
+die Pause|Pausen|break|Lass uns [eine Pause] machen.|Let's take a break.
+der Kalender|Kalender|calendar|Ich schaue kurz in [meinen Kalender].|I'll quickly check my calendar.
+
+# A1 | 👪 | Familie & Freunde
+die Familie|Familien|family|[Meine Familie] wohnt in Hamburg.|My family lives in Hamburg.
+die Mutter|Mütter|mother|[Meine Mutter] ruft jeden Sonntag an.|My mother calls every Sunday.
+der Vater|Väter|father|[Mein Vater] ist Ingenieur.|My father is an engineer.
+die Eltern||parents|[Meine Eltern] besuchen mich im Mai.|My parents are visiting me in May.
+der Bruder|Brüder|brother|Hast du [einen Bruder]?|Do you have a brother?
+die Schwester|Schwestern|sister|[Meine Schwester] studiert Medizin.|My sister studies medicine.
+das Kind|Kinder|child|Sie hat zwei [Kinder].|She has two children.
+der Sohn|Söhne|son|[Ihr Sohn] geht in die erste Klasse.|Her son is in first grade.
+die Tochter|Töchter|daughter|[Unsere Tochter] ist drei Jahre alt.|Our daughter is three years old.
+der Freund|Freunde|friend / boyfriend|Ich treffe heute [einen Freund].|I'm meeting a friend today.
+die Freundin|Freundinnen|friend (female) / girlfriend|[Meine Freundin] kommt aus Spanien.|My girlfriend is from Spain.
+der Partner|Partner|partner|[Mein Partner] arbeitet auch in Berlin.|My partner also works in Berlin.
+der Opa|Opas|grandpa|[Mein Opa] ist 85 Jahre alt.|My grandpa is 85 years old.
+die Oma|Omas|grandma|Am Wochenende besuche ich [meine Oma].|At the weekend I'm visiting my grandma.
+das Baby|Babys|baby|[Das Baby] schläft gerade.|The baby is sleeping right now.
+der Geburtstag|Geburtstage|birthday|Alles Gute zum [Geburtstag]!|Happy birthday!
+feiern||to celebrate / to party|Wir [feiern] am Samstag.|We're having a party on Saturday.
+die Party|Partys|party|Kommst du zu [meiner Party]?|Are you coming to my party?
+einladen||to invite|Darf ich dich zum Essen [einladen]?|May I invite you to dinner?
+besuchen||to visit|Ich [besuche] dich nächste Woche.|I'll visit you next week.
+das Geschenk|Geschenke|present / gift|Das ist [ein Geschenk] für dich.|This is a present for you.
+lieben||to love|Ich [liebe] dich.|I love you.
+zusammen||together|Wir wohnen [zusammen].|We live together.
+allein||alone|Ich wohne [allein].|I live alone.
+der Nachbar|Nachbarn|neighbour|[Unser Nachbar] ist sehr nett.|Our neighbour is very nice.
+die Leute||people|Hier sind viele [Leute].|There are a lot of people here.
+
+# A1 | ☕ | Essen & Trinken
+das Essen||food / meal|[Das Essen] ist fertig!|Dinner's ready!
+essen||to eat|Was [isst] du gern?|What do you like to eat?
+trinken||to drink|Möchtest du etwas [trinken]?|Would you like something to drink?
+der Kaffee|Kaffees|coffee|Ich hätte gern [einen Kaffee].|I'd like a coffee.
+der Tee|Tees|tea|Ich trinke lieber [Tee].|I prefer tea.
+das Wasser||water|Kann ich [ein Wasser] haben?|Can I have a water?
+das Bier|Biere|beer|[Ein Bier], bitte!|A beer, please!
+der Wein|Weine|wine|Trinkst du gern [Wein]?|Do you like wine?
+der Saft|Säfte|juice|Möchtest du [einen Saft]?|Would you like a juice?
+die Milch||milk|Hast du [Milch] im Kühlschrank?|Do you have milk in the fridge?
+das Brot|Brote|bread|Ich kaufe [ein Brot] beim Bäcker.|I'll buy a loaf of bread at the bakery.
+das Brötchen|Brötchen|bread roll|Zum Frühstück esse ich [zwei Brötchen].|I eat two rolls for breakfast.
+der Käse||cheese|Ich esse gern [Käse].|I like cheese.
+das Fleisch||meat|Ich esse kein [Fleisch].|I don't eat meat.
+das Gemüse||vegetables|[Das Gemüse] ist frisch.|The vegetables are fresh.
+das Obst||fruit|Ich esse jeden Tag [Obst].|I eat fruit every day.
+der Apfel|Äpfel|apple|Ein Kilo [Äpfel], bitte.|A kilo of apples, please.
+das Ei|Eier|egg|Ich brauche noch [sechs Eier].|I still need six eggs.
+der Zucker||sugar|Mit Milch und [Zucker]?|With milk and sugar?
+das Frühstück|Frühstücke|breakfast|[Das Frühstück] ist im Preis inklusive.|Breakfast is included in the price.
+das Mittagessen|Mittagessen|lunch|Gehen wir zusammen zum [Mittagessen]?|Shall we go for lunch together?
+das Abendessen|Abendessen|dinner|Was gibt's zum [Abendessen]?|What's for dinner?
+das Restaurant|Restaurants|restaurant|Kennst du [ein gutes Restaurant] hier?|Do you know a good restaurant around here?
+die Speisekarte|Speisekarten|menu|Können wir [die Speisekarte] haben?|Can we have the menu?
+bestellen||to order|Ich möchte [bestellen].|I'd like to order.
+die Rechnung|Rechnungen|bill / invoice|[Die Rechnung], bitte!|The bill, please!
+bezahlen||to pay|Kann ich mit Karte [bezahlen]?|Can I pay by card?
+lecker||tasty / delicious|Das Essen ist sehr [lecker]!|The food is really delicious!
+der Hunger||hunger|Ich habe [Hunger].|I'm hungry.
+der Durst||thirst|Hast du [Durst]?|Are you thirsty?
+kochen||to cook|Heute Abend [koche] ich Pasta.|Tonight I'm cooking pasta.
+die Flasche|Flaschen|bottle|[Eine Flasche] Wasser, bitte.|A bottle of water, please.
+das Glas|Gläser|glass|Noch [ein Glas]?|Another glass?
+
+# A1 | 🛒 | Einkaufen
+einkaufen||to go shopping|Ich muss noch [einkaufen].|I still need to go shopping.
+der Supermarkt|Supermärkte|supermarket|[Der Supermarkt] hat bis 22 Uhr offen.|The supermarket is open until 10 pm.
+kaufen||to buy|Ich [kaufe] ein neues Handy.|I'm buying a new phone.
+kosten||to cost|Was [kostet] das?|How much is that?
+der Preis|Preise|price|[Der Preis] ist zu hoch.|The price is too high.
+das Geld||money|Ich habe kein [Geld] dabei.|I don't have any money on me.
+der Euro|Euro|euro|Das kostet zehn [Euro].|That costs ten euros.
+teuer||expensive|Die Wohnung ist zu [teuer].|The flat is too expensive.
+billig||cheap|Das T-Shirt war sehr [billig].|The T-shirt was really cheap.
+die Kasse|Kassen|checkout / till|Bitte zahlen Sie an [der Kasse].|Please pay at the checkout.
+die Karte|Karten|card / ticket / map|Zahlen Sie bar oder mit [Karte]?|Are you paying cash or by card?
+bar||(in) cash|Ich zahle [bar].|I'll pay cash.
+die Tüte|Tüten|(shopping) bag|Brauchen Sie [eine Tüte]?|Do you need a bag?
+brauchen||to need|Ich [brauche] einen neuen Laptop.|I need a new laptop.
+möchten||would like|Ich [möchte] ein Kilo Tomaten.|I'd like a kilo of tomatoes.
+das Stück|Stücke|piece|Ich nehme [ein Stück] Kuchen.|I'll have a piece of cake.
+offen||open|Ist die Apotheke heute [offen]?|Is the pharmacy open today?
+geschlossen||closed|Sonntags ist alles [geschlossen].|On Sundays everything is closed.
+die Größe|Größen|size|Haben Sie das in [einer anderen Größe]?|Do you have this in another size?
+anprobieren||to try on|Kann ich das [anprobieren]?|Can I try this on?
+die Kleidung||clothes|Ich kaufe [Kleidung] meistens online.|I mostly buy clothes online.
+die Hose|Hosen|trousers|[Die Hose] ist zu lang.|The trousers are too long.
+das Hemd|Hemden|shirt|Für das Interview trage ich [ein Hemd].|I'm wearing a shirt for the interview.
+der Schuh|Schuhe|shoe|Diese [Schuhe] sind bequem.|These shoes are comfortable.
+die Jacke|Jacken|jacket|Nimm [eine Jacke] mit, es ist kalt.|Take a jacket, it's cold.
+das Angebot|Angebote|offer / special deal|Butter ist heute [im Angebot].|Butter is on special offer today.
+die Bäckerei|Bäckereien|bakery|[Die Bäckerei] macht um sechs auf.|The bakery opens at six.
+
+# A1 | 🏠 | Wohnung & Zuhause
+die Wohnung|Wohnungen|flat / apartment|Ich suche [eine Wohnung] in Köln.|I'm looking for a flat in Cologne.
+das Zimmer|Zimmer|room|[Das Zimmer] ist 15 Quadratmeter groß.|The room is 15 square metres.
+die WG|WGs|shared flat|Ich wohne in [einer WG] mit drei Leuten.|I live in a shared flat with three people.
+die Küche|Küchen|kitchen|[Die Küche] teilen wir.|We share the kitchen.
+das Bad|Bäder|bathroom|[Das Bad] ist gleich links.|The bathroom is right on the left.
+das Schlafzimmer|Schlafzimmer|bedroom|[Das Schlafzimmer] ist sehr hell.|The bedroom is very bright.
+das Wohnzimmer|Wohnzimmer|living room|Wir sitzen im [Wohnzimmer].|We're sitting in the living room.
+die Miete|Mieten|rent|[Die Miete] ist 600 Euro warm.|The rent is 600 euros including heating.
+der Vermieter|Vermieter|landlord|Ich muss [den Vermieter] anrufen.|I have to call the landlord.
+der Schlüssel|Schlüssel|key|Ich finde [meinen Schlüssel] nicht.|I can't find my key.
+die Tür|Türen|door|Mach bitte [die Tür] zu.|Please close the door.
+das Fenster|Fenster|window|Kann ich [das Fenster] aufmachen?|Can I open the window?
+der Tisch|Tische|table|Das Essen steht auf [dem Tisch].|The food is on the table.
+der Stuhl|Stühle|chair|Nimm dir [einen Stuhl].|Grab a chair.
+das Bett|Betten|bed|Ich gehe jetzt ins [Bett].|I'm going to bed now.
+die Lampe|Lampen|lamp|[Die Lampe] ist kaputt.|The lamp is broken.
+die Waschmaschine|Waschmaschinen|washing machine|[Die Waschmaschine] ist im Keller.|The washing machine is in the basement.
+der Kühlschrank|Kühlschränke|fridge|[Der Kühlschrank] ist leer.|The fridge is empty.
+der Müll||rubbish / trash|Kannst du [den Müll] rausbringen?|Can you take out the rubbish?
+putzen||to clean|Am Samstag [putzen] wir die Wohnung.|On Saturday we clean the flat.
+aufräumen||to tidy up|Ich muss mein Zimmer [aufräumen].|I have to tidy my room.
+die Heizung|Heizungen|heating / radiator|[Die Heizung] funktioniert nicht.|The heating isn't working.
+kaputt||broken|Mein Handy ist [kaputt].|My phone is broken.
+das Haus|Häuser|house|[Das Haus] ist sehr alt.|The house is very old.
+die Treppe|Treppen|stairs|Wir nehmen [die Treppe].|We'll take the stairs.
+der Aufzug|Aufzüge|lift / elevator|Gibt es hier [einen Aufzug]?|Is there a lift here?
+hell||bright / light|Die Wohnung ist schön [hell].|The flat is nice and bright.
+ruhig||quiet / calm|Die Straße ist sehr [ruhig].|The street is very quiet.
+laut||loud / noisy|Die Nachbarn sind oft [laut].|The neighbours are often loud.
+gemütlich||cosy|Dein Zimmer ist richtig [gemütlich].|Your room is really cosy.
+das Internet||internet|[Das Internet] ist heute sehr langsam.|The internet is very slow today.
+
+# A1 | 🚆 | Unterwegs
+der Bahnhof|Bahnhöfe|train station|Wie komme ich zum [Bahnhof]?|How do I get to the station?
+der Zug|Züge|train|[Der Zug] nach Berlin fährt von Gleis 5 ab.|The train to Berlin leaves from platform 5.
+der Bus|Busse|bus|Ich nehme [den Bus] um 7:15.|I take the 7:15 bus.
+die U-Bahn|U-Bahnen|underground / subway|Mit [der U-Bahn] bin ich in zehn Minuten da.|By underground I'll be there in ten minutes.
+die Haltestelle|Haltestellen|stop (bus/tram)|Wo ist [die nächste Haltestelle]?|Where is the nearest stop?
+das Ticket|Tickets|ticket|Hast du schon [ein Ticket]?|Do you already have a ticket?
+fahren||to go / to drive / to ride|Ich [fahre] mit dem Fahrrad zur Arbeit.|I cycle to work.
+das Fahrrad|Fahrräder|bike|[Mein Fahrrad] ist kaputt.|My bike is broken.
+das Auto|Autos|car|Hast du [ein Auto]?|Do you have a car?
+gehen||to go / to walk|[Gehen] wir zusammen?|Shall we go together?
+zu Fuß||on foot|Ich gehe [zu Fuß], es ist nicht weit.|I'll walk, it isn't far.
+das Gleis|Gleise|platform / track|Von welchem [Gleis] fährt der Zug ab?|Which platform does the train leave from?
+die Abfahrt|Abfahrten|departure|[Die Abfahrt] ist um 9:30.|Departure is at 9:30.
+die Ankunft|Ankünfte|arrival|[Die Ankunft] in Hamburg ist um 14 Uhr.|Arrival in Hamburg is at 2 pm.
+die Verspätung|Verspätungen|delay|Der Zug hat 20 Minuten [Verspätung].|The train is 20 minutes late.
+umsteigen||to change (trains)|In Frankfurt müssen Sie [umsteigen].|You have to change in Frankfurt.
+links||left|Gehen Sie hier [links].|Turn left here.
+rechts||right|Die Apotheke ist [rechts].|The pharmacy is on the right.
+geradeaus||straight ahead|Immer [geradeaus], dann sehen Sie es.|Keep going straight ahead, then you'll see it.
+weit||far|Ist es [weit] von hier?|Is it far from here?
+nah||near / close|Der Supermarkt ist ganz [nah].|The supermarket is really close.
+die Straße|Straßen|street / road|In welcher [Straße] wohnst du?|Which street do you live on?
+der Flughafen|Flughäfen|airport|Ich fahre mit dem Taxi zum [Flughafen].|I'm taking a taxi to the airport.
+die Reise|Reisen|trip / journey|Gute [Reise]!|Have a good trip!
+der Urlaub|Urlaube|holiday / vacation|Im August mache ich [Urlaub].|In August I'm going on holiday.
+das Hotel|Hotels|hotel|[Das Hotel] ist direkt am Bahnhof.|The hotel is right by the station.
+der Koffer|Koffer|suitcase|[Mein Koffer] ist zu schwer.|My suitcase is too heavy.
+ankommen||to arrive|Schreib mir, wenn du [ankommst].|Text me when you arrive.
+der Weg|Wege|way / path|Kannst du mir [den Weg] zeigen?|Can you show me the way?
+
+# A1 | 💼 | Arbeit & Uni
+die Arbeit|Arbeiten|work|[Die Arbeit] macht mir Spaß.|I enjoy my work.
+der Job|Jobs|job|Ich suche [einen Job] als Werkstudent.|I'm looking for a job as a working student.
+die Firma|Firmen|company / firm|Ich arbeite bei [einer großen Firma].|I work at a big company.
+das Büro|Büros|office|Ich bin heute nicht im [Büro].|I'm not in the office today.
+der Kollege|Kollegen|colleague (male)|[Mein Kollege] hilft mir oft.|My colleague often helps me.
+die Kollegin|Kolleginnen|colleague (female)|[Meine Kollegin] ist heute krank.|My colleague is off sick today.
+der Chef|Chefs|boss (male)|[Der Chef] ist im Meeting.|The boss is in a meeting.
+die Chefin|Chefinnen|boss (female)|[Meine Chefin] ist sehr freundlich.|My boss is very friendly.
+der Computer|Computer|computer|[Mein Computer] ist sehr langsam.|My computer is very slow.
+das Handy|Handys|mobile phone|Ich habe [mein Handy] zu Hause vergessen.|I left my phone at home.
+anrufen||to call (on the phone)|Kann ich Sie morgen [anrufen]?|Can I call you tomorrow?
+schreiben||to write|Ich [schreibe] dir später.|I'll write to you later.
+lesen||to read|Hast du meine Mail [gelesen]?|Have you read my email?
+fertig||finished / ready|Ich bin gleich [fertig].|I'll be finished in a moment.
+die Frage|Fragen|question|Ich habe [eine Frage].|I have a question.
+fragen||to ask|Kann ich dich etwas [fragen]?|Can I ask you something?
+antworten||to answer / to reply|Bitte [antworten] Sie bis Freitag.|Please reply by Friday.
+helfen||to help|Kannst du mir kurz [helfen]?|Can you help me for a sec?
+die Uni|Unis|university (informal)|Ich fahre jetzt zur [Uni].|I'm heading to uni now.
+der Kurs|Kurse|course / class|[Der Kurs] beginnt um neun.|The course starts at nine.
+die Prüfung|Prüfungen|exam|Morgen habe ich [eine Prüfung].|I have an exam tomorrow.
+verstehen||to understand|Das [verstehe] ich nicht.|I don't understand that.
+wiederholen||to repeat|Können Sie das bitte [wiederholen]?|Could you repeat that, please?
+langsam||slow / slowly|Bitte sprechen Sie [langsam].|Please speak slowly.
+das Formular|Formulare|form|Bitte füllen Sie [das Formular] aus.|Please fill in the form.
+unterschreiben||to sign|Bitte hier [unterschreiben].|Please sign here.
+der Feierabend|Feierabende|end of the workday|Schönen [Feierabend]!|Enjoy your evening off!
+frei||free / off|Morgen habe ich [frei].|I'm off tomorrow.
+das Meeting|Meetings|meeting|[Das Meeting] fängt gleich an.|The meeting is about to start.
+
+# A1 | 🩺 | Körper & Gesundheit
+krank||ill / sick|Ich bin heute [krank].|I'm ill today.
+gesund||healthy|Bleib [gesund]!|Stay healthy!
+der Arzt|Ärzte|doctor (male)|Du solltest zum [Arzt] gehen.|You should go to the doctor.
+die Ärztin|Ärztinnen|doctor (female)|[Die Ärztin] hat mich krankgeschrieben.|The doctor signed me off sick.
+die Apotheke|Apotheken|pharmacy|Wo ist [die nächste Apotheke]?|Where's the nearest pharmacy?
+das Medikament|Medikamente|medicine|Nehmen Sie [das Medikament] dreimal am Tag.|Take the medicine three times a day.
+die Tablette|Tabletten|pill / tablet|Ich nehme [eine Tablette] gegen Kopfschmerzen.|I'm taking a pill for my headache.
+der Kopf|Köpfe|head|[Mein Kopf] tut weh.|My head hurts.
+die Kopfschmerzen||headache|Ich habe [Kopfschmerzen].|I have a headache.
+der Bauch|Bäuche|stomach / belly|Ich habe Schmerzen im [Bauch].|I have a pain in my stomach.
+der Rücken|Rücken|back|[Mein Rücken] tut vom Sitzen weh.|My back hurts from sitting.
+das Auge|Augen|eye|Sie hat blaue [Augen].|She has blue eyes.
+die Hand|Hände|hand|Wasch dir [die Hände]!|Wash your hands!
+das Bein|Beine|leg|Ich habe mir [das Bein] gebrochen.|I broke my leg.
+der Zahn|Zähne|tooth|Mir tut [ein Zahn] weh.|One of my teeth hurts.
+das Fieber||fever|Das Kind hat [Fieber].|The child has a fever.
+die Erkältung|Erkältungen|cold (illness)|Ich habe [eine Erkältung].|I have a cold.
+wehtun||to hurt|Das kann [wehtun].|That can hurt.
+die Praxis|Praxen|doctor's practice|[Die Praxis] ist heute geschlossen.|The practice is closed today.
+müde||tired|Ich bin so [müde].|I'm so tired.
+schlafen||to sleep|Hast du gut [geschlafen]?|Did you sleep well?
+der Sport||sport / exercise|Ich mache dreimal pro Woche [Sport].|I exercise three times a week.
+die Krankenkasse|Krankenkassen|health insurance (company)|Bei welcher [Krankenkasse] sind Sie?|Which health insurer are you with?
+der Notfall|Notfälle|emergency|Das ist [ein Notfall]!|This is an emergency!
+die Hilfe||help|Ich brauche [Hilfe].|I need help.
+
+# A1 | ⚙️ | Wichtige Verben
+sein||to be|Wir [sind] gleich da.|We'll be there in a moment.
+haben||to have|[Hast] du kurz Zeit?|Do you have a minute?
+machen||to do / to make|Was [machst] du am Wochenende?|What are you doing at the weekend?
+können||can / to be able to|Ich [kann] leider nicht kommen.|Unfortunately I can't come.
+müssen||must / to have to|Ich [muss] jetzt los.|I have to go now.
+wollen||to want|[Willst] du mitkommen?|Do you want to come along?
+dürfen||may / to be allowed to|[Darf] ich hier parken?|Am I allowed to park here?
+sollen||should / to be supposed to|Was [soll] ich mitbringen?|What should I bring?
+geben||to give|Kannst du mir das Salz [geben]?|Can you pass me the salt?
+nehmen||to take|Ich [nehme] die Pizza.|I'll have the pizza.
+finden||to find / to think|Wie [findest] du das?|What do you think of it?
+suchen||to look for|Ich [suche] meine Brille.|I'm looking for my glasses.
+sehen||to see|[Siehst] du das Schild?|Do you see the sign?
+hören||to hear / to listen|Ich [höre] gern Musik.|I like listening to music.
+sagen||to say|Was hast du [gesagt]?|What did you say?
+wissen||to know (a fact)|Ich [weiß] es nicht.|I don't know.
+denken||to think|Ich [denke], das ist richtig.|I think that's right.
+glauben||to believe / to think|Ich [glaube], er kommt später.|I think he's coming later.
+warten||to wait|Ich [warte] auf den Bus.|I'm waiting for the bus.
+bleiben||to stay|Ich [bleibe] heute zu Hause.|I'm staying at home today.
+mögen||to like|Ich [mag] keinen Fisch.|I don't like fish.
+spielen||to play|Wir [spielen] am Sonntag Fußball.|We play football on Sunday.
+öffnen||to open|Der Laden [öffnet] um neun.|The shop opens at nine.
+zeigen||to show|Kannst du mir das [zeigen]?|Can you show me that?
+bringen||to bring|Kannst du mir einen Kaffee [bringen]?|Can you bring me a coffee?
+treffen||to meet|Wir [treffen] uns um sechs.|We're meeting at six.
+beginnen||to begin / to start|Der Film [beginnt] um acht.|The film starts at eight.
+aufstehen||to get up|Ich muss morgen um sechs [aufstehen].|I have to get up at six tomorrow.
+leben||to live|Ich [lebe] seit zwei Jahren in Deutschland.|I've been living in Germany for two years.
+schmecken||to taste|Wie [schmeckt] es dir?|How do you like the food?
+gefallen||to please / to like|Die Stadt [gefällt] mir sehr.|I really like the city.
+
+# A1 | 🧩 | Kleine Wörter
+und||and|Ich trinke Kaffee [und] esse ein Brötchen.|I drink coffee and eat a roll.
+aber||but|Ich möchte kommen, [aber] ich habe keine Zeit.|I'd like to come, but I don't have time.
+oder||or|Kaffee [oder] Tee?|Coffee or tea?
+auch||also / too|Ich komme [auch] mit.|I'm coming along too.
+sehr||very|Das ist [sehr] nett von dir.|That's very kind of you.
+nicht||not|Das ist [nicht] mein Problem.|That's not my problem.
+kein||no / not a|Ich habe [keine] Lust.|I don't feel like it.
+hier||here|Ist der Platz [hier] frei?|Is this seat free?
+dort||there|Der Bäcker ist [dort] drüben.|The bakery is over there.
+wer||who|[Wer] ist das?|Who is that?
+was||what|[Was] möchtest du?|What would you like?
+wo||where|[Wo] wohnst du?|Where do you live?
+woher||where from|[Woher] kommen Sie?|Where are you from?
+wohin||where to|[Wohin] fährst du im Urlaub?|Where are you going on holiday?
+wie||how|[Wie] heißt das auf Deutsch?|What's that called in German?
+warum||why|[Warum] bist du so spät?|Why are you so late?
+wie viel||how much|[Wie viel] kostet das Ticket?|How much does the ticket cost?
+mit||with|Ich gehe [mit] meinen Kollegen essen.|I'm going to eat with my colleagues.
+ohne||without|Einen Kaffee [ohne] Zucker, bitte.|A coffee without sugar, please.
+für||for|Das ist [für] dich.|That's for you.
+von||from / of|Das ist ein Geschenk [von] meiner Mutter.|That's a present from my mother.
+nach||after / to (a place)|[Nach] der Arbeit gehe ich einkaufen.|After work I go shopping.
+vor||before / in front of / ago|Ich habe ihn [vor] zwei Tagen gesehen.|I saw him two days ago.
+viel||much / a lot|Ich habe heute [viel] zu tun.|I have a lot to do today.
+wenig||little / few|Ich habe [wenig] Zeit.|I have little time.
+alles||everything|[Alles] klar!|Got it!
+etwas||something|Möchtest du [etwas] essen?|Would you like something to eat?
+nichts||nothing|Ich habe [nichts] gehört.|I didn't hear anything.
+noch||still / yet / another|Ich bin [noch] im Büro.|I'm still at the office.
+schon||already|Bist du [schon] da?|Are you there already?
+gern||gladly / to like doing|Ich koche [gern].|I like cooking.
+vielleicht||maybe|[Vielleicht] komme ich später.|Maybe I'll come later.
+natürlich||of course|[Natürlich] helfe ich dir!|Of course I'll help you!
+genau||exactly|[Genau], das meine ich!|Exactly, that's what I mean!
+
+# A1 | 🎨 | Beschreiben & Wetter
+groß||big / tall|Die Wohnung ist [groß] genug.|The flat is big enough.
+klein||small / little|Mein Zimmer ist ziemlich [klein].|My room is quite small.
+neu||new|Ist das Handy [neu]?|Is that phone new?
+schön||beautiful / nice|Was für ein [schöner] Tag!|What a beautiful day!
+schlecht||bad|Das Wetter ist heute [schlecht].|The weather is bad today.
+richtig||correct / right|Das ist [richtig].|That's right.
+falsch||wrong|Die Nummer ist [falsch].|The number is wrong.
+leicht||easy / light|Die Aufgabe war [leicht].|The task was easy.
+schwer||difficult / heavy|Deutsch ist nicht so [schwer].|German isn't that difficult.
+schnell||fast / quick|Kannst du [schnell] kommen?|Can you come quickly?
+kalt||cold|Heute ist es sehr [kalt].|It's very cold today.
+warm||warm|Im Büro ist es zu [warm].|It's too warm in the office.
+heiß||hot|Vorsicht, der Tee ist [heiß]!|Careful, the tea is hot!
+das Wetter||weather|Wie ist [das Wetter] morgen?|What's the weather like tomorrow?
+die Sonne||sun|[Die Sonne] scheint.|The sun is shining.
+der Regen||rain|Morgen gibt es [Regen].|There'll be rain tomorrow.
+nett||nice / kind|Deine Kollegen sind sehr [nett].|Your colleagues are very nice.
+freundlich||friendly|Die Leute hier sind [freundlich].|The people here are friendly.
+glücklich||happy|Ich bin hier sehr [glücklich].|I'm very happy here.
+traurig||sad|Warum bist du so [traurig]?|Why are you so sad?
+toll||great|Das ist eine [tolle] Idee!|That's a great idea!
+interessant||interesting|Der Vortrag war sehr [interessant].|The talk was very interesting.
+wichtig||important|Das ist sehr [wichtig].|That's very important.
+lang||long|Der Tag war sehr [lang].|It was a very long day.
+kurz||short / brief|Hast du [kurz] Zeit?|Do you have a moment?
+jung||young|Sie ist noch sehr [jung].|She's still very young.
+voll||full|Der Zug ist total [voll].|The train is completely full.
+leer||empty|Mein Akku ist fast [leer].|My battery is almost dead.
+sauber||clean|Die Küche ist wieder [sauber].|The kitchen is clean again.
+schmutzig||dirty|Die Fenster sind [schmutzig].|The windows are dirty.
+die Farbe|Farben|colour|Welche [Farbe] hat dein Auto?|What colour is your car?
+rot||red|Die Ampel ist [rot].|The traffic light is red.
+blau||blue|Ich nehme den [blauen] Pullover.|I'll take the blue jumper.
+grün||green|Bei [Grün] darfst du gehen.|You can go when it's green.
+schwarz||black|Ich trinke meinen Kaffee [schwarz].|I drink my coffee black.
+weiß||white|Die Wände sind [weiß].|The walls are white.

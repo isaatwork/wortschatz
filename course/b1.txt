@@ -1,0 +1,376 @@
+# B1 | 💼 | Job & Karriere
+die Erfahrung|Erfahrungen|experience|Ich habe schon [Erfahrung] mit Python.|I already have experience with Python.
+die Ausbildung|Ausbildungen|vocational training / apprenticeship|Sie macht [eine Ausbildung] als Mechatronikerin.|She's doing an apprenticeship as a mechatronics technician.
+das Praktikum|Praktika|internship|Ich mache im Sommer [ein Praktikum] bei Siemens.|I'm doing an internship at Siemens in the summer.
+der Lebenslauf|Lebensläufe|CV / résumé|Schick mir mal [deinen Lebenslauf].|Send me your CV.
+das Anschreiben|Anschreiben|cover letter|[Das Anschreiben] sollte maximal eine Seite lang sein.|The cover letter should be one page at most.
+die Kenntnisse||knowledge / skills|Welche [Kenntnisse] brauche ich für die Stelle?|What skills do I need for the position?
+die Fähigkeit|Fähigkeiten|ability / skill|Sie hat [die Fähigkeit], komplexe Dinge einfach zu erklären.|She has the ability to explain complex things simply.
+der Arbeitgeber|Arbeitgeber|employer|[Mein Arbeitgeber] zahlt das Deutschlandticket.|My employer pays for the Deutschlandticket.
+der Arbeitnehmer|Arbeitnehmer|employee|Als [Arbeitnehmer] hast du Anspruch auf Urlaub.|As an employee you're entitled to holiday.
+die Arbeitszeit|Arbeitszeiten|working hours|Wir haben flexible [Arbeitszeiten].|We have flexible working hours.
+die Gleitzeit||flexitime|Bei uns gibt es [Gleitzeit].|We have flexitime.
+die Probezeit|Probezeiten|probation period|[Die Probezeit] dauert sechs Monate.|The probation period lasts six months.
+kündigen||to quit / to hand in your notice|Ich habe meinen Job [gekündigt].|I quit my job.
+die Kündigung|Kündigungen|termination / notice|Er hat [die Kündigung] bekommen.|He was given notice.
+die Beförderung|Beförderungen|promotion|Herzlichen Glückwunsch zur [Beförderung]!|Congratulations on your promotion!
+die Gehaltserhöhung|Gehaltserhöhungen|pay rise|Ich will nach [einer Gehaltserhöhung] fragen.|I want to ask for a pay rise.
+verhandeln||to negotiate|Du solltest dein Gehalt [verhandeln].|You should negotiate your salary.
+die Verantwortung|Verantwortungen|responsibility|Sie trägt [die Verantwortung] für das Projekt.|She is responsible for the project.
+zuständig||responsible (in charge)|Wer ist hier [zuständig]?|Who's in charge here?
+der Termindruck||deadline pressure|Wir arbeiten gerade unter [Termindruck].|We're working under deadline pressure at the moment.
+die Leistung|Leistungen|performance / achievement|[Deine Leistung] war super.|Your performance was great.
+die Karriere|Karrieren|career|Sie hat [Karriere] bei Bosch gemacht.|She built a career at Bosch.
+selbstständig||self-employed / independent|Ich möchte mich später [selbstständig] machen.|Later I'd like to become self-employed.
+gründen||to found / to start (a company)|Er hat letztes Jahr ein Start-up [gegründet].|He founded a start-up last year.
+das Unternehmen|Unternehmen|company / enterprise|[Das Unternehmen] hat 5.000 Mitarbeiter.|The company has 5,000 employees.
+die Branche|Branchen|industry / sector|In welcher [Branche] arbeitest du?|Which industry do you work in?
+der Werkstudent|Werkstudenten|working student|Als [Werkstudent] darf ich 20 Stunden pro Woche arbeiten.|As a working student I'm allowed to work 20 hours a week.
+das Zeugnis|Zeugnisse|reference / certificate / report|Ich brauche noch [ein Zeugnis] von meinem alten Job.|I still need a reference from my old job.
+der Erfolg|Erfolge|success|Viel [Erfolg] beim Vorstellungsgespräch!|Good luck with the job interview!
+die Atmosphäre|Atmosphären|atmosphere|[Die Atmosphäre] im Team ist sehr gut.|The atmosphere in the team is very good.
+
+# B1 | 🗣️ | Meetings & Diskussionen
+die Tagesordnung|Tagesordnungen|agenda|Was steht heute auf [der Tagesordnung]?|What's on the agenda today?
+das Protokoll|Protokolle|minutes (of a meeting)|Wer schreibt heute [das Protokoll]?|Who's taking the minutes today?
+die Präsentation|Präsentationen|presentation|Ich halte morgen [eine Präsentation].|I'm giving a presentation tomorrow.
+das Ergebnis|Ergebnisse|result|Wir besprechen [die Ergebnisse] am Freitag.|We'll discuss the results on Friday.
+das Ziel|Ziele|goal / target|[Unser Ziel] ist, im März fertig zu sein.|Our goal is to be finished in March.
+der Vorschlag|Vorschläge|suggestion / proposal|Ich habe [einen Vorschlag].|I have a suggestion.
+vorschlagen||to suggest|Was würdest du [vorschlagen]?|What would you suggest?
+die Entscheidung|Entscheidungen|decision|Wir müssen heute [eine Entscheidung] treffen.|We have to make a decision today.
+die Diskussion|Diskussionen|discussion|[Die Diskussion] hat zu lange gedauert.|The discussion went on too long.
+diskutieren||to discuss / to debate|Darüber können wir später [diskutieren].|We can discuss that later.
+zustimmen||to agree|Da kann ich dir nur [zustimmen].|I can only agree with you there.
+widersprechen||to contradict / to disagree|Da muss ich [widersprechen].|I have to disagree there.
+der Punkt|Punkte|point|Das ist [ein guter Punkt].|That's a good point.
+das Thema|Themen|topic / subject|Kommen wir zum nächsten [Thema].|Let's move on to the next topic.
+zusammenfassen||to summarise|Kannst du das kurz [zusammenfassen]?|Can you briefly summarise that?
+der Überblick|Überblicke|overview|Ich gebe euch einen kurzen [Überblick].|I'll give you a brief overview.
+die Rückmeldung|Rückmeldungen|feedback / response|Ich warte noch auf [eine Rückmeldung] vom Kunden.|I'm still waiting for feedback from the client.
+das Feedback||feedback|Danke für [dein Feedback]!|Thanks for your feedback!
+klären||to clarify / to sort out|Das müssen wir noch [klären].|We still need to clarify that.
+die Absprache|Absprachen|arrangement / agreement|Das machen wir nach [Absprache].|We'll do that by arrangement.
+der Zeitplan|Zeitpläne|schedule / timeline|Sind wir noch im [Zeitplan]?|Are we still on schedule?
+die Priorität|Prioritäten|priority|Das hat jetzt höchste [Priorität].|That's top priority now.
+verantwortlich||responsible|Wer ist [verantwortlich] für das Budget?|Who's responsible for the budget?
+das Budget|Budgets|budget|[Das Budget] ist leider begrenzt.|Unfortunately the budget is limited.
+die Zusammenarbeit||cooperation / collaboration|Danke für [die gute Zusammenarbeit]!|Thanks for the good collaboration!
+gemeinsam||together / joint|Wir finden [gemeinsam] eine Lösung.|We'll find a solution together.
+der Kompromiss|Kompromisse|compromise|Lass uns [einen Kompromiss] finden.|Let's find a compromise.
+die Deadline|Deadlines|deadline|[Die Deadline] ist nächsten Montag.|The deadline is next Monday.
+die Folie|Folien|slide (in a presentation)|Auf [der nächsten Folie] sehen Sie die Zahlen.|On the next slide you can see the figures.
+die Anmerkung|Anmerkungen|comment / remark|Ich habe noch [eine kurze Anmerkung].|I have one more brief comment.
+
+# B1 | 🎓 | Studium & Weiterbildung
+das Studium|Studien|(university) studies|[Mein Studium] dauert noch zwei Semester.|My studies last another two semesters.
+das Semester|Semester|semester|Im nächsten [Semester] schreibe ich meine Bachelorarbeit.|Next semester I'm writing my bachelor's thesis.
+die Vorlesung|Vorlesungen|lecture|[Die Vorlesung] fängt um 8:15 an.|The lecture starts at 8:15.
+das Seminar|Seminare|seminar|Im [Seminar] müssen wir viel diskutieren.|In the seminar we have to discuss a lot.
+die Hausarbeit|Hausarbeiten|term paper|Ich schreibe gerade [eine Hausarbeit].|I'm writing a term paper right now.
+die Abschlussarbeit|Abschlussarbeiten|final thesis|Ich schreibe [meine Abschlussarbeit] bei einer Firma.|I'm writing my thesis at a company.
+der Abschluss|Abschlüsse|degree / qualification|Welchen [Abschluss] hast du?|What degree do you have?
+der Professor|Professoren|professor|[Der Professor] spricht sehr schnell.|The professor speaks very fast.
+die Note|Noten|grade / mark|Ich habe [eine gute Note] bekommen.|I got a good grade.
+bestehen||to pass (an exam)|Ich habe die Prüfung [bestanden]!|I passed the exam!
+durchfallen||to fail (an exam)|Er ist leider [durchgefallen].|Unfortunately he failed.
+sich einschreiben||to enrol|Bis wann muss ich mich [einschreiben]?|When do I have to enrol by?
+das Stipendium|Stipendien|scholarship|Sie hat [ein Stipendium] bekommen.|She got a scholarship.
+die Bibliothek|Bibliotheken|library|Ich lerne heute in [der Bibliothek].|I'm studying in the library today.
+die Mensa|Mensen|university canteen|Treffen wir uns in [der Mensa]?|Shall we meet at the uni canteen?
+das Fach|Fächer|subject|Welches [Fach] studierst du?|Which subject are you studying?
+die Weiterbildung|Weiterbildungen|further training|Die Firma bezahlt mir [eine Weiterbildung].|The company is paying for further training for me.
+das Zertifikat|Zertifikate|certificate|Nach dem Kurs bekommst du [ein Zertifikat].|After the course you get a certificate.
+das Wissen||knowledge|Ich möchte [mein Wissen] erweitern.|I want to expand my knowledge.
+üben||to practise|Ich [übe] jeden Tag zehn Minuten Aussprache.|I practise pronunciation for ten minutes every day.
+die Aussprache|Aussprachen|pronunciation|[Deine Aussprache] ist schon sehr gut.|Your pronunciation is already very good.
+der Fehler|Fehler|mistake / error|Ich mache noch viele [Fehler].|I still make a lot of mistakes.
+korrigieren||to correct|Kannst du meinen Text [korrigieren]?|Can you correct my text?
+die Übung|Übungen|exercise / practice|[Übung] macht den Meister.|Practice makes perfect.
+die Grammatik||grammar|[Die Grammatik] ist am Anfang schwer.|The grammar is hard at the beginning.
+der Wortschatz||vocabulary|Mit dieser App erweitere ich [meinen Wortschatz].|I'm expanding my vocabulary with this app.
+das Referat|Referate|presentation (school / uni)|Ich halte nächste Woche [ein Referat].|I'm giving a presentation in class next week.
+die Gruppenarbeit|Gruppenarbeiten|group work|Wir machen das in [Gruppenarbeit].|We'll do this as group work.
+die Forschung|Forschungen|research|Sie arbeitet in [der Forschung].|She works in research.
+das Labor|Labore|lab|Heute haben wir den ganzen Tag [Labor].|Today we have lab all day.
+
+# B1 | 📄 | Verträge & Behörden
+die Kündigungsfrist|Kündigungsfristen|notice period|[Die Kündigungsfrist] beträgt drei Monate.|The notice period is three months.
+die Bedingung|Bedingungen|condition|Unter [einer Bedingung]: Du kochst heute.|On one condition: you're cooking today.
+der Anspruch|Ansprüche|entitlement / claim|Haben Sie [Anspruch] auf Wohngeld?|Are you entitled to housing benefit?
+das Recht|Rechte|right / law|Du hast [das Recht], Nein zu sagen.|You have the right to say no.
+die Pflicht|Pflichten|duty / obligation|Die Anmeldung ist [Pflicht].|Registration is compulsory.
+verpflichtet||obliged|Sie sind [verpflichtet], sich anzumelden.|You are obliged to register.
+erlaubt||allowed|Ist Rauchen hier [erlaubt]?|Is smoking allowed here?
+verboten||forbidden|Parken ist hier [verboten].|Parking is forbidden here.
+die Genehmigung|Genehmigungen|permit / approval|Dafür brauchen Sie [eine Genehmigung].|You need a permit for that.
+die Behörde|Behörden|(government) authority|Welche [Behörde] ist dafür zuständig?|Which authority is responsible for that?
+die Ausländerbehörde|Ausländerbehörden|immigration office|Ich habe einen Termin bei [der Ausländerbehörde].|I have an appointment at the immigration office.
+verlängern||to extend|Ich muss meinen Aufenthaltstitel [verlängern].|I have to extend my residence permit.
+der Nachweis|Nachweise|proof / evidence|Bitte bringen Sie [einen Nachweis] über Ihr Einkommen mit.|Please bring proof of your income.
+das Einkommen|Einkommen|income|Wie hoch ist [Ihr Einkommen]?|What is your income?
+die Steuererklärung|Steuererklärungen|tax return|Ich mache gerade [meine Steuererklärung].|I'm doing my tax return right now.
+die Bescheinigung|Bescheinigungen|certificate / written confirmation|Ich brauche [eine Bescheinigung] vom Arbeitgeber.|I need a certificate from my employer.
+der Bescheid|Bescheide|official notice / decision|Ich habe [den Bescheid] vom Amt bekommen.|I've received the official notice from the office.
+der Widerspruch|Widersprüche|objection / appeal|Gegen den Bescheid können Sie [Widerspruch] einlegen.|You can lodge an objection against the decision.
+die Krankenversicherung|Krankenversicherungen|health insurance|In Deutschland ist [die Krankenversicherung] Pflicht.|In Germany health insurance is compulsory.
+die Rente|Renten|pension|Mit 67 gehe ich in [Rente].|I'll retire at 67.
+die Agentur für Arbeit||job centre (Federal Employment Agency)|Ich habe einen Termin bei [der Agentur für Arbeit].|I have an appointment at the job centre.
+die Wohnungsgeberbestätigung|Wohnungsgeberbestätigungen|landlord's confirmation (for registration)|Für die Anmeldung brauchen Sie [die Wohnungsgeberbestätigung].|For registration you need the landlord's confirmation.
+der Datenschutz||data protection|Das geht wegen [Datenschutz] nicht.|That's not possible because of data protection.
+die Vollmacht|Vollmachten|authorisation / power of attorney|Mit [einer Vollmacht] kann meine Freundin das abholen.|With an authorisation my friend can pick it up.
+offiziell||official|Ist das schon [offiziell]?|Is that official yet?
+persönlich||in person / personal|Sie müssen [persönlich] vorbeikommen.|You have to come in person.
+die Strafe|Strafen|fine / penalty|Ohne Ticket zahlst du 60 Euro [Strafe].|Without a ticket you pay a 60-euro fine.
+die Polizei||police|Ruf [die Polizei]!|Call the police!
+
+# B1 | 🧹 | Haushalt & Nachbarn
+der Haushalt|Haushalte|household / housework|Wir teilen uns [den Haushalt].|We share the housework.
+die Hausordnung|Hausordnungen|house rules|Laut [Hausordnung] ist ab 22 Uhr Ruhe.|According to the house rules it's quiet from 10 pm.
+sich beschweren||to complain|Der Nachbar hat sich über den Lärm [beschwert].|The neighbour complained about the noise.
+der Lärm||noise|Ich kann bei dem [Lärm] nicht schlafen.|I can't sleep with this noise.
+stören||to disturb|[Störe] ich gerade?|Am I disturbing you?
+der Schaden|Schäden|damage|Wer zahlt [den Schaden]?|Who's paying for the damage?
+der Schimmel||mould|Im Bad ist [Schimmel].|There's mould in the bathroom.
+lüften||to air (a room)|Du musst jeden Tag [lüften].|You have to air the flat every day.
+heizen||to heat|Wir [heizen] nur abends.|We only put the heating on in the evenings.
+der Verbrauch||consumption|[Unser Verbrauch] ist zu hoch.|Our consumption is too high.
+die Abrechnung|Abrechnungen|statement / final bill|Wir haben [die Abrechnung] für die Nebenkosten bekommen.|We received the utilities statement.
+nachzahlen||to pay extra (afterwards)|Wir müssen 200 Euro [nachzahlen].|We have to pay an extra 200 euros.
+die Reparatur|Reparaturen|repair|[Die Reparatur] kostet 150 Euro.|The repair costs 150 euros.
+der Handwerker|Handwerker|tradesperson|[Der Handwerker] kommt am Dienstag.|The tradesman is coming on Tuesday.
+das Werkzeug|Werkzeuge|tool(s)|Hast du [Werkzeug] da?|Do you have any tools?
+die Glühbirne|Glühbirnen|light bulb|Ich muss [die Glühbirne] wechseln.|I have to change the light bulb.
+die Steckdose|Steckdosen|socket|Wo ist hier [eine Steckdose]?|Where's a socket around here?
+das Ladekabel|Ladekabel|charging cable|Hast du [ein Ladekabel] für mich?|Do you have a charging cable for me?
+der Staubsauger|Staubsauger|vacuum cleaner|[Der Staubsauger] steht im Flur.|The vacuum cleaner is in the hallway.
+der Flur|Flure|hallway|Stell die Schuhe in [den Flur].|Put the shoes in the hallway.
+spülen||to wash up|Wer [spült] heute?|Who's doing the dishes today?
+die Spülmaschine|Spülmaschinen|dishwasher|Räum bitte [die Spülmaschine] aus.|Please empty the dishwasher.
+die Wäsche||laundry|Ich muss noch [Wäsche] waschen.|I still have to do the laundry.
+bügeln||to iron|Ich [bügle] nie.|I never iron.
+der Putzplan|Putzpläne|cleaning rota|Laut [Putzplan] bist du diese Woche dran.|According to the cleaning rota it's your turn this week.
+dran sein||to be someone's turn|Du bist [dran]!|It's your turn!
+die Nachbarschaft|Nachbarschaften|neighbourhood|Wir haben [eine tolle Nachbarschaft].|We have a great neighbourhood.
+das Treppenhaus|Treppenhäuser|stairwell|Die Fahrräder dürfen nicht im [Treppenhaus] stehen.|Bikes aren't allowed in the stairwell.
+die Mülltonne|Mülltonnen|bin|[Die Mülltonnen] werden am Dienstag geleert.|The bins are emptied on Tuesdays.
+der Biomüll||organic waste|Kaffeesatz kommt in [den Biomüll].|Coffee grounds go in the organic waste.
+
+# B1 | 🌍 | Umwelt & Gesellschaft
+die Umwelt||environment|Wir müssen [die Umwelt] schützen.|We have to protect the environment.
+der Klimawandel||climate change|[Der Klimawandel] ist ein großes Problem.|Climate change is a big problem.
+schützen||to protect|Wie kann man das Klima [schützen]?|How can we protect the climate?
+die Energie|Energien|energy|Wir sollten [Energie] sparen.|We should save energy.
+erneuerbar||renewable|Der Strom kommt aus [erneuerbaren] Energien.|The electricity comes from renewable energy.
+der Verkehr||traffic / transport|Morgens ist [der Verkehr] schrecklich.|The traffic is terrible in the mornings.
+öffentlich||public|Ich fahre meistens mit [öffentlichen] Verkehrsmitteln.|I mostly use public transport.
+das Verkehrsmittel|Verkehrsmittel|means of transport|Das Fahrrad ist [mein liebstes Verkehrsmittel].|The bike is my favourite way to get around.
+die Gesellschaft|Gesellschaften|society / company|Wir leben in [einer offenen Gesellschaft].|We live in an open society.
+die Politik||politics|Interessierst du dich für [Politik]?|Are you interested in politics?
+die Regierung|Regierungen|government|[Die Regierung] plant neue Gesetze.|The government is planning new laws.
+das Gesetz|Gesetze|law|[Das Gesetz] gilt ab Januar.|The law applies from January.
+die Wahl|Wahlen|election / choice|Gehst du zur [Wahl]?|Are you going to vote?
+wählen||to vote / to choose|Darfst du in Deutschland [wählen]?|Are you allowed to vote in Germany?
+die Demokratie|Demokratien|democracy|[Die Demokratie] braucht Menschen, die mitmachen.|Democracy needs people who take part.
+die Bevölkerung|Bevölkerungen|population|[Die Bevölkerung] wird immer älter.|The population is getting older and older.
+die Integration||integration|Sprache ist der Schlüssel zur [Integration].|Language is the key to integration.
+der Ausländer|Ausländer|foreigner|Viele [Ausländer] arbeiten in der Pflege.|Many foreigners work in care.
+die Heimat||home (country)|Ich vermisse manchmal [meine Heimat].|Sometimes I miss my home country.
+die Kultur|Kulturen|culture|Ich finde [die deutsche Kultur] spannend.|I find German culture fascinating.
+das Vorurteil|Vorurteile|prejudice|Das ist nur [ein Vorurteil].|That's just a prejudice.
+die Gleichberechtigung||equal rights / equality|[Gleichberechtigung] ist mir sehr wichtig.|Equal rights are very important to me.
+die Armut||poverty|Auch in Deutschland gibt es [Armut].|There's poverty in Germany too.
+die Arbeitslosigkeit||unemployment|[Die Arbeitslosigkeit] ist gesunken.|Unemployment has fallen.
+spenden||to donate|Ich [spende] jeden Monat an eine Organisation.|I donate to an organisation every month.
+ehrenamtlich||voluntary (unpaid)|Sie arbeitet [ehrenamtlich] bei der Tafel.|She volunteers at the food bank.
+die Nachhaltigkeit||sustainability|Unsere Firma achtet auf [Nachhaltigkeit].|Our company cares about sustainability.
+nachhaltig||sustainable|Ich versuche, [nachhaltiger] zu leben.|I'm trying to live more sustainably.
+das Plastik||plastic|Wir versuchen, weniger [Plastik] zu benutzen.|We're trying to use less plastic.
+die Zukunft||future|Was planst du für [die Zukunft]?|What are your plans for the future?
+
+# B1 | 📱 | Medien & Technik
+die Zeitung|Zeitungen|newspaper|Ich lese [die Zeitung] online.|I read the newspaper online.
+der Artikel|Artikel|article|Hast du [den Artikel] über die Bahn gelesen?|Have you read the article about Deutsche Bahn?
+die Sendung|Sendungen|programme / broadcast / parcel|[Die Sendung] kommt um 20 Uhr.|The programme is on at 8 pm.
+der Bericht|Berichte|report|Ich muss bis Freitag [einen Bericht] schreiben.|I have to write a report by Friday.
+die Werbung||advertising / ads|Auf YouTube gibt es zu viel [Werbung].|There are too many ads on YouTube.
+der Beitrag|Beiträge|post / contribution|[Dein Beitrag] auf LinkedIn war super.|Your LinkedIn post was great.
+posten||to post|Ich [poste] selten etwas.|I rarely post anything.
+die App|Apps|app|Mit [dieser App] lerne ich Deutsch.|I'm learning German with this app.
+herunterladen||to download|Du kannst die App kostenlos [herunterladen].|You can download the app for free.
+installieren||to install|Ich muss noch ein Update [installieren].|I still have to install an update.
+das Update|Updates|update|[Das Update] dauert zehn Minuten.|The update takes ten minutes.
+das WLAN||Wi-Fi|Wie ist das Passwort für [das WLAN]?|What's the Wi-Fi password?
+das Gerät|Geräte|device|[Das Gerät] lässt sich nicht einschalten.|The device won't switch on.
+einschalten||to switch on|Kannst du den Beamer [einschalten]?|Can you switch on the projector?
+ausschalten||to switch off|Bitte die Handys [ausschalten].|Please switch off your phones.
+der Akku|Akkus|(rechargeable) battery|[Mein Akku] ist gleich leer.|My battery is about to die.
+aufladen||to charge|Ich muss mein Handy [aufladen].|I need to charge my phone.
+sich einloggen||to log in|Ich kann mich nicht [einloggen].|I can't log in.
+die Daten||data|Wo werden [die Daten] gespeichert?|Where is the data stored?
+die Software||software|Wir benutzen [eine neue Software].|We're using new software.
+die Technik|Techniken|technology / technique|Ich interessiere mich für [Technik].|I'm interested in technology.
+programmieren||to program / to code|Kannst du [programmieren]?|Can you code?
+die Tastatur|Tastaturen|keyboard|[Die Tastatur] hat kein Ä.|The keyboard has no Ä.
+der Beamer|Beamer|projector|[Der Beamer] funktioniert nicht.|The projector isn't working.
+die Erfindung|Erfindungen|invention|Das Internet war [eine tolle Erfindung].|The internet was a great invention.
+die Entwicklung|Entwicklungen|development|Ich arbeite in [der Entwicklung].|I work in development.
+digital||digital|Bei uns läuft fast alles [digital].|Almost everything is digital here.
+die KI||AI (artificial intelligence)|[Die KI] schreibt mir die E-Mails.|The AI writes my emails for me.
+
+# B1 | 💬 | Meinung & Gespräch
+meinen||to think / to mean|Was [meinst] du dazu?|What do you think about it?
+die Ansicht|Ansichten|view / opinion|Ich bin [der Ansicht], dass wir warten sollten.|I'm of the opinion that we should wait.
+überzeugen||to convince|Du hast mich [überzeugt].|You've convinced me.
+überzeugt||convinced|Ich bin [überzeugt], dass es klappt.|I'm convinced it'll work.
+der Grund|Gründe|reason|Aus welchem [Grund]?|For what reason?
+das Argument|Argumente|argument (point)|Das ist [ein gutes Argument].|That's a good argument.
+der Vorteil|Vorteile|advantage|Der größte [Vorteil] ist die Flexibilität.|The biggest advantage is the flexibility.
+der Nachteil|Nachteile|disadvantage|Hat das auch [Nachteile]?|Are there any disadvantages too?
+einerseits||on the one hand|[Einerseits] verdient man gut, andererseits hat man wenig Zeit.|On the one hand you earn well, on the other you have little time.
+andererseits||on the other hand|Das Zimmer ist klein, [andererseits] ist es billig.|The room is small, but on the other hand it's cheap.
+recht haben||to be right|Da hast du [recht].|You're right there.
+die Kritik|Kritiken|criticism / review|Ich kann mit [Kritik] gut umgehen.|I can deal with criticism well.
+kritisieren||to criticise|Er [kritisiert] immer alles.|He always criticises everything.
+loben||to praise|Die Chefin hat mich heute [gelobt].|My boss praised me today.
+der Vorwurf|Vorwürfe|reproach / accusation|Das ist kein [Vorwurf], nur eine Frage.|That's not a criticism, just a question.
+das Missverständnis|Missverständnisse|misunderstanding|Das war nur [ein Missverständnis].|That was just a misunderstanding.
+der Streit||argument / quarrel|Wir hatten gestern [Streit].|We had an argument yesterday.
+sich streiten||to argue|Die Nachbarn [streiten] sich schon wieder.|The neighbours are arguing again.
+sich einigen||to reach an agreement|Wir haben uns auf Dienstag [geeinigt].|We agreed on Tuesday.
+der Eindruck|Eindrücke|impression|Ich habe [den Eindruck], dass er gestresst ist.|I get the impression that he's stressed.
+die Erwartung|Erwartungen|expectation|[Meine Erwartungen] waren zu hoch.|My expectations were too high.
+offen gesagt||frankly|[Offen gesagt] finde ich die Idee nicht gut.|Frankly, I don't think the idea is good.
+im Gegenteil||on the contrary|Nein, [im Gegenteil]!|No, on the contrary!
+auf jeden Fall||definitely / in any case|Ich komme [auf jeden Fall].|I'll definitely come.
+auf keinen Fall||no way / under no circumstances|Das machen wir [auf keinen Fall].|We're definitely not doing that.
+von mir aus||fine by me|[Von mir aus] können wir gehen.|Fine by me, we can go.
+klingen||to sound|Das [klingt] gut!|That sounds good!
+behaupten||to claim|Er [behauptet], er hat die Mail nie bekommen.|He claims he never got the email.
+zweifeln||to doubt|Ich [zweifle] daran.|I doubt it.
+
+# B1 | 🧠 | Körper & Wohlbefinden
+der Stress||stress|Ich habe gerade viel [Stress] bei der Arbeit.|I'm really stressed at work right now.
+gestresst||stressed|Du wirkst heute sehr [gestresst].|You seem very stressed today.
+sich entspannen||to relax|Am Wochenende will ich mich nur [entspannen].|At the weekend I just want to relax.
+die Ernährung||diet / nutrition|Ich achte auf [meine Ernährung].|I pay attention to my diet.
+abnehmen||to lose weight|Ich möchte fünf Kilo [abnehmen].|I'd like to lose five kilos.
+zunehmen||to gain weight / to increase|Im Winter habe ich drei Kilo [zugenommen].|I put on three kilos in winter.
+die Bewegung|Bewegungen|exercise / movement|Du brauchst mehr [Bewegung].|You need more exercise.
+fit||fit|Ich will wieder [fit] werden.|I want to get fit again.
+der Schlaf||sleep|Ich brauche acht Stunden [Schlaf].|I need eight hours of sleep.
+erschöpft||exhausted|Nach der Woche bin ich total [erschöpft].|After this week I'm completely exhausted.
+die Therapie|Therapien|therapy|Sie macht [eine Therapie].|She's in therapy.
+die Depression|Depressionen|depression|Er leidet an [einer Depression].|He suffers from depression.
+die Verletzung|Verletzungen|injury|[Die Verletzung] ist nicht schlimm.|The injury isn't serious.
+schlimm||bad / serious|Ist es [schlimm]?|Is it bad?
+die Wunde|Wunden|wound|[Die Wunde] muss genäht werden.|The wound needs stitches.
+das Pflaster|Pflaster|plaster / band-aid|Hast du [ein Pflaster]?|Do you have a plaster?
+sich erholen||to recover|Ich habe mich gut [erholt].|I've recovered well.
+die Impfung|Impfungen|vaccination|Hast du [die Impfung] schon bekommen?|Have you had the vaccination yet?
+der Facharzt|Fachärzte|specialist (doctor)|Ich brauche einen Termin beim [Facharzt].|I need an appointment with a specialist.
+der Hausarzt|Hausärzte|GP / family doctor|[Mein Hausarzt] hat mich überwiesen.|My GP referred me.
+die Notaufnahme|Notaufnahmen|A&E / emergency room|Wir mussten nachts in [die Notaufnahme].|We had to go to A&E at night.
+der Notruf|Notrufe|emergency number / call|[Der Notruf] in Deutschland ist 112.|The emergency number in Germany is 112.
+behandeln||to treat|Welcher Arzt hat Sie [behandelt]?|Which doctor treated you?
+die Behandlung|Behandlungen|treatment|[Die Behandlung] dauert sechs Wochen.|The treatment takes six weeks.
+die Nebenwirkung|Nebenwirkungen|side effect|Hat das Medikament [Nebenwirkungen]?|Does the medicine have side effects?
+regelmäßig||regularly|Nehmen Sie die Tabletten [regelmäßig].|Take the tablets regularly.
+die Pflege||care / nursing|Sie arbeitet in [der Pflege].|She works in nursing.
+rauchen||to smoke|Ich habe aufgehört zu [rauchen].|I've stopped smoking.
+
+# B1 | ⚙️ | Wichtige Verben
+erwarten||to expect|Ich [erwarte] eine Antwort bis morgen.|I expect an answer by tomorrow.
+erfahren||to find out / to experience|Wann [erfahre] ich das Ergebnis?|When will I find out the result?
+bemerken||to notice|Ich habe den Fehler nicht [bemerkt].|I didn't notice the mistake.
+beobachten||to observe / to watch|Ich [beobachte] das schon länger.|I've been watching this for a while.
+beachten||to pay attention to / to note|Bitte [beachten] Sie die Frist.|Please note the deadline.
+sich verlassen||to rely on|Kann ich mich auf dich [verlassen]?|Can I rely on you?
+vertrauen||to trust|Ich [vertraue] dir.|I trust you.
+sich gewöhnen||to get used to|Ich habe mich an das Wetter [gewöhnt].|I've got used to the weather.
+sich konzentrieren||to concentrate|Ich kann mich nicht [konzentrieren].|I can't concentrate.
+verbessern||to improve|Ich will mein Deutsch [verbessern].|I want to improve my German.
+entwickeln||to develop|Wir [entwickeln] eine neue App.|We're developing a new app.
+schaffen||to manage / to make it|Das [schaffst] du!|You can do it!
+gelingen||to succeed / to turn out well|Der Kuchen ist mir gut [gelungen].|My cake turned out well.
+klappen||to work out|Hat alles [geklappt]?|Did everything work out?
+sich lohnen||to be worth it|Es [lohnt] sich, früh zu buchen.|It's worth booking early.
+ankündigen||to announce|Die Bahn hat einen Streik [angekündigt].|Deutsche Bahn has announced a strike.
+streiken||to strike|Die Lokführer [streiken] schon wieder.|The train drivers are on strike again.
+sich verspäten||to be late|Ich [verspäte] mich um zehn Minuten.|I'll be ten minutes late.
+vorhaben||to plan / to intend|Ich weiß noch nicht, was ich [vorhabe].|I don't know yet what I'm planning to do.
+teilnehmen||to take part|Ich möchte an dem Kurs [teilnehmen].|I'd like to take part in the course.
+sich interessieren||to be interested|Ich [interessiere] mich für Elektronik.|I'm interested in electronics.
+sich bedanken||to say thank you|Ich möchte mich für Ihre Hilfe [bedanken].|I'd like to thank you for your help.
+sich verabschieden||to say goodbye|Ich muss mich leider schon [verabschieden].|Unfortunately I have to say goodbye already.
+sich vorstellen||to introduce oneself / to imagine|Darf ich mich kurz [vorstellen]?|May I briefly introduce myself?
+annehmen||to accept / to assume|Ich habe das Jobangebot [angenommen].|I accepted the job offer.
+ablehnen||to reject / to turn down|Sie hat das Angebot [abgelehnt].|She turned down the offer.
+empfehlen||to recommend|Kannst du mir ein gutes Restaurant [empfehlen]?|Can you recommend a good restaurant?
+sich wundern||to be surprised|Ich [wundere] mich, dass er nicht anruft.|I'm surprised he isn't calling.
+erfüllen||to fulfil / to meet (requirements)|Du [erfüllst] alle Voraussetzungen.|You meet all the requirements.
+
+# B1 | 🎨 | Beschreiben & Bewerten
+anstrengend||exhausting / tiring|Der Tag war echt [anstrengend].|The day was really exhausting.
+bequem||comfortable|Ist der Stuhl [bequem]?|Is the chair comfortable?
+praktisch||practical / handy|Das ist echt [praktisch].|That's really handy.
+möglich||possible|Ist das [möglich]?|Is that possible?
+unmöglich||impossible|Das ist [unmöglich]!|That's impossible!
+notwendig||necessary|Ist das wirklich [notwendig]?|Is that really necessary?
+nötig||necessary / needed|Das ist nicht [nötig].|That's not necessary.
+ähnlich||similar|Unsere Jobs sind sehr [ähnlich].|Our jobs are very similar.
+unterschiedlich||different / varying|Die Meinungen sind sehr [unterschiedlich].|Opinions vary a lot.
+verschieden||different|Wir sind ganz [verschieden].|We're completely different.
+deutlich||clear / distinct|Kannst du bitte [deutlicher] sprechen?|Can you speak more clearly, please?
+klar||clear / sure|Ist das [klar]?|Is that clear?
+zuverlässig||reliable|Sie ist sehr [zuverlässig].|She's very reliable.
+flexibel||flexible|Ich bin zeitlich [flexibel].|I'm flexible with my time.
+erfolgreich||successful|Das Projekt war sehr [erfolgreich].|The project was very successful.
+gefährlich||dangerous|Fahrradfahren in Berlin ist [gefährlich].|Cycling in Berlin is dangerous.
+schwierig||difficult|Das ist eine [schwierige] Situation.|That's a difficult situation.
+einfach||simple / easy / simply|Das ist ganz [einfach].|That's really simple.
+kompliziert||complicated|Die Steuererklärung ist so [kompliziert].|The tax return is so complicated.
+beliebt||popular|Das Café ist sehr [beliebt].|The café is very popular.
+bekannt||well-known / familiar|Der Name kommt mir [bekannt] vor.|The name sounds familiar.
+fremd||foreign / unfamiliar|Ich bin hier auch [fremd].|I'm not from around here either.
+selten||rare / rarely|Ich koche [selten].|I rarely cook.
+häufig||frequent / common|Das ist ein [häufiger] Fehler.|That's a common mistake.
+aktuell||current|Was ist der [aktuelle] Stand?|What's the current status?
+sinnvoll||sensible / meaningful|Das ist nicht [sinnvoll].|That doesn't make sense.
+neugierig||curious|Ich bin [neugierig], wie es weitergeht.|I'm curious to see how it goes.
+geduldig||patient|Sei bitte [geduldig].|Please be patient.
+eifersüchtig||jealous|Bist du [eifersüchtig]?|Are you jealous?
+peinlich||embarrassing|Das war mir total [peinlich].|That was really embarrassing for me.
+vorsichtig||careful|Sei [vorsichtig]!|Be careful!
+
+# B1 | 🧩 | Satzverbinder
+obwohl||although|[Obwohl] ich müde bin, gehe ich zum Sport.|Although I'm tired, I'm going to exercise.
+damit||so that|Ich spreche langsam, [damit] du alles verstehst.|I'm speaking slowly so that you understand everything.
+um zu||in order to|Ich lerne Deutsch, [um] in Deutschland zu arbeiten.|I'm learning German in order to work in Germany.
+falls||in case / if|[Falls] du Fragen hast, melde dich.|If you have any questions, get in touch.
+sobald||as soon as|Ich rufe dich an, [sobald] ich da bin.|I'll call you as soon as I'm there.
+solange||as long as|[Solange] es nicht regnet, fahre ich Rad.|As long as it doesn't rain, I cycle.
+statt||instead of|[Statt] zu arbeiten, schaut er YouTube.|Instead of working, he's watching YouTube.
+je desto||the more ... the more|[Je] mehr ich übe, desto besser werde ich.|The more I practise, the better I get.
+sowohl als auch||both ... and|Ich spreche [sowohl] Englisch als auch Deutsch.|I speak both English and German.
+weder noch||neither ... nor|Ich habe [weder] Zeit noch Lust.|I have neither the time nor the inclination.
+entweder oder||either ... or|[Entweder] heute oder morgen.|Either today or tomorrow.
+trotz||despite|[Trotz] des Regens sind wir gewandert.|Despite the rain, we went hiking.
+wegen||because of|[Wegen] des Streiks fährt kein Zug.|Because of the strike there are no trains.
+deswegen||that's why|Ich hatte keine Zeit, [deswegen] habe ich nicht angerufen.|I didn't have time, that's why I didn't call.
+daher||therefore / so|Der Zug fiel aus, [daher] bin ich zu spät.|The train was cancelled, so I'm late.
+also||so / well|[Also], was machen wir jetzt?|So, what do we do now?
+allerdings||however / though|Das ist gut, [allerdings] etwas teuer.|That's good, though a bit expensive.
+jedoch||however|Er wollte kommen, hatte [jedoch] keine Zeit.|He wanted to come but had no time.
+sonst||otherwise / else|Beeil dich, [sonst] kommen wir zu spät.|Hurry up, otherwise we'll be late.
+inzwischen||meanwhile / by now|Ich wohne [inzwischen] in Hamburg.|By now I live in Hamburg.
+schließlich||after all / finally|Ich bin [schließlich] kein Roboter!|I'm not a robot, after all!
+plötzlich||suddenly|[Plötzlich] ging das Licht aus.|Suddenly the lights went out.
+ungefähr||about / approximately|Das dauert [ungefähr] eine Stunde.|That takes about an hour.
+mindestens||at least|Du brauchst [mindestens] B1 für die Stelle.|You need at least B1 for the job.
+höchstens||at most|Das kostet [höchstens] 20 Euro.|That costs 20 euros at most.
+sowieso||anyway|Ich muss [sowieso] in die Stadt.|I have to go into town anyway.
+jedenfalls||in any case|Ich komme [jedenfalls] später.|In any case, I'll come later.
+ehrlich gesagt||to be honest|[Ehrlich gesagt] habe ich keine Lust.|To be honest, I don't feel like it.
+im Voraus||in advance|Vielen Dank [im Voraus]!|Thanks in advance!
+zumindest||at least|[Zumindest] regnet es nicht.|At least it isn't raining.

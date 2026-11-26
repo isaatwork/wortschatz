@@ -1,0 +1,306 @@
+# B2 | 🏢 | Professioneller Arbeitsalltag
+der Auftrag|Aufträge|order / assignment / contract|Wir haben [einen großen Auftrag] bekommen.|We've won a big contract.
+der Auftraggeber|Auftraggeber|client (who commissions the work)|[Der Auftraggeber] will Änderungen.|The client wants changes.
+der Lieferant|Lieferanten|supplier|[Der Lieferant] hat die Teile zu spät geschickt.|The supplier sent the parts too late.
+die Lieferung|Lieferungen|delivery|[Die Lieferung] kommt voraussichtlich am Mittwoch.|The delivery is expected on Wednesday.
+voraussichtlich||expected / probably|Das Projekt ist [voraussichtlich] im Mai fertig.|The project is expected to be finished in May.
+der Ablauf|Abläufe|process / procedure|Kannst du mir [den Ablauf] erklären?|Can you explain the procedure to me?
+der Prozess|Prozesse|process / trial|Wir wollen [den Prozess] vereinfachen.|We want to simplify the process.
+die Anforderung|Anforderungen|requirement|[Die Anforderungen] an die Stelle sind hoch.|The requirements for the position are high.
+die Voraussetzung|Voraussetzungen|prerequisite|Deutschkenntnisse sind [Voraussetzung].|German skills are a prerequisite.
+der Aufwand||effort / expense|[Der Aufwand] lohnt sich nicht.|It's not worth the effort.
+die Effizienz||efficiency|Wir müssen [die Effizienz] steigern.|We need to increase efficiency.
+die Qualität|Qualitäten|quality|[Die Qualität] ist uns wichtiger als der Preis.|Quality matters more to us than price.
+die Kapazität|Kapazitäten|capacity|Wir haben gerade keine [Kapazitäten].|We don't have any capacity right now.
+der Engpass|Engpässe|bottleneck / shortage|Es gibt [einen Engpass] bei den Chips.|There's a shortage of chips.
+delegieren||to delegate|Du musst lernen, Aufgaben zu [delegieren].|You need to learn to delegate tasks.
+der Vorgesetzte|Vorgesetzten|superior / manager|Ich spreche mit [meinem Vorgesetzten].|I'll talk to my manager.
+die Führungskraft|Führungskräfte|manager / executive|Sie ist [eine gute Führungskraft].|She's a good manager.
+das Mitarbeitergespräch|Mitarbeitergespräche|performance review|Nächste Woche habe ich [mein Mitarbeitergespräch].|Next week I have my performance review.
+die Zielvereinbarung|Zielvereinbarungen|target agreement|In [der Zielvereinbarung] steht, was ich erreichen soll.|The target agreement says what I'm supposed to achieve.
+die Einarbeitung|Einarbeitungen|onboarding / induction|[Die Einarbeitung] dauert etwa vier Wochen.|Onboarding takes about four weeks.
+sich einarbeiten||to get up to speed|Ich muss mich erst in das Thema [einarbeiten].|I first need to get up to speed on the topic.
+die Vertretung|Vertretungen|substitute / cover|Wer ist [deine Vertretung] im Urlaub?|Who's covering for you while you're on holiday?
+die Abwesenheit|Abwesenheiten|absence|Während [meiner Abwesenheit] wenden Sie sich bitte an Herrn Kurz.|During my absence, please contact Mr Kurz.
+weiterleiten||to forward|Kannst du mir die Mail [weiterleiten]?|Can you forward me the email?
+der Ansprechpartner|Ansprechpartner|contact person|Wer ist [mein Ansprechpartner] für das Projekt?|Who's my contact person for the project?
+die Rücksprache||consultation (checking back)|Nach [Rücksprache] mit dem Team melde ich mich.|I'll get back to you after checking with the team.
+zeitnah||promptly|Ich melde mich [zeitnah] bei Ihnen.|I'll get back to you promptly.
+umsetzen||to implement|Wie können wir die Idee [umsetzen]?|How can we implement the idea?
+die Umsetzung|Umsetzungen|implementation|[Die Umsetzung] dauert länger als geplant.|The implementation is taking longer than planned.
+der Stand|Stände|status / stage|Auf welchem [Stand] ist das Projekt?|What stage is the project at?
+auf dem Laufenden||up to date / posted|Halt mich bitte [auf dem Laufenden].|Please keep me posted.
+
+# B2 | 📊 | Wirtschaft & Zahlen
+die Wirtschaft||economy|[Die Wirtschaft] wächst nur langsam.|The economy is growing only slowly.
+wirtschaftlich||economic|Die [wirtschaftliche] Lage ist schwierig.|The economic situation is difficult.
+der Umsatz|Umsätze|turnover / revenue|[Der Umsatz] ist um zehn Prozent gestiegen.|Revenue rose by ten percent.
+der Gewinn|Gewinne|profit|Die Firma macht kaum [Gewinn].|The company is barely making a profit.
+der Verlust|Verluste|loss|Wir haben dieses Jahr [Verluste] gemacht.|We made losses this year.
+die Investition|Investitionen|investment|Das ist [eine gute Investition].|That's a good investment.
+investieren||to invest|Die Firma [investiert] viel in Forschung.|The company invests a lot in research.
+die Inflation||inflation|Wegen [der Inflation] ist alles teurer.|Because of inflation everything is more expensive.
+steigen||to rise / to climb|Die Mieten [steigen] jedes Jahr.|Rents go up every year.
+sinken||to fall / to sink|Die Strompreise sind [gesunken].|Electricity prices have fallen.
+der Markt|Märkte|market|[Der Markt] für E-Autos wächst.|The market for e-cars is growing.
+die Konkurrenz||competition (competitors)|[Die Konkurrenz] ist sehr stark.|The competition is very strong.
+der Wettbewerb|Wettbewerbe|competition / contest|Wir stehen im [Wettbewerb] mit großen Firmen.|We're competing with big companies.
+die Nachfrage||demand|[Die Nachfrage] nach Ingenieuren ist hoch.|Demand for engineers is high.
+der Kredit|Kredite|loan|Wir brauchen [einen Kredit] für das Start-up.|We need a loan for the start-up.
+die Schulden||debts|Er hat hohe [Schulden].|He has high debts.
+die Ausgabe|Ausgaben|expense / issue (edition)|[Unsere Ausgaben] sind zu hoch.|Our expenses are too high.
+die Einnahme|Einnahmen|income / revenue|[Die Einnahmen] reichen nicht.|The income isn't enough.
+der Fachkräftemangel||skilled-worker shortage|Deutschland hat einen großen [Fachkräftemangel].|Germany has a big shortage of skilled workers.
+die Fachkraft|Fachkräfte|skilled worker|Wir suchen [Fachkräfte] aus dem Ausland.|We're looking for skilled workers from abroad.
+der Arbeitsmarkt|Arbeitsmärkte|labour market|[Der Arbeitsmarkt] für IT ist gut.|The labour market for IT is good.
+die Krise|Krisen|crisis|Viele Firmen sind in [der Krise].|Many companies are in crisis.
+der Trend|Trends|trend|Das ist [ein klarer Trend].|That's a clear trend.
+die Statistik|Statistiken|statistics|[Die Statistik] zeigt einen klaren Anstieg.|The statistics show a clear increase.
+der Anstieg|Anstiege|increase / rise|Es gibt [einen starken Anstieg] der Preise.|There's a sharp rise in prices.
+der Rückgang|Rückgänge|decline / drop|Wir sehen [einen Rückgang] bei den Bestellungen.|We're seeing a drop in orders.
+die Zahl|Zahlen|number / figure|[Die Zahlen] sehen gut aus.|The figures look good.
+der Durchschnitt|Durchschnitte|average|Im [Durchschnitt] verdient man hier 4.000 Euro.|On average people earn 4,000 euros here.
+der Anteil|Anteile|share / proportion|[Der Anteil] der Frauen in der Technik steigt.|The share of women in engineering is rising.
+
+# B2 | 🤝 | Verhandeln & Überzeugen
+das Gegenangebot|Gegenangebote|counter-offer|Wir machen Ihnen [ein Gegenangebot].|We'll make you a counter-offer.
+die Verhandlung|Verhandlungen|negotiation|[Die Verhandlungen] laufen noch.|The negotiations are still ongoing.
+der Standpunkt|Standpunkte|position / point of view|Ich verstehe [Ihren Standpunkt].|I understand your position.
+das Zugeständnis|Zugeständnisse|concession|Wir sind bereit, [Zugeständnisse] zu machen.|We're prepared to make concessions.
+entgegenkommen||to meet halfway / to accommodate|Wir können Ihnen beim Preis [entgegenkommen].|We can meet you halfway on the price.
+die Einigung|Einigungen|agreement|Wir haben [eine Einigung] erzielt.|We've reached an agreement.
+erzielen||to achieve / to reach|Wir haben ein gutes Ergebnis [erzielt].|We achieved a good result.
+der Einwand|Einwände|objection|Gibt es [Einwände]?|Are there any objections?
+berechtigt||justified / legitimate|Ihre Kritik ist [berechtigt].|Your criticism is justified.
+nachvollziehen||to understand (someone's reasoning)|Das kann ich gut [nachvollziehen].|I can understand that well.
+überzeugend||convincing|Dein Argument ist sehr [überzeugend].|Your argument is very convincing.
+die Begründung|Begründungen|justification / reasoning|Ohne [Begründung] kann ich das nicht genehmigen.|I can't approve that without a justification.
+begründen||to justify / to give reasons|Kannst du das [begründen]?|Can you justify that?
+betonen||to emphasise|Ich möchte [betonen], dass das wichtig ist.|I'd like to stress that this is important.
+hervorheben||to highlight|Ich möchte zwei Punkte [hervorheben].|I'd like to highlight two points.
+bezweifeln||to doubt|Ich [bezweifle], dass das funktioniert.|I doubt that'll work.
+infrage stellen||to question / to call into question|Er hat die Zahlen [infrage] gestellt.|He questioned the figures.
+der Konsens||consensus|Wir brauchen [einen Konsens].|We need a consensus.
+die Alternative|Alternativen|alternative|Gibt es [eine Alternative]?|Is there an alternative?
+die Option|Optionen|option|Wir haben zwei [Optionen].|We have two options.
+abwägen||to weigh up|Wir müssen die Vor- und Nachteile [abwägen].|We have to weigh up the pros and cons.
+die Bedenken||concerns / reservations|Ich habe [Bedenken] wegen der Kosten.|I have concerns about the costs.
+die Zusage|Zusagen|go-ahead / acceptance / commitment|Wir haben [die Zusage] vom Kunden!|We've got the go-ahead from the client!
+die Absage|Absagen|rejection / cancellation|Ich habe leider [eine Absage] bekommen.|Unfortunately I got a rejection.
+verbindlich||binding|Ist das Angebot [verbindlich]?|Is the offer binding?
+vertraulich||confidential|Diese Information ist [vertraulich].|This information is confidential.
+die Verlängerung|Verlängerungen|extension|Können wir [eine Verlängerung] bekommen?|Can we get an extension?
+die Konditionen||terms (and conditions)|[Die Konditionen] sind fair.|The terms are fair.
+entscheidend||decisive / crucial|Das ist der [entscheidende] Punkt.|That's the crucial point.
+
+# B2 | 🔧 | Technik & Elektronik
+die Elektrotechnik||electrical engineering|Ich studiere [Elektrotechnik].|I study electrical engineering.
+der Ingenieur|Ingenieure|engineer|[Die Ingenieure] testen den Prototyp.|The engineers are testing the prototype.
+die Schaltung|Schaltungen|circuit|Ich habe [die Schaltung] auf dem Breadboard aufgebaut.|I built the circuit on the breadboard.
+der Widerstand|Widerstände|resistor / resistance|[Der Widerstand] hat 220 Ohm.|The resistor is 220 ohms.
+die Spannung|Spannungen|voltage / tension|Wie hoch ist [die Spannung]?|How high is the voltage?
+die Leitung|Leitungen|line / cable / management|[Die Leitung] ist unterbrochen.|The line is cut.
+das Bauteil|Bauteile|component|Uns fehlt noch [ein Bauteil].|We're still missing a component.
+die Platine|Platinen|circuit board / PCB|[Die Platine] muss neu gelötet werden.|The board needs to be re-soldered.
+löten||to solder|Kannst du das Kabel [löten]?|Can you solder the cable?
+der Sensor|Sensoren|sensor|[Der Sensor] misst die Temperatur.|The sensor measures the temperature.
+messen||to measure|Wir [messen] den Strom mit dem Multimeter.|We measure the current with the multimeter.
+die Messung|Messungen|measurement|[Die Messung] war ungenau.|The measurement was inaccurate.
+der Prototyp|Prototypen|prototype|[Der Prototyp] ist fertig.|The prototype is finished.
+die Steuerung|Steuerungen|control (system)|[Die Steuerung] läuft über einen Mikrocontroller.|The control runs on a microcontroller.
+die Anlage|Anlagen|system / plant / facility|[Die Anlage] läuft rund um die Uhr.|The plant runs around the clock.
+die Wartung|Wartungen|maintenance|Die Maschine ist gerade in [der Wartung].|The machine is being serviced right now.
+die Störung|Störungen|fault / disruption|Es gibt [eine Störung] im System.|There's a fault in the system.
+der Ausfall|Ausfälle|failure / outage|[Der Ausfall] hat uns einen Tag gekostet.|The outage cost us a day.
+die Fehlermeldung|Fehlermeldungen|error message|Ich bekomme immer [eine Fehlermeldung].|I keep getting an error message.
+testen||to test|Wir [testen] das neue Feature morgen.|We're testing the new feature tomorrow.
+die Schnittstelle|Schnittstellen|interface|Wir brauchen [eine Schnittstelle] zur alten Software.|We need an interface to the old software.
+die Genauigkeit||accuracy / precision|[Die Genauigkeit] liegt bei 0,1 Prozent.|The accuracy is 0.1 percent.
+die Sicherheit|Sicherheiten|safety / security|[Die Sicherheit] hat oberste Priorität.|Safety has top priority.
+die Norm|Normen|standard|Das Gerät erfüllt alle [Normen].|The device meets all standards.
+die Herstellung||manufacturing / production|[Die Herstellung] ist sehr teuer.|Manufacturing is very expensive.
+herstellen||to manufacture / to produce|Wo wird das Teil [hergestellt]?|Where is the part manufactured?
+die Anleitung|Anleitungen|instructions / manual|Lies erst [die Anleitung].|Read the instructions first.
+automatisch||automatic|Die Tür öffnet sich [automatisch].|The door opens automatically.
+die Ursache|Ursachen|cause|Wir suchen noch [die Ursache] des Fehlers.|We're still looking for the cause of the error.
+
+# B2 | 📰 | Nachrichten & Politik
+die Partei|Parteien|(political) party|Welche [Partei] wählst du?|Which party do you vote for?
+der Bundestag||German parliament|[Der Bundestag] hat das Gesetz beschlossen.|The Bundestag passed the law.
+beschließen||to decide / to pass (a law)|Die Stadt hat neue Radwege [beschlossen].|The city has approved new cycle lanes.
+der Bürger|Bürger|citizen|[Die Bürger] sollen mitentscheiden.|Citizens should have a say.
+der Staat|Staaten|state|[Der Staat] unterstützt Familien.|The state supports families.
+die Reform|Reformen|reform|[Die Reform] ist umstritten.|The reform is controversial.
+umstritten||controversial|Das Thema ist sehr [umstritten].|The topic is very controversial.
+die Debatte|Debatten|debate|Es gibt [eine große Debatte] über das Tempolimit.|There's a big debate about the speed limit.
+der Protest|Proteste|protest|Tausende gingen zum [Protest] auf die Straße.|Thousands took to the streets in protest.
+demonstrieren||to demonstrate|Sie [demonstrieren] für mehr Klimaschutz.|They're demonstrating for more climate protection.
+der Konflikt|Konflikte|conflict|[Der Konflikt] dauert schon Jahre.|The conflict has been going on for years.
+der Krieg|Kriege|war|Viele Menschen fliehen vor [dem Krieg].|Many people are fleeing the war.
+der Frieden||peace|Alle wünschen sich [Frieden].|Everyone wants peace.
+der Flüchtling|Flüchtlinge|refugee|Die Stadt hat viele [Flüchtlinge] aufgenommen.|The city took in many refugees.
+die Migration||migration|[Migration] ist ein wichtiges Thema.|Migration is an important topic.
+die Meldung|Meldungen|report / news item|Hast du [die Meldung] gelesen?|Did you read the report?
+die Quelle|Quellen|source|Aus welcher [Quelle] hast du das?|Where did you get that from?
+berichten||to report|Die Medien [berichten] viel darüber.|The media are reporting a lot about it.
+die Medien||media|[Die Medien] haben großen Einfluss.|The media have a big influence.
+der Einfluss|Einflüsse|influence|Social Media hat großen [Einfluss] auf junge Leute.|Social media has a big influence on young people.
+die Umfrage|Umfragen|survey / poll|Laut [einer Umfrage] ist die Mehrheit dafür.|According to a poll, the majority is in favour.
+die Mehrheit|Mehrheiten|majority|[Die Mehrheit] hat dagegen gestimmt.|The majority voted against it.
+die Minderheit|Minderheiten|minority|Nur [eine Minderheit] ist dafür.|Only a minority is in favour.
+abstimmen||to vote|Darüber müssen wir noch [abstimmen].|We still have to vote on that.
+die Freiheit|Freiheiten|freedom|[Die Freiheit] der Presse ist wichtig.|Freedom of the press is important.
+die Macht|Mächte|power|Wer hat hier [die Macht]?|Who's in power here?
+international||international|Das Thema ist [international] wichtig.|The issue is internationally important.
+die Gerechtigkeit||justice / fairness|Es geht um soziale [Gerechtigkeit].|It's about social justice.
+
+# B2 | 🔬 | Wissenschaft & Klima
+die Wissenschaft|Wissenschaften|science|[Die Wissenschaft] ist sich einig.|Scientists are in agreement.
+der Wissenschaftler|Wissenschaftler|scientist|[Die Wissenschaftler] warnen vor der Hitze.|The scientists are warning about the heat.
+die Studie|Studien|study (research)|[Eine neue Studie] zeigt das Gegenteil.|A new study shows the opposite.
+die Untersuchung|Untersuchungen|investigation / examination|[Die Untersuchung] läuft noch.|The investigation is still ongoing.
+das Experiment|Experimente|experiment|[Das Experiment] ist gescheitert.|The experiment failed.
+scheitern||to fail|Das Projekt ist am Geld [gescheitert].|The project failed because of money.
+die Theorie|Theorien|theory|In [der Theorie] klingt das gut.|In theory that sounds good.
+beweisen||to prove|Das kann man nicht [beweisen].|That can't be proven.
+der Beweis|Beweise|proof / evidence|Es gibt keinen [Beweis] dafür.|There's no proof of that.
+die Ressource|Ressourcen|resource|Wir müssen [Ressourcen] sparen.|We have to save resources.
+der Rohstoff|Rohstoffe|raw material|[Die Rohstoffe] werden knapp.|Raw materials are getting scarce.
+knapp||scarce / tight / just|Die Zeit ist [knapp].|Time is tight.
+die Emission|Emissionen|emission|Wir wollen [die Emissionen] reduzieren.|We want to reduce emissions.
+reduzieren||to reduce|Wir müssen die Kosten [reduzieren].|We have to reduce costs.
+die Solaranlage|Solaranlagen|solar panel system|Wir haben [eine Solaranlage] auf dem Dach.|We have solar panels on the roof.
+die Windkraft||wind power|[Die Windkraft] liefert im Norden viel Strom.|Wind power supplies a lot of electricity in the north.
+das Elektroauto|Elektroautos|electric car|[Ein Elektroauto] lädt man an der Ladesäule.|You charge an electric car at a charging station.
+die Ladesäule|Ladesäulen|charging station|Hier gibt es zu wenig [Ladesäulen].|There aren't enough charging stations here.
+die Folge|Folgen|consequence|Das hat schwere [Folgen].|That has serious consequences.
+die Auswirkung|Auswirkungen|effect / impact|Welche [Auswirkungen] hat das auf uns?|What impact does that have on us?
+beeinflussen||to influence|Das Wetter [beeinflusst] meine Laune.|The weather affects my mood.
+verursachen||to cause|Der Sturm hat große Schäden [verursacht].|The storm caused a lot of damage.
+die Hitze||heat|Bei [dieser Hitze] kann ich nicht arbeiten.|I can't work in this heat.
+die Dürre|Dürren|drought|[Die Dürre] ist ein Problem für die Bauern.|The drought is a problem for farmers.
+das Hochwasser|Hochwasser|flood|Nach [dem Hochwasser] war alles kaputt.|After the flood everything was destroyed.
+die Tierart|Tierarten|animal species|Viele [Tierarten] sind bedroht.|Many animal species are endangered.
+bedroht||threatened / endangered|Der Wald ist [bedroht].|The forest is under threat.
+der Ansatz|Ansätze|approach|Das ist [ein interessanter Ansatz].|That's an interesting approach.
+die Erkenntnis|Erkenntnisse|insight / finding|Wir haben neue [Erkenntnisse].|We have new findings.
+
+# B2 | 🧭 | Charakter & Beziehungen
+selbstbewusst||self-confident|Sie wirkt sehr [selbstbewusst].|She comes across as very confident.
+schüchtern||shy|Als Kind war ich sehr [schüchtern].|As a child I was very shy.
+großzügig||generous|Das ist sehr [großzügig] von dir.|That's very generous of you.
+geizig||stingy|Sei nicht so [geizig]!|Don't be so stingy!
+hilfsbereit||helpful|Die Kollegen sind sehr [hilfsbereit].|The colleagues are very helpful.
+rücksichtsvoll||considerate|Sei bitte [rücksichtsvoll], die Nachbarn schlafen.|Please be considerate, the neighbours are asleep.
+egoistisch||selfish|Das war ziemlich [egoistisch].|That was pretty selfish.
+ehrgeizig||ambitious|Sie ist sehr [ehrgeizig].|She's very ambitious.
+gelassen||calm / relaxed|Bleib [gelassen]!|Stay calm!
+empfindlich||sensitive|Er ist sehr [empfindlich], was Kritik angeht.|He's very sensitive when it comes to criticism.
+spontan||spontaneous|Lass uns [spontan] etwas unternehmen.|Let's do something spontaneous.
+zurückhaltend||reserved|Am Anfang war er sehr [zurückhaltend].|At first he was very reserved.
+die Persönlichkeit|Persönlichkeiten|personality|Sie hat [eine starke Persönlichkeit].|She has a strong personality.
+die Eigenschaft|Eigenschaften|characteristic / quality|Was ist [deine beste Eigenschaft]?|What's your best quality?
+die Stärke|Stärken|strength|Was sind [Ihre Stärken]?|What are your strengths?
+die Schwäche|Schwächen|weakness|Jeder hat [Schwächen].|Everyone has weaknesses.
+der Respekt||respect|Ich habe großen [Respekt] vor ihr.|I have a lot of respect for her.
+das Vertrauen||trust|[Vertrauen] ist die Basis jeder Beziehung.|Trust is the basis of every relationship.
+die Freundschaft|Freundschaften|friendship|[Unsere Freundschaft] ist mir wichtig.|Our friendship is important to me.
+die Enttäuschung|Enttäuschungen|disappointment|Das war [eine große Enttäuschung].|That was a big disappointment.
+die Eifersucht||jealousy|[Eifersucht] macht alles kaputt.|Jealousy ruins everything.
+sich versöhnen||to make up / to reconcile|Habt ihr euch wieder [versöhnt]?|Have you made up again?
+verzeihen||to forgive|Kannst du mir [verzeihen]?|Can you forgive me?
+die Rücksicht||consideration|Nimm bitte [Rücksicht] auf die anderen.|Please be considerate of others.
+die Geduld||patience|Ich habe keine [Geduld] mehr.|I've run out of patience.
+die Stimmung|Stimmungen|mood / atmosphere|[Die Stimmung] auf der Party war super.|The atmosphere at the party was great.
+die Laune|Launen|mood|Du hast heute [gute Laune]!|You're in a good mood today!
+besorgt||worried|Ich bin etwas [besorgt].|I'm a bit worried.
+
+# B2 | ⚙️ | Verben & feste Wendungen
+berücksichtigen||to take into account|Bitte [berücksichtigen] Sie die Feiertage.|Please take the public holidays into account.
+voraussetzen||to assume / to require|Das kann man nicht einfach [voraussetzen].|You can't simply assume that.
+ermöglichen||to make possible / to enable|Das Stipendium hat mir das Studium [ermöglicht].|The scholarship made my studies possible.
+verhindern||to prevent|Wie können wir das [verhindern]?|How can we prevent that?
+vermeiden||to avoid|Wir sollten Fehler [vermeiden].|We should avoid mistakes.
+bewältigen||to cope with / to manage|Wie [bewältigst] du den Stress?|How do you cope with the stress?
+sich auseinandersetzen||to get to grips with / to engage with|Ich muss mich mit dem Thema [auseinandersetzen].|I need to get to grips with the topic.
+sich befassen||to deal with|Womit [befasst] sich dein Projekt?|What does your project deal with?
+beitragen||to contribute|Jeder kann etwas [beitragen].|Everyone can contribute something.
+gelten||to apply / to be valid / to be considered|Die Regel [gilt] für alle.|The rule applies to everyone.
+sich ergeben||to arise / to result|Daraus können sich Probleme [ergeben].|Problems can arise from that.
+feststellen||to establish / to find|Wir haben einen Fehler [festgestellt].|We've found an error.
+darstellen||to present / to represent|Wie kann man das am besten [darstellen]?|How can that best be presented?
+ersetzen||to replace|Kann KI Lehrer [ersetzen]?|Can AI replace teachers?
+erfordern||to require|Der Job [erfordert] viel Geduld.|The job requires a lot of patience.
+fördern||to promote / to support / to fund|Die EU [fördert] das Projekt.|The EU is funding the project.
+unterstützen||to support|Ich [unterstütze] dich gern.|I'm happy to support you.
+verfügen über||to have (at one's disposal)|Wir [verfügen] über ein großes Netzwerk.|We have a large network at our disposal.
+in Anspruch nehmen||to take up / to make use of|Das [nimmt] viel Zeit in Anspruch.|That takes up a lot of time.
+zur Verfügung stehen||to be available|Ich [stehe] Ihnen gern zur Verfügung.|I'm happy to help with anything you need.
+eine Rolle spielen||to matter / to play a role|Das Geld [spielt] keine Rolle.|Money doesn't matter.
+Bescheid wissen||to know (about something)|[Weißt] du schon Bescheid?|Do you already know?
+in Kauf nehmen||to accept (a downside)|Den langen Weg [nehme] ich in Kauf.|I accept the long commute.
+ergreifen||to take / to seize|Sie hat die Initiative [ergriffen].|She took the initiative.
+sich durchsetzen||to prevail / to assert oneself|Die Idee hat sich [durchgesetzt].|The idea won through.
+zurechtkommen||to cope / to get by|Wie willst du ohne Auto [zurechtkommen]?|How are you going to manage without a car?
+nachdenken||to think about / to reflect|Ich muss darüber [nachdenken].|I need to think about it.
+hinweisen||to point out|Ich möchte auf einen Fehler [hinweisen].|I'd like to point out an error.
+
+# B2 | 🗂️ | Abstrakte Begriffe
+die Herausforderung|Herausforderungen|challenge|Das ist [eine echte Herausforderung].|That's a real challenge.
+die Möglichkeit|Möglichkeiten|possibility / opportunity|Gibt es [die Möglichkeit], remote zu arbeiten?|Is it possible to work remotely?
+die Gelegenheit|Gelegenheiten|opportunity / occasion|Das ist [eine gute Gelegenheit].|That's a good opportunity.
+die Chance|Chancen|chance / opportunity|Gib ihm noch [eine Chance].|Give him another chance.
+das Risiko|Risiken|risk|[Das Risiko] ist zu hoch.|The risk is too high.
+die Wirkung|Wirkungen|effect|Das Medikament zeigt [Wirkung].|The medicine is taking effect.
+der Zusammenhang|Zusammenhänge|connection / context|Ich sehe [keinen Zusammenhang].|I don't see any connection.
+der Unterschied|Unterschiede|difference|Was ist [der Unterschied]?|What's the difference?
+die Bedeutung|Bedeutungen|meaning / importance|Was ist [die Bedeutung] von diesem Wort?|What's the meaning of this word?
+der Inhalt|Inhalte|content|[Der Inhalt] ist wichtiger als die Form.|Content is more important than form.
+der Zweck|Zwecke|purpose|Was ist [der Zweck] des Meetings?|What's the purpose of the meeting?
+die Absicht|Absichten|intention|Das war nicht [meine Absicht].|That wasn't my intention.
+das Verhalten||behaviour|[Sein Verhalten] war unmöglich.|His behaviour was unacceptable.
+die Haltung|Haltungen|attitude / posture|Ich mag [deine Haltung] dazu.|I like your attitude towards it.
+die Einstellung|Einstellungen|attitude / setting|Mit [dieser Einstellung] schaffst du das.|With that attitude you'll manage.
+die Kompetenz|Kompetenzen|competence / skill|Soziale [Kompetenz] ist im Job wichtig.|Social skills are important at work.
+die Lage|Lagen|situation / location|Die Wohnung hat [eine super Lage].|The flat is in a great location.
+der Zustand|Zustände|condition / state|Das Auto ist in [gutem Zustand].|The car is in good condition.
+die Ausnahme|Ausnahmen|exception|Das ist [eine Ausnahme].|That's an exception.
+die Regel|Regeln|rule|In [der Regel] arbeite ich bis fünf.|As a rule I work until five.
+der Umgang||dealing with / handling|[Der Umgang] mit Kunden macht mir Spaß.|I enjoy dealing with customers.
+die Wahrnehmung|Wahrnehmungen|perception|Das ist eine Frage der [Wahrnehmung].|That's a question of perception.
+der Fortschritt|Fortschritte|progress|Du machst große [Fortschritte]!|You're making great progress!
+die Veränderung|Veränderungen|change|Ich brauche [eine Veränderung].|I need a change.
+die Ordnung||order / tidiness|Alles in [Ordnung]?|Everything okay?
+der Bedarf||need / demand|Bei [Bedarf] rufen Sie mich an.|Call me if needed.
+die Ahnung|Ahnungen|idea / clue|Keine [Ahnung]!|No idea!
+die Hinsicht||respect / regard|In dieser [Hinsicht] hast du recht.|In that respect you're right.
+
+# B2 | 🗨️ | Redewendungen
+egal||doesn't matter / all the same|Das ist mir [egal].|I don't care.
+darauf ankommen||to depend (on it)|Es [kommt] darauf an.|It depends.
+jemandem die Daumen drücken||to keep your fingers crossed|Ich [drücke] dir die Daumen!|I'll keep my fingers crossed for you!
+Hals- und Beinbruch||break a leg / good luck|[Hals- und Beinbruch] für morgen!|Break a leg tomorrow!
+auf die Nerven gehen||to get on someone's nerves|Das [geht] mir auf die Nerven.|That gets on my nerves.
+Schwein haben||to be lucky|Da hast du [Schwein] gehabt!|You were lucky there!
+nur Bahnhof verstehen||to not understand a thing|Ich verstehe nur [Bahnhof].|It's all Greek to me.
+Tomaten auf den Augen haben||to miss something obvious|Hast du [Tomaten] auf den Augen?|Are you blind?
+auf die lange Bank schieben||to put off|Schieb das nicht auf [die lange Bank]!|Don't put it off!
+den Nagel auf den Kopf treffen||to hit the nail on the head|Du hast [den Nagel] auf den Kopf getroffen.|You've hit the nail on the head.
+ins Fettnäpfchen treten||to put your foot in it|Da bin ich voll ins [Fettnäpfchen] getreten.|I really put my foot in it there.
+von etwas die Nase voll haben||to be fed up|Ich habe [die Nase] voll von der Bahn.|I'm fed up with Deutsche Bahn.
+unter vier Augen||in private|Können wir [unter vier Augen] sprechen?|Can we talk in private?
+zwei Fliegen mit einer Klappe schlagen||to kill two birds with one stone|So schlagen wir [zwei Fliegen] mit einer Klappe.|That way we kill two birds with one stone.
+nicht mein Bier||not my problem|Das ist nicht [mein Bier].|That's not my problem.
+alles in Butter||everything's fine|Keine Sorge, alles in [Butter].|Don't worry, everything's fine.
+um die Ecke||around the corner|Der Supermarkt ist gleich [um die Ecke].|The supermarket is just around the corner.
+im Großen und Ganzen||on the whole|[Im Großen und Ganzen] bin ich zufrieden.|On the whole I'm satisfied.
+nach wie vor||still / as before|Das Problem besteht [nach wie vor].|The problem still exists.
+unter Druck||under pressure|Ich stehe gerade [unter Druck].|I'm under pressure right now.
+auf Anhieb||straight away / first time|Das hat [auf Anhieb] geklappt.|That worked first time.
+ab und zu||now and then|Ich gehe [ab und zu] ins Kino.|I go to the cinema now and then.
+nach und nach||gradually|[Nach und nach] verstehe ich mehr.|Gradually I understand more.
+von Anfang an||from the start|Das war [von Anfang an] klar.|That was clear from the start.
+auf den ersten Blick||at first glance|[Auf den ersten Blick] sieht es einfach aus.|At first glance it looks easy.
+zur Not||if need be|[Zur Not] nehmen wir ein Taxi.|If need be, we'll take a taxi.
+kein Wunder||no wonder|[Kein Wunder], dass du müde bist.|No wonder you're tired.
+na ja||well...|[Na ja], es geht so.|Well, it's okay.

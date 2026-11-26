@@ -248,7 +248,16 @@ mark{background:linear-gradient(transparent 58%,rgba(242,181,68,.55) 58%);color:
 .sheet.hidden{display:none}
 .sheet-bg{position:absolute;inset:0;background:rgba(0,0,0,.55);animation:fade .2s}
 .sheet-panel{position:relative;width:100%;max-width:560px;max-height:92dvh;overflow-y:auto;background:var(--bg);border-top:1px solid var(--line);border-radius:26px 26px 0 0;padding:10px 18px calc(env(safe-area-inset-bottom) + 18px);animation:up .3s cubic-bezier(.2,.9,.3,1)}
-.sheet-panel .grab{width:40px;height:5px;border-radius:99px;background:var(--line);margin:0 auto 6px}
+.sheet-panel .grab{width:40px;height:5px;border-radius:99px;background:var(--line);margin:0 auto}
+.sheet-panel.drag{transition:none}
+.sheet-panel.snap{transition:transform .25s cubic-bezier(.2,.9,.3,1)}
+.sheet-top{position:sticky;top:-10px;z-index:2;margin:-10px -18px 4px;padding:10px 12px 6px;background:var(--bg);display:grid;grid-template-columns:44px 1fr 44px;align-items:center;touch-action:none}
+.sheet-x{width:36px;height:36px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font-size:16px;line-height:1;display:grid;place-items:center;justify-self:end;cursor:pointer}
+.unit .add{flex:none;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);background:color-mix(in srgb,var(--gold) 12%,transparent);color:var(--gold);font-family:inherit;font-weight:800;font-size:13px;line-height:1;padding:10px 12px;border-radius:12px;cursor:pointer;white-space:nowrap}
+.unit .add:active{transform:scale(.95)}
+.unit .add.done{color:var(--muted);background:none;border-color:transparent;padding:10px 2px;font-weight:600}
+.lvl-bulk{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:18px;border:1px dashed var(--line);margin-bottom:12px}
+.lvl-bulk .d{flex:1;font-size:13px;color:var(--muted);line-height:1.4}
 @keyframes fade{from{opacity:0}}@keyframes up{from{transform:translateY(40%);opacity:.4}}
 #toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 90px);transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);font-weight:700;font-size:14px;padding:11px 18px;border-radius:99px;opacity:0;transition:all .25s;z-index:30;pointer-events:none;white-space:nowrap;max-width:90vw;overflow:hidden;text-overflow:ellipsis}
 #toast.show{opacity:1;transform:translateX(-50%)}
@@ -586,8 +595,46 @@ const bracketForm = s => (String(s || '').match(/\[([^\]]+)\]/) || [])[1] || '';
 /* ================= UI plumbing ================= */
 let tab = 'learn', sess = null;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2200); }
-function openSheet(html) { $('#sheetPanel').innerHTML = '<div class="grab"></div>' + html; $('#sheet').classList.remove('hidden'); }
-function closeSheet() { $('#sheet').classList.add('hidden'); }
+const sheetOpen = () => !$('#sheet').classList.contains('hidden');
+function openSheet(html) {
+  const p = $('#sheetPanel'), wasOpen = sheetOpen();
+  p.innerHTML = '<div class="sheet-top"><span></span><div class="grab"></div><button class="sheet-x" data-act="close-sheet" aria-label="Close">✕</button></div>' + html;
+  p.style.transform = ''; $('#sheet').classList.remove('hidden');
+  if (!wasOpen) { p.scrollTop = 0; history.pushState({ sheet: 1 }, ''); }
+}
+function closeSheet(fromHistory) {
+  if (!sheetOpen()) return;
+  $('#sheet').classList.add('hidden'); $('#sheetPanel').style.transform = '';
+  if (!fromHistory && history.state?.sheet) history.back();
+}
+// the back button / back gesture closes the sheet instead of leaving the app
+addEventListener('popstate', () => { if (sheetOpen()) closeSheet(true); });
+// swipe the sheet down (or in from the left edge) to close it
+(() => {
+  const p = () => $('#sheetPanel'); let y0 = 0, x0 = 0, dy = 0, dx = 0, mode = null;
+  document.addEventListener('touchstart', e => {
+    if (!sheetOpen() || !e.target.closest('#sheetPanel')) { mode = null; return; }
+    const t = e.touches[0]; x0 = t.clientX; y0 = t.clientY; dx = dy = 0;
+    mode = t.clientX < 28 ? 'edge' : (e.target.closest('.sheet-top') || p().scrollTop <= 0) ? 'maybe' : null;
+  }, { passive: true });
+  document.addEventListener('touchmove', e => {
+    if (!mode) return; const t = e.touches[0]; dx = t.clientX - x0; dy = t.clientY - y0;
+    if (mode === 'maybe') {
+      if (Math.abs(dx) > 12 && Math.abs(dx) > dy) { mode = null; return; }
+      if (dy > 8) mode = 'down'; else { if (dy < -4) mode = null; return; }
+    }
+    const el = p(); el.classList.add('drag');
+    el.style.transform = mode === 'down' ? `translateY(${Math.max(0, dy)}px)` : `translateX(${Math.max(0, dx)}px)`;
+    if (e.cancelable) e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('touchend', () => {
+    if (mode !== 'down' && mode !== 'edge') { mode = null; return; }
+    const el = p(); el.classList.remove('drag'); el.classList.add('snap');
+    const go = mode === 'down' ? dy > 110 : dx > 90; mode = null;
+    if (go) closeSheet(); else el.style.transform = '';
+    setTimeout(() => el.classList.remove('snap'), 260);
+  });
+})();
 const lvlChip = l => `<span class="lvl" style="--c:var(--${l})">${l}</span>`;
 const deHTML = w => (w.art ? `<span class="art art-${w.art}">${w.art}</span> ` : '') + esc(w.de);
 
@@ -839,12 +886,17 @@ function renderCourse(v) {
     <div class="chips" style="margin-top:14px">${COURSE_LEVELS.map(l => { const has = levelsWithUnits.includes(l);
       return `<button class="chip ${l === lv ? 'on' : ''}" ${has ? `data-act="course-browse" data-v="${l}"` : 'disabled style="opacity:.4"'}>${l}${has ? '' : ' · soon'}</button>`; }).join('')}</div>
     <p class="hintline" style="margin:6px 0 12px">${LEVEL_NAMES[lv]} · ${nWords} words in ${units.length} topics · every word comes with an everyday sentence</p>`;
+  const lvlFresh = units.reduce((a, u) => a + u.words.filter(cw => courseWordStatus(cw) === 'new').length, 0);
+  const autoFeed = S.course.on && COURSE_LEVELS.indexOf(lv) >= COURSE_LEVELS.indexOf(S.course.start);
+  html += lvlFresh
+    ? `<div class="lvl-bulk"><div class="d">${autoFeed ? 'Daily course words already bring you these in order, so you don’t have to add anything. Want them all in your cards now?' : 'Put every topic of this level into your cards in one go.'}</div><button class="btn primary sm" data-act="level-learn" data-v="${lv}">Add all ${lvlFresh}</button></div>`
+    : `<div class="lvl-bulk"><div class="d">All ${lv} words are in your cards 🎉</div></div>`;
   for (const u of units) {
     const st = u.words.map(courseWordStatus);
-    const started = st.filter(s => s === 'learning' || s === 'known').length, known = st.filter(s => s === 'known').length;
+    const started = st.filter(s => s === 'learning' || s === 'known').length, known = st.filter(s => s === 'known').length, fresh = st.filter(s => s === 'new').length;
     html += `<div class="unit" data-act="unit" data-id="${u.id}" style="--c:var(--${u.lvl})"><div class="emo">${u.emoji}</div>
       <div class="m"><div class="t">${esc(u.title)}</div><div class="sub">${u.words.length} words · ${started} started · ${known} known</div>
-      <div class="pb"><i style="width:${started / u.words.length * 100}%"></i></div></div><span class="chev">›</span></div>`;
+      <div class="pb"><i style="width:${started / u.words.length * 100}%"></i></div></div>${fresh ? `<button class="add" data-act="unit-learn" data-id="${u.id}">+ Add</button>` : '<span class="add done">✓ Added</span>'}<span class="chev">›</span></div>`;
   }
   v.innerHTML = html;
 }
@@ -860,6 +912,12 @@ function openUnit(id) {
     <div class="row-btns" style="margin:14px 0 4px"><button class="btn primary sm" data-act="unit-learn" data-id="${u.id}" ${fresh ? '' : 'disabled style="opacity:.5"'}>Learn these next</button><button class="btn sm" data-act="unit-known" data-id="${u.id}">I know these</button></div>
     <p class="hintline" style="margin:4px 0 6px">Tap 🔊 to hear the sentence. Read it out loud — that’s how it sticks.</p>
     <div>${rows}</div>`);
+}
+
+function queueWords(list) {
+  const haveMap = new Map(S.words.map(x => [dupKey(x), x])); let n = 0;
+  for (const cw of list) if (courseWordStatus(cw) === 'new') { materialize(cw, false, haveMap); n++; }
+  save(); return n;
 }
 
 /* ================= ADD ================= */
@@ -1025,16 +1083,19 @@ const ACT = {
   'course-browse': el => { courseLvl = el.dataset.v; render(true); },
   'course-retry': async () => { courseState = 'idle'; await loadCourse(); render(); },
   unit: el => openUnit(el.dataset.id),
-  'unit-learn': el => { const u = COURSE.units.find(x => x.id === el.dataset.id); const haveMap = new Map(S.words.map(x => [dupKey(x), x])); let n = 0;
-    for (const cw of u.words) if (courseWordStatus(cw) === 'new') { materialize(cw, false, haveMap); n++; }
-    save(); openUnit(u.id); render(true); toast(`${n} words added — they’ll come up in your next sessions`); },
+  'unit-learn': (el, e) => { e.stopPropagation(); const u = COURSE.units.find(x => x.id === el.dataset.id); const n = queueWords(u.words);
+    closeSheet(); render(true); toast(`${u.emoji} ${n} words added to your cards`); },
+  'level-learn': el => { const lv = el.dataset.v; const ws = COURSE.units.filter(u => u.lvl === lv).flatMap(u => u.words);
+    const todo = ws.filter(cw => courseWordStatus(cw) === 'new').length;
+    if (!confirm(`Add all ${todo} ${lv} words to your cards? You’ll get ${S.settings.newPerDay} new ones a day, topic by topic.`)) return;
+    const n = queueWords(ws); render(true); toast(`${n} ${lv} words added to your cards`); },
   'unit-known': el => { const u = COURSE.units.find(x => x.id === el.dataset.id);
     const todo = u.words.filter(cw => ['new', 'queued'].includes(courseWordStatus(cw)));
     if (!todo.length) { toast('You’re already learning all of these'); return; }
     if (!confirm(`Mark ${todo.length} word${todo.length === 1 ? '' : 's'} in “${u.title}” as known? They’ll come back for a quick check in 3–6 weeks.`)) return;
     const haveMap = new Map(S.words.map(x => [dupKey(x), x]));
     for (const cw of todo) materialize(cw, true, haveMap);
-    save(); openUnit(u.id); render(true); toast(`${todo.length} words marked as known`); },
+    save(); closeSheet(); render(true); toast(`${todo.length} words marked as known`); },
   start: () => startSession(),
   'extra-new': () => startSession(10),
   end: () => { sess = null; render(); },

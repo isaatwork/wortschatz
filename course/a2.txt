@@ -1,0 +1,378 @@
+# A2 | 🏛️ | Ämter & Papiere
+die Anmeldung|Anmeldungen|registration (of your address)|Für [die Anmeldung] brauche ich einen Termin beim Bürgeramt.|I need an appointment at the citizens' office for the registration.
+anmelden||to register|Ich muss mich in Berlin [anmelden].|I have to register my address in Berlin.
+das Bürgeramt|Bürgerämter|citizens' office|[Das Bürgeramt] öffnet um acht.|The citizens' office opens at eight.
+der Ausweis|Ausweise|ID card|Haben Sie [Ihren Ausweis] dabei?|Do you have your ID with you?
+der Reisepass|Reisepässe|passport|[Mein Reisepass] läuft bald ab.|My passport expires soon.
+das Visum|Visa|visa|Ich muss [mein Visum] verlängern.|I need to extend my visa.
+die Aufenthaltserlaubnis|Aufenthaltserlaubnisse|residence permit|[Die Aufenthaltserlaubnis] gilt zwei Jahre.|The residence permit is valid for two years.
+das Dokument|Dokumente|document|Bitte bringen Sie alle [Dokumente] mit.|Please bring all the documents with you.
+die Unterlagen||documents / paperwork|Ich habe [meine Unterlagen] per E-Mail geschickt.|I sent my documents by email.
+die Kopie|Kopien|copy|Brauchen Sie [eine Kopie]?|Do you need a copy?
+das Amt|Ämter|(government) office|Ich war heute auf [dem Amt].|I was at the government office today.
+ausfüllen||to fill in (a form)|Das Formular müssen Sie online [ausfüllen].|You have to fill in the form online.
+der Antrag|Anträge|application (form)|Ich habe [den Antrag] letzte Woche gestellt.|I submitted the application last week.
+beantragen||to apply for|Ich möchte BAföG [beantragen].|I'd like to apply for student finance (BAföG).
+die Steuer|Steuern|tax|Wie viel [Steuern] zahlst du?|How much tax do you pay?
+die Wartenummer|Wartenummern|queue number|Ziehen Sie bitte [eine Wartenummer].|Please take a queue number.
+der Schalter|Schalter|counter (service desk)|Gehen Sie bitte zu [Schalter] 3.|Please go to counter 3.
+die Gebühr|Gebühren|fee|[Die Gebühr] beträgt 37 Euro.|The fee is 37 euros.
+gültig||valid|Der Ausweis ist noch zwei Jahre [gültig].|The ID is valid for two more years.
+die Unterschrift|Unterschriften|signature|Hier fehlt noch [Ihre Unterschrift].|Your signature is still missing here.
+das Geburtsdatum|Geburtsdaten|date of birth|Wie ist [Ihr Geburtsdatum]?|What is your date of birth?
+die Staatsangehörigkeit|Staatsangehörigkeiten|nationality|Welche [Staatsangehörigkeit] haben Sie?|What is your nationality?
+der Brief|Briefe|letter|Ich habe [einen Brief] vom Finanzamt bekommen.|I got a letter from the tax office.
+das Finanzamt|Finanzämter|tax office|[Das Finanzamt] hat mir Geld zurückgezahlt.|The tax office paid me back some money.
+die Post||post / post office|Ich muss noch zur [Post].|I still have to go to the post office.
+das Paket|Pakete|parcel|[Das Paket] ist beim Nachbarn.|The parcel is with the neighbour.
+schicken||to send|Kannst du mir die Datei [schicken]?|Can you send me the file?
+die Frist|Fristen|deadline|[Die Frist] endet am 31. März.|The deadline ends on 31 March.
+die Bestätigung|Bestätigungen|confirmation|Sie bekommen [eine Bestätigung] per E-Mail.|You'll get a confirmation by email.
+
+# A2 | 💻 | Im Büro
+die Besprechung|Besprechungen|meeting|[Die Besprechung] ist um zehn in Raum 2.|The meeting is at ten in room 2.
+die Aufgabe|Aufgaben|task|Das ist [eine wichtige Aufgabe].|That's an important task.
+das Projekt|Projekte|project|Ich arbeite gerade an [einem neuen Projekt].|I'm currently working on a new project.
+der Plan|Pläne|plan|Was ist [der Plan] für heute?|What's the plan for today?
+das Team|Teams|team|[Unser Team] ist sehr international.|Our team is very international.
+der Drucker|Drucker|printer|[Der Drucker] funktioniert schon wieder nicht.|The printer isn't working again.
+drucken||to print|Kannst du das bitte [drucken]?|Can you print that, please?
+die Datei|Dateien|file|Ich schicke dir [die Datei] gleich.|I'll send you the file right away.
+speichern||to save|Vergiss nicht, das Dokument zu [speichern].|Don't forget to save the document.
+das Passwort|Passwörter|password|Ich habe [mein Passwort] vergessen.|I forgot my password.
+der Bildschirm|Bildschirme|screen|[Mein Bildschirm] ist schwarz.|My screen is black.
+der Schreibtisch|Schreibtische|desk|Die Unterlagen liegen auf [meinem Schreibtisch].|The documents are on my desk.
+erledigen||to get done / to deal with|Ich muss heute noch viel [erledigen].|I still have a lot to get done today.
+der Mitarbeiter|Mitarbeiter|employee / staff member|Die Firma hat 200 [Mitarbeiter].|The company has 200 employees.
+die Abteilung|Abteilungen|department|In welcher [Abteilung] arbeitest du?|Which department do you work in?
+der Kunde|Kunden|customer / client|[Der Kunde] möchte das Angebot bis Freitag.|The client wants the quote by Friday.
+das Gehalt|Gehälter|salary|[Das Gehalt] kommt am Ende des Monats.|The salary comes at the end of the month.
+der Vertrag|Verträge|contract|Ich habe [den Vertrag] unterschrieben.|I signed the contract.
+die Bewerbung|Bewerbungen|(job) application|Ich schreibe gerade [eine Bewerbung].|I'm writing a job application right now.
+sich bewerben||to apply (for a job)|Ich möchte mich als Werkstudent [bewerben].|I'd like to apply as a working student.
+das Vorstellungsgespräch|Vorstellungsgespräche|job interview|Morgen habe ich [ein Vorstellungsgespräch].|I have a job interview tomorrow.
+die Stelle|Stellen|position / job|[Die Stelle] ist noch frei.|The position is still open.
+die Teilzeit||part-time|Ich arbeite in [Teilzeit].|I work part-time.
+die Überstunde|Überstunden|hour of overtime|Diese Woche habe ich viele [Überstunden] gemacht.|This week I did a lot of overtime.
+sich krankmelden||to call in sick|Ich muss mich heute [krankmelden].|I have to call in sick today.
+das Homeoffice||working from home|Freitags bin ich im [Homeoffice].|On Fridays I work from home.
+die Kantine|Kantinen|canteen|Gehen wir in [die Kantine]?|Shall we go to the canteen?
+dringend||urgent|Ist das [dringend]?|Is that urgent?
+erklären||to explain|Kannst du mir das noch mal [erklären]?|Can you explain that to me again?
+die Lösung|Lösungen|solution|Wir brauchen schnell [eine Lösung].|We need a solution quickly.
+das Problem|Probleme|problem|Kein [Problem]!|No problem!
+
+# A2 | 📞 | Telefon & E-Mails
+das Telefon|Telefone|telephone|[Das Telefon] klingelt.|The phone is ringing.
+telefonieren||to talk on the phone|Ich [telefoniere] gerade, einen Moment.|I'm on the phone right now, one moment.
+zurückrufen||to call back|Können Sie mich bitte [zurückrufen]?|Could you call me back, please?
+erreichen||to reach (someone)|Ich kann ihn nicht [erreichen].|I can't reach him.
+die Nachricht|Nachrichten|message / news|Ich habe dir [eine Nachricht] geschickt.|I sent you a message.
+die Mailbox|Mailboxen|voicemail|Ich spreche auf [die Mailbox].|I'll leave a voicemail.
+verbinden||to put through / to connect|Ich [verbinde] Sie mit Frau Weber.|I'll put you through to Ms Weber.
+der Anruf|Anrufe|call|Danke für [Ihren Anruf].|Thank you for your call.
+der Anhang|Anhänge|attachment|Im [Anhang] finden Sie die Rechnung.|Please find the invoice attached.
+der Betreff|Betreffe|subject line|Was schreibe ich in [den Betreff]?|What do I write in the subject line?
+sehr geehrte||dear (formal letters)|[Sehr geehrte] Damen und Herren, vielen Dank für Ihre Nachricht.|Dear Sir or Madam, thank you for your message.
+mit freundlichen Grüßen||kind regards|[Mit freundlichen Grüßen], Anna Weber.|Kind regards, Anna Weber.
+liebe Grüße||best wishes (informal)|[Liebe Grüße] und bis bald!|Best wishes and see you soon!
+sich melden||to get in touch|Ich [melde] mich morgen bei dir.|I'll get in touch with you tomorrow.
+Bescheid sagen||to let someone know|Sag mir bitte [Bescheid], wenn du fertig bist.|Please let me know when you're done.
+die Antwort|Antworten|answer / reply|Ich warte noch auf [eine Antwort].|I'm still waiting for a reply.
+bestätigen||to confirm|Können Sie den Termin bitte [bestätigen]?|Could you please confirm the appointment?
+absagen||to cancel|Ich muss den Termin leider [absagen].|Unfortunately I have to cancel the appointment.
+verschieben||to postpone / to move|Können wir das Meeting auf Donnerstag [verschieben]?|Can we move the meeting to Thursday?
+vereinbaren||to arrange / to agree on|Lass uns einen Termin [vereinbaren].|Let's arrange a meeting.
+der Link|Links|link|Ich schicke dir [den Link] zum Meeting.|I'll send you the link to the meeting.
+online||online|Bist du heute [online]?|Are you online today?
+die Kamera|Kameras|camera|Kannst du [die Kamera] anmachen?|Can you turn your camera on?
+das Mikrofon|Mikrofone|microphone|[Dein Mikrofon] ist aus.|Your microphone is off.
+die Verbindung|Verbindungen|connection|[Die Verbindung] ist sehr schlecht.|The connection is really bad.
+unterbrechen||to interrupt|Darf ich kurz [unterbrechen]?|May I interrupt for a moment?
+buchstabieren||to spell|Können Sie Ihren Namen bitte [buchstabieren]?|Could you spell your name, please?
+
+# A2 | 🏦 | Bank & Geld
+die Bank|Banken|bank|Ich muss noch zur [Bank].|I still need to go to the bank.
+das Konto|Konten|bank account|Ich möchte [ein Konto] eröffnen.|I'd like to open a bank account.
+überweisen||to transfer (money)|Ich [überweise] dir das Geld morgen.|I'll transfer the money to you tomorrow.
+die Überweisung|Überweisungen|bank transfer|[Die Überweisung] dauert einen Tag.|The transfer takes a day.
+der Geldautomat|Geldautomaten|cash machine / ATM|Wo ist hier [ein Geldautomat]?|Where's a cash machine around here?
+abheben||to withdraw (money)|Ich muss noch Geld [abheben].|I still need to withdraw some money.
+sparen||to save (money)|Ich [spare] für eine Reise.|I'm saving for a trip.
+ausgeben||to spend (money)|Ich habe diesen Monat zu viel [ausgegeben].|I spent too much this month.
+die Kosten||costs|[Die Kosten] für den Kurs übernimmt die Firma.|The company covers the costs of the course.
+günstig||good value / reasonably priced|Das Hotel war ziemlich [günstig].|The hotel was pretty reasonably priced.
+das Bargeld||cash|Hast du [Bargeld] dabei?|Do you have cash on you?
+die Kreditkarte|Kreditkarten|credit card|Kann ich mit [Kreditkarte] zahlen?|Can I pay by credit card?
+die Bankkarte|Bankkarten|debit card|Ich habe [meine Bankkarte] verloren.|I've lost my debit card.
+der Betrag|Beträge|amount|Bitte überweisen Sie [den Betrag] bis zum 15.|Please transfer the amount by the 15th.
+leihen||to lend / to borrow|Kannst du mir zehn Euro [leihen]?|Can you lend me ten euros?
+schulden||to owe|Du [schuldest] mir noch fünf Euro.|You still owe me five euros.
+die Versicherung|Versicherungen|insurance|[Die Versicherung] zahlt den Schaden.|The insurance pays for the damage.
+der Rundfunkbeitrag|Rundfunkbeiträge|TV licence fee|[Den Rundfunkbeitrag] zahlt jeder Haushalt.|Every household pays the TV licence fee.
+das Trinkgeld|Trinkgelder|tip|In Deutschland gibt man etwa zehn Prozent [Trinkgeld].|In Germany people tip about ten percent.
+stimmt so||keep the change|Das macht 18 Euro. – Hier sind 20, [stimmt so].|That's 18 euros. – Here's 20, keep the change.
+die Quittung|Quittungen|receipt|Kann ich [eine Quittung] bekommen?|Can I get a receipt?
+zurückgeben||to give back / to return|Ich möchte diese Jacke [zurückgeben].|I'd like to return this jacket.
+umtauschen||to exchange (an item)|Kann ich das [umtauschen]?|Can I exchange this?
+der Rabatt|Rabatte|discount|Gibt es [einen Rabatt] für Studenten?|Is there a student discount?
+die Zinsen||interest (on money)|[Die Zinsen] sind gerade ziemlich hoch.|Interest rates are quite high at the moment.
+monatlich||monthly|Die Gebühr wird [monatlich] bezahlt.|The fee is paid monthly.
+
+# A2 | 📦 | Wohnungssuche & Umzug
+die Anzeige|Anzeigen|ad / listing|Ich habe [eine Anzeige] für ein WG-Zimmer gesehen.|I saw an ad for a room in a shared flat.
+die Besichtigung|Besichtigungen|viewing|[Die Besichtigung] ist am Samstag um 11.|The viewing is on Saturday at 11.
+der Mieter|Mieter|tenant|[Der neue Mieter] zieht am Montag ein.|The new tenant moves in on Monday.
+die Kaution|Kautionen|deposit|[Die Kaution] beträgt drei Monatsmieten.|The deposit is three months' rent.
+die Nebenkosten||utilities / service charges|Sind [die Nebenkosten] in der Miete enthalten?|Are the utilities included in the rent?
+die Kaltmiete|Kaltmieten|basic rent (without utilities)|[Die Kaltmiete] ist 450 Euro.|The basic rent is 450 euros.
+der Mietvertrag|Mietverträge|lease / rental agreement|Ich unterschreibe morgen [den Mietvertrag].|I'm signing the lease tomorrow.
+umziehen||to move (house)|Ich will im Sommer [umziehen].|I want to move in the summer.
+der Umzug|Umzüge|move (house)|Kannst du mir beim [Umzug] helfen?|Can you help me with the move?
+einziehen||to move in|Wann kann ich [einziehen]?|When can I move in?
+ausziehen||to move out|Mein Mitbewohner will im Mai [ausziehen].|My flatmate wants to move out in May.
+der Mitbewohner|Mitbewohner|flatmate|[Mein Mitbewohner] kocht jeden Abend.|My flatmate cooks every evening.
+möbliert||furnished|Das Zimmer ist [möbliert].|The room is furnished.
+die Möbel||furniture|Wir brauchen noch [Möbel] fürs Wohnzimmer.|We still need furniture for the living room.
+der Schrank|Schränke|wardrobe / cupboard|[Der Schrank] passt nicht ins Zimmer.|The wardrobe doesn't fit in the room.
+der Balkon|Balkone|balcony|Die Wohnung hat [einen Balkon].|The flat has a balcony.
+der Keller|Keller|basement / cellar|Das Fahrrad steht im [Keller].|The bike is in the basement.
+das Erdgeschoss|Erdgeschosse|ground floor|Wir wohnen im [Erdgeschoss].|We live on the ground floor.
+der Stock||floor (storey)|Ich wohne im dritten [Stock].|I live on the third floor.
+der Quadratmeter|Quadratmeter|square metre|Die Wohnung hat 45 [Quadratmeter].|The flat is 45 square metres.
+der Hausmeister|Hausmeister|caretaker|Ruf mal [den Hausmeister] an, die Heizung ist kaputt.|Call the caretaker, the heating is broken.
+der Strom||electricity|[Der Strom] ist ziemlich teuer geworden.|Electricity has got quite expensive.
+die Ruhe||quiet / peace|Ab 22 Uhr ist [Ruhe] im Haus.|From 10 pm it's quiet time in the building.
+der Briefkasten|Briefkästen|letterbox|Dein Name steht noch nicht am [Briefkasten].|Your name isn't on the letterbox yet.
+die Klingel|Klingeln|doorbell|[Die Klingel] geht nicht.|The doorbell doesn't work.
+klingeln||to ring|Der Postbote hat [geklingelt].|The postman rang the bell.
+trennen||to separate|In Deutschland [trennt] man den Müll.|In Germany people separate their rubbish.
+die Pfandflasche|Pfandflaschen|deposit bottle|Ich bringe [die Pfandflaschen] zum Supermarkt.|I'm taking the deposit bottles back to the supermarket.
+
+# A2 | 🍽️ | Kochen & Essen gehen
+das Gericht|Gerichte|dish|Was ist [das Gericht] des Tages?|What's the dish of the day?
+die Vorspeise|Vorspeisen|starter|Als [Vorspeise] nehme ich die Suppe.|As a starter I'll have the soup.
+das Hauptgericht|Hauptgerichte|main course|Und als [Hauptgericht]?|And for the main course?
+der Nachtisch|Nachtische|dessert|Möchten Sie noch [einen Nachtisch]?|Would you like a dessert?
+die Suppe|Suppen|soup|[Die Suppe] ist zu salzig.|The soup is too salty.
+der Salat|Salate|salad / lettuce|Ich nehme nur [einen Salat].|I'll just have a salad.
+die Kartoffel|Kartoffeln|potato|Dazu gibt es [Kartoffeln].|It comes with potatoes.
+der Reis||rice|Möchtest du [Reis] oder Nudeln?|Would you like rice or pasta?
+die Nudel|Nudeln|noodle / pasta|Die Kinder essen am liebsten [Nudeln].|The kids like pasta best.
+das Hähnchen|Hähnchen|chicken|Ich bestelle [das Hähnchen] mit Reis.|I'll order the chicken with rice.
+der Fisch|Fische|fish|Isst du gern [Fisch]?|Do you like fish?
+vegetarisch||vegetarian|Ich esse [vegetarisch].|I eat vegetarian.
+vegan||vegan|Gibt es hier [vegane] Gerichte?|Are there vegan dishes here?
+das Rezept|Rezepte|recipe / prescription|Kannst du mir [das Rezept] schicken?|Can you send me the recipe?
+schneiden||to cut|Kannst du die Zwiebeln [schneiden]?|Can you chop the onions?
+braten||to fry|Ich [brate] das Fleisch in der Pfanne.|I fry the meat in the pan.
+backen||to bake|Am Sonntag [backe] ich einen Kuchen.|On Sunday I'm baking a cake.
+der Kuchen|Kuchen|cake|[Der Kuchen] ist noch warm.|The cake is still warm.
+das Salz||salt|Da fehlt noch [Salz].|It needs more salt.
+der Pfeffer||pepper|Salz und [Pfeffer], bitte.|Salt and pepper, please.
+die Pfanne|Pfannen|pan|[Die Pfanne] ist sehr heiß.|The pan is very hot.
+der Topf|Töpfe|pot|Stell [den Topf] auf den Herd.|Put the pot on the stove.
+der Herd|Herde|stove / cooker|Hast du [den Herd] ausgemacht?|Did you turn off the stove?
+scharf||spicy / sharp|Ist das Essen sehr [scharf]?|Is the food very spicy?
+süß||sweet|Der Kuchen ist mir zu [süß].|The cake is too sweet for me.
+satt||full (after eating)|Danke, ich bin [satt].|Thanks, I'm full.
+reservieren||to reserve / to book|Ich möchte einen Tisch für vier Personen [reservieren].|I'd like to book a table for four.
+der Kellner|Kellner|waiter|[Der Kellner] kommt gleich.|The waiter is coming in a moment.
+zusammen oder getrennt||together or separately (when paying)|[Zusammen oder getrennt]?|Together or separately?
+das Getränk|Getränke|drink|Was möchten Sie als [Getränk]?|What would you like to drink?
+der Imbiss|Imbisse|snack bar / takeaway|Mittags hole ich mir was am [Imbiss].|At lunchtime I grab something from the snack bar.
+probieren||to try / to taste|Willst du mal [probieren]?|Do you want to try it?
+
+# A2 | 🩺 | Beim Arzt
+die Sprechstunde|Sprechstunden|consultation hours|[Die Sprechstunde] ist von 8 bis 12.|Consultation hours are from 8 to 12.
+das Wartezimmer|Wartezimmer|waiting room|Bitte nehmen Sie im [Wartezimmer] Platz.|Please take a seat in the waiting room.
+die Krankmeldung|Krankmeldungen|sick note|Ich brauche [eine Krankmeldung] für die Arbeit.|I need a sick note for work.
+krankschreiben||to sign off sick|Der Arzt hat mich drei Tage [krankgeschrieben].|The doctor signed me off sick for three days.
+der Schmerz|Schmerzen|pain|Wo haben Sie [Schmerzen]?|Where does it hurt?
+der Husten||cough|Ich habe seit einer Woche [Husten].|I've had a cough for a week.
+der Schnupfen||runny nose|Ich habe [Schnupfen].|I've got a runny nose.
+die Grippe||flu|Sie liegt mit [Grippe] im Bett.|She's in bed with flu.
+die Allergie|Allergien|allergy|Haben Sie [eine Allergie]?|Do you have an allergy?
+untersuchen||to examine|Ich muss Sie kurz [untersuchen].|I need to examine you briefly.
+verschreiben||to prescribe|Ich [verschreibe] Ihnen ein Medikament.|I'll prescribe you some medicine.
+die Spritze|Spritzen|injection|Sie bekommen [eine Spritze].|You'll get an injection.
+das Krankenhaus|Krankenhäuser|hospital|Er liegt im [Krankenhaus].|He's in hospital.
+der Unfall|Unfälle|accident|Ich hatte [einen Unfall] mit dem Fahrrad.|I had an accident on my bike.
+verletzt||injured|Bist du [verletzt]?|Are you hurt?
+der Zahnarzt|Zahnärzte|dentist|Ich muss dringend zum [Zahnarzt].|I urgently need to go to the dentist.
+gute Besserung||get well soon|[Gute Besserung]!|Get well soon!
+sich fühlen||to feel|Wie [fühlst] du dich?|How are you feeling?
+schwanger||pregnant|Sie ist im fünften Monat [schwanger].|She's five months pregnant.
+der Blutdruck||blood pressure|Ich messe kurz [Ihren Blutdruck].|I'll quickly measure your blood pressure.
+die Gesundheit||health|[Gesundheit]!|Bless you!
+atmen||to breathe|Bitte tief [atmen].|Breathe deeply, please.
+der Hals|Hälse|throat / neck|Mir tut [der Hals] weh.|I have a sore throat.
+das Ohr|Ohren|ear|Ich habe Schmerzen im [Ohr].|I have a pain in my ear.
+die Versichertenkarte|Versichertenkarten|health insurance card|[Ihre Versichertenkarte], bitte.|Your health insurance card, please.
+der Krankenwagen|Krankenwagen|ambulance|Ruf [einen Krankenwagen]!|Call an ambulance!
+sich ausruhen||to rest|Sie müssen sich [ausruhen].|You need to rest.
+
+# A2 | 🚆 | Reisen & Bahn
+die Fahrkarte|Fahrkarten|ticket (travel)|Wo kann ich [eine Fahrkarte] kaufen?|Where can I buy a ticket?
+der Fahrplan|Fahrpläne|timetable|Schau mal auf [den Fahrplan].|Have a look at the timetable.
+der Anschluss|Anschlüsse|connecting train|Ich habe [meinen Anschluss] verpasst.|I missed my connecting train.
+verpassen||to miss (a train, a bus)|Beeil dich, sonst [verpassen] wir den Zug!|Hurry up, or we'll miss the train!
+ausfallen||to be cancelled|Der Zug ist [ausgefallen].|The train has been cancelled.
+der Platz|Plätze|seat / place / square|Ich habe [einen Platz] reserviert.|I've reserved a seat.
+das Deutschlandticket|Deutschlandtickets|Germany-wide transport pass|Mit [dem Deutschlandticket] kann ich alle Regionalzüge nutzen.|With the Deutschlandticket I can use all regional trains.
+die Durchsage|Durchsagen|announcement|Hast du [die Durchsage] verstanden?|Did you understand the announcement?
+der Fahrer|Fahrer|driver|[Der Fahrer] hat lange gewartet.|The driver waited a long time.
+das Taxi|Taxis|taxi|Wir nehmen [ein Taxi].|We'll take a taxi.
+die Autobahn|Autobahnen|motorway|Auf [der Autobahn] ist Stau.|There's a traffic jam on the motorway.
+der Stau|Staus|traffic jam|Ich stehe im [Stau].|I'm stuck in traffic.
+tanken||to fill up (with petrol)|Ich muss noch [tanken].|I still need to get petrol.
+der Führerschein|Führerscheine|driving licence|Hast du [einen Führerschein]?|Do you have a driving licence?
+parken||to park|Hier darf man nicht [parken].|You're not allowed to park here.
+der Parkplatz|Parkplätze|parking space / car park|Ich finde [keinen Parkplatz].|I can't find a parking space.
+die Ampel|Ampeln|traffic light|Fahr an [der Ampel] rechts.|Turn right at the traffic lights.
+die Kreuzung|Kreuzungen|crossroads|An [der Kreuzung] gehst du links.|At the crossroads you go left.
+die Brücke|Brücken|bridge|Wir treffen uns an [der Brücke].|We'll meet at the bridge.
+das Gepäck||luggage|Wo kann ich [mein Gepäck] lassen?|Where can I leave my luggage?
+packen||to pack|Ich muss noch [packen].|I still have to pack.
+die Unterkunft|Unterkünfte|accommodation|Hast du schon [eine Unterkunft]?|Have you found accommodation yet?
+die Übernachtung|Übernachtungen|overnight stay|[Eine Übernachtung] kostet 80 Euro.|One night costs 80 euros.
+der Ausflug|Ausflüge|day trip / outing|Am Sonntag machen wir [einen Ausflug].|On Sunday we're going on a day trip.
+die Sehenswürdigkeit|Sehenswürdigkeiten|sight / attraction|Welche [Sehenswürdigkeiten] empfiehlst du?|Which sights do you recommend?
+der Strand|Strände|beach|Wir waren den ganzen Tag am [Strand].|We were at the beach all day.
+das Ausland||abroad|Ich habe ein Jahr im [Ausland] gelebt.|I lived abroad for a year.
+die Grenze|Grenzen|border|Wir sind gleich an [der Grenze].|We're almost at the border.
+fliegen||to fly|Ich [fliege] nächste Woche nach Delhi.|I'm flying to Delhi next week.
+der Flug|Flüge|flight|[Der Flug] hat zwei Stunden Verspätung.|The flight is two hours late.
+
+# A2 | 🎉 | Freizeit & Hobbys
+die Freizeit||free time|Was machst du in [deiner Freizeit]?|What do you do in your free time?
+das Hobby|Hobbys|hobby|Fotografieren ist [mein Hobby].|Photography is my hobby.
+der Verein|Vereine|club (association)|Bist du in [einem Verein]?|Are you in a club?
+trainieren||to train / to work out|Ich [trainiere] für einen Halbmarathon.|I'm training for a half marathon.
+das Fitnessstudio|Fitnessstudios|gym|Ich gehe nach der Arbeit ins [Fitnessstudio].|I go to the gym after work.
+schwimmen||to swim|Im Sommer [schwimmen] wir im See.|In summer we swim in the lake.
+wandern||to hike|Am Wochenende gehen wir [wandern].|At the weekend we're going hiking.
+joggen||to jog|Ich [jogge] jeden Morgen im Park.|I go jogging in the park every morning.
+der Park|Parks|park|Lass uns in [den Park] gehen.|Let's go to the park.
+das Kino|Kinos|cinema|Gehen wir heute ins [Kino]?|Shall we go to the cinema today?
+der Film|Filme|film / movie|[Der Film] war total langweilig.|The film was really boring.
+das Konzert|Konzerte|concert|Ich habe Karten für [das Konzert].|I have tickets for the concert.
+das Museum|Museen|museum|[Das Museum] ist montags geschlossen.|The museum is closed on Mondays.
+die Ausstellung|Ausstellungen|exhibition|[Die Ausstellung] war wirklich gut.|The exhibition was really good.
+das Theater|Theater|theatre|Wir gehen heute Abend ins [Theater].|We're going to the theatre tonight.
+die Kneipe|Kneipen|pub / bar|Treffen wir uns in [der Kneipe] um die Ecke?|Shall we meet at the pub around the corner?
+ausgehen||to go out|Hast du Lust, heute Abend [auszugehen]?|Do you feel like going out tonight?
+die Lust||desire / feeling like (doing something)|Ich habe [Lust] auf Pizza.|I feel like pizza.
+der Spaß||fun|Das macht richtig [Spaß]!|That's really fun!
+langweilig||boring|Der Vortrag war ziemlich [langweilig].|The talk was pretty boring.
+spannend||exciting|Das Buch ist so [spannend]!|The book is so exciting!
+die Musik||music|Welche [Musik] hörst du gern?|What music do you like?
+singen||to sing|Sie [singt] in einem Chor.|She sings in a choir.
+tanzen||to dance|Wollen wir [tanzen] gehen?|Shall we go dancing?
+fotografieren||to take photos|Darf man hier [fotografieren]?|Are you allowed to take photos here?
+das Spiel|Spiele|game / match|Hast du [das Spiel] gestern gesehen?|Did you see the match yesterday?
+gewinnen||to win|Wer hat [gewonnen]?|Who won?
+verlieren||to lose|Wir haben 2:1 [verloren].|We lost 2–1.
+das Fest|Feste|party / celebration|Das war [ein schönes Fest].|That was a lovely celebration.
+die Einladung|Einladungen|invitation|Danke für [die Einladung]!|Thanks for the invitation!
+der Flohmarkt|Flohmärkte|flea market|Am Sonntag gehe ich auf [den Flohmarkt].|On Sunday I'm going to the flea market.
+
+# A2 | 😊 | Gefühle & Menschen
+das Gefühl|Gefühle|feeling|Ich habe [ein gutes Gefühl].|I have a good feeling.
+sich freuen||to be happy / to look forward to|Ich [freue] mich auf das Wochenende.|I'm looking forward to the weekend.
+die Angst|Ängste|fear|Ich habe [Angst] vor der Prüfung.|I'm scared of the exam.
+sich ärgern||to be annoyed|Ich [ärgere] mich über die Bahn.|I'm annoyed with the train company.
+sauer||annoyed / sour|Bist du [sauer] auf mich?|Are you annoyed with me?
+nervös||nervous|Vor dem Interview war ich total [nervös].|Before the interview I was really nervous.
+zufrieden||satisfied / content|Ich bin mit meinem Job sehr [zufrieden].|I'm very happy with my job.
+enttäuscht||disappointed|Ich bin ein bisschen [enttäuscht].|I'm a bit disappointed.
+überrascht||surprised|Ich war total [überrascht].|I was totally surprised.
+stolz||proud|Ich bin [stolz] auf dich.|I'm proud of you.
+die Sorge|Sorgen|worry|Mach dir keine [Sorgen].|Don't worry.
+das Glück||luck / happiness|Viel [Glück] bei der Prüfung!|Good luck with the exam!
+das Pech||bad luck|So ein [Pech]!|What bad luck!
+lachen||to laugh|Wir haben viel [gelacht].|We laughed a lot.
+weinen||to cry|Warum [weinst] du?|Why are you crying?
+die Beziehung|Beziehungen|relationship|Bist du in [einer Beziehung]?|Are you in a relationship?
+sich verlieben||to fall in love|Sie hat sich in ihren Kollegen [verliebt].|She fell in love with her colleague.
+sich trennen||to break up / to separate|Die beiden haben sich [getrennt].|The two of them have broken up.
+heiraten||to marry|Wir [heiraten] im Juni.|We're getting married in June.
+die Hochzeit|Hochzeiten|wedding|Kommst du zu [unserer Hochzeit]?|Are you coming to our wedding?
+sich kümmern||to take care of|Ich [kümmere] mich um die Kinder.|I'll take care of the kids.
+vermissen||to miss (someone)|Ich [vermisse] meine Familie.|I miss my family.
+ehrlich||honest|Sei bitte [ehrlich].|Please be honest.
+höflich||polite|Die Verkäuferin war sehr [höflich].|The shop assistant was very polite.
+lustig||funny|Dein Bruder ist echt [lustig].|Your brother is really funny.
+ernst||serious|Das ist kein Witz, ich meine das [ernst].|That's no joke, I'm serious.
+fleißig||hard-working|Du bist ja heute [fleißig]!|You're working hard today!
+faul||lazy|Am Sonntag bin ich gern [faul].|On Sundays I like being lazy.
+die Meinung|Meinungen|opinion|Was ist [deine Meinung]?|What's your opinion?
+einverstanden||agreed / okay with|Bist du damit [einverstanden]?|Are you okay with that?
+
+# A2 | ⚙️ | Verben im Alltag
+benutzen||to use|Darf ich dein Handy kurz [benutzen]?|May I use your phone for a moment?
+vergessen||to forget|Ich habe [vergessen], dich anzurufen.|I forgot to call you.
+sich erinnern||to remember|[Erinnerst] du dich an Tom?|Do you remember Tom?
+erzählen||to tell (a story)|[Erzähl] mal, wie war der Urlaub?|So tell me, how was the holiday?
+versuchen||to try|Ich [versuche] es noch mal.|I'll try again.
+verdienen||to earn|Wie viel [verdienst] du als Werkstudent?|How much do you earn as a working student?
+bekommen||to get / to receive|Hast du meine Nachricht [bekommen]?|Did you get my message?
+holen||to fetch / to get|Ich [hole] uns schnell einen Kaffee.|I'll quickly get us a coffee.
+tragen||to carry / to wear|Kannst du die Tasche [tragen]?|Can you carry the bag?
+legen||to put (lying flat)|[Leg] die Schlüssel auf den Tisch.|Put the keys on the table.
+stellen||to put (standing up)|[Stell] die Flasche in den Kühlschrank.|Put the bottle in the fridge.
+hängen||to hang|Das Bild [hängt] schief.|The picture is hanging crooked.
+mitnehmen||to take along / to give a lift|Kannst du mich zur Uni [mitnehmen]?|Can you give me a lift to uni?
+abholen||to pick up|Ich kann dich vom Bahnhof [abholen].|I can pick you up from the station.
+anfangen||to start|Wir müssen pünktlich [anfangen].|We have to start on time.
+aufhören||to stop|Es hat endlich [aufgehört] zu regnen.|It has finally stopped raining.
+ausmachen||to turn off|Kannst du bitte das Licht [ausmachen]?|Can you turn off the light, please?
+anmachen||to turn on|Soll ich die Heizung [anmachen]?|Shall I turn on the heating?
+vorbereiten||to prepare|Ich muss die Präsentation noch [vorbereiten].|I still need to prepare the presentation.
+entscheiden||to decide|Ich kann mich nicht [entscheiden].|I can't decide.
+passieren||to happen|Was ist [passiert]?|What happened?
+funktionieren||to work (function)|Das WLAN [funktioniert] schon wieder nicht.|The Wi-Fi isn't working again.
+gehören||to belong|[Gehört] die Jacke dir?|Is this jacket yours?
+passen||to suit / to fit|[Passt] dir Dienstag um zehn?|Does Tuesday at ten work for you?
+dauern||to take (time) / to last|Wie lange [dauert] die Fahrt?|How long does the journey take?
+reparieren||to repair|Kannst du mein Fahrrad [reparieren]?|Can you fix my bike?
+wechseln||to change|Ich möchte den Job [wechseln].|I'd like to change jobs.
+besprechen||to discuss|Das [besprechen] wir morgen im Meeting.|We'll discuss that in tomorrow's meeting.
+sich beeilen||to hurry|Wir müssen uns [beeilen].|We have to hurry.
+sich entschuldigen||to apologise|Ich möchte mich [entschuldigen].|I'd like to apologise.
+sich setzen||to sit down|[Setzen] Sie sich bitte.|Please take a seat.
+mitmachen||to join in|Willst du [mitmachen]?|Do you want to join in?
+
+# A2 | 🧩 | Verbinden & Erzählen
+weil||because|Ich komme später, [weil] der Bus Verspätung hat.|I'll be late because the bus is delayed.
+dass||that (conjunction)|Ich glaube, [dass] er recht hat.|I think that he's right.
+wenn||if / when|[Wenn] du Zeit hast, ruf mich an.|If you have time, call me.
+ob||whether / if|Weißt du, [ob] der Laden noch offen ist?|Do you know whether the shop is still open?
+deshalb||that's why / therefore|Ich war krank, [deshalb] war ich nicht da.|I was ill, that's why I wasn't there.
+trotzdem||anyway / nevertheless|Es regnet, aber wir gehen [trotzdem].|It's raining, but we're going anyway.
+denn||because (for)|Ich bleibe zu Hause, [denn] ich bin müde.|I'm staying at home, because I'm tired.
+sondern||but (rather)|Nicht heute, [sondern] morgen.|Not today, but tomorrow.
+als||when (in the past) / than|[Als] ich in Berlin ankam, war es kalt.|When I arrived in Berlin, it was cold.
+bevor||before|Ruf mich an, [bevor] du losfährst.|Call me before you leave.
+nachdem||after|[Nachdem] ich gegessen hatte, ging ich spazieren.|After I had eaten, I went for a walk.
+während||during / while|[Während] der Arbeit darf ich nicht telefonieren.|I'm not allowed to make calls during work.
+seit||since / for|Ich lerne [seit] sechs Monaten Deutsch.|I've been learning German for six months.
+bis||until / by|Ich arbeite heute [bis] sechs.|I'm working until six today.
+gerade||just / right now|Ich bin [gerade] beschäftigt.|I'm busy right now.
+endlich||finally|[Endlich] Wochenende!|Finally, the weekend!
+sofort||immediately / right away|Ich komme [sofort]!|I'm coming right away!
+bald||soon|Bis [bald]!|See you soon!
+ziemlich||quite / rather|Das ist [ziemlich] teuer.|That's quite expensive.
+fast||almost|Ich bin [fast] fertig.|I'm almost done.
+eigentlich||actually|[Eigentlich] wollte ich heute früher gehen.|Actually, I wanted to leave earlier today.
+wahrscheinlich||probably|Er kommt [wahrscheinlich] später.|He's probably coming later.
+sicher||sure / safe|Bist du [sicher]?|Are you sure?
+unbedingt||absolutely / definitely|Das musst du [unbedingt] probieren!|You absolutely have to try that!
+zum Beispiel||for example|Ich mag Obst, [zum Beispiel] Äpfel.|I like fruit, for example apples.
+außerdem||besides / also|[Außerdem] brauchen wir noch Milch.|We also need milk.
+zuerst||first|[Zuerst] machen wir eine kurze Pause.|First let's take a short break.
+danach||afterwards|[Danach] gehen wir essen.|Afterwards we'll go and eat.
+zum Schluss||finally / in the end|[Zum Schluss] noch eine Frage.|One last question.
+übrigens||by the way|[Übrigens], ich habe morgen frei.|By the way, I'm off tomorrow.
+leider||unfortunately|[Leider] ist das Restaurant heute geschlossen.|Unfortunately the restaurant is closed today.
+hoffentlich||hopefully|[Hoffentlich] klappt es!|Hopefully it works out!

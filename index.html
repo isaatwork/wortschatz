@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Wortschatz">
+<meta name="theme-color" content="#0e0f13">
+<title>Wortschatz</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<style>
+:root{
+  --bg:#0e0f13;--bg2:#15171e;--bg3:#1c1f28;--line:#282c38;--text:#efeae2;--muted:#8d91a0;
+  --gold:#f2b544;--gold2:#ffd685;--paper:#f7f1e6;--paper2:#ece3d3;--ink:#1d1b18;--ink2:#6e675c;
+  --der:#3f7ff0;--die:#e5484d;--das:#2fa86d;
+  --A1:#2fa86d;--A2:#8cc63f;--B1:#f2b544;--B2:#f28a38;--C1:#e5527a;--C2:#9a6cf2;
+  --serif:"Iowan Old Style","Charter","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;color:var(--text);font-family:var(--sans);overscroll-behavior:none}
+html{background:var(--bg)}
+body{touch-action:manipulation;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(900px 520px at 0% -8%,rgba(242,181,68,.11),transparent 60%),
+             radial-gradient(700px 480px at 110% 4%,rgba(63,127,240,.09),transparent 60%),var(--bg)}
+button{font-family:inherit;cursor:pointer;color:inherit}
+#app{display:flex;flex-direction:column;height:100vh;height:100dvh;max-width:560px;margin:0 auto}
+header.top{padding:calc(env(safe-area-inset-top) + 12px) 20px 6px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:var(--serif);font-size:25px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.logo{width:32px;height:32px;border-radius:10px;background:linear-gradient(140deg,var(--gold2),var(--gold));color:var(--ink);display:grid;place-items:center;font-size:19px;box-shadow:0 6px 18px -6px rgba(242,181,68,.7)}
+.streak{display:flex;align-items:center;gap:6px;font-weight:700;font-size:15px;color:var(--gold2);background:rgba(242,181,68,.1);border:1px solid rgba(242,181,68,.25);padding:6px 11px;border-radius:99px}
+.streak.zero{color:var(--muted);background:var(--bg2);border-color:var(--line)}
+main#view{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:8px 18px 28px}
+nav.tabs{display:flex;padding:6px 8px calc(env(safe-area-inset-bottom) + 6px);background:rgba(14,15,19,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line)}
+nav.tabs button{flex:1;background:none;border:0;color:var(--muted);font-weight:600;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 0;transition:color .2s}
+nav.tabs button svg{width:24px;height:24px}
+nav.tabs button.on{color:var(--gold)}
+body.in-session nav.tabs,body.in-session header.top{display:none}
+
+h2{font-family:var(--serif);font-size:28px;margin:10px 0 14px;letter-spacing:-.01em}
+h3{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:26px 0 10px;font-weight:700}
+.muted{color:var(--muted)}
+.btn{appearance:none;border:1px solid var(--line);border-radius:15px;padding:15px 18px;font-weight:650;font-size:16px;background:var(--bg3);color:var(--text);transition:transform .12s,filter .2s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn:active{transform:scale(.97)}
+.btn.primary{border:0;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1d1504;box-shadow:0 10px 26px -10px rgba(242,181,68,.75)}
+.btn.ghost{background:transparent}
+.btn.danger{color:#ff8a8d;border-color:rgba(229,72,77,.35);background:rgba(229,72,77,.08)}
+.btn.block{width:100%}
+.btn.sm{padding:10px 14px;font-size:14px;border-radius:12px}
+.row-btns{display:flex;gap:10px}.row-btns .btn{flex:1}
+
+/* home */
+.hero{position:relative;border-radius:28px;padding:22px 22px 20px;background:linear-gradient(160deg,#1f2230,#14161d);border:1px solid var(--line);overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(242,181,68,.22),transparent 70%)}
+.hero-date{color:var(--muted);font-size:14px;font-weight:600}
+.hero-num{font-family:var(--serif);font-size:78px;line-height:1;font-weight:700;margin-top:10px;letter-spacing:-.03em}
+.hero-label{color:var(--muted);margin:4px 0 16px;font-size:15px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.pill{font-size:13px;font-weight:700;padding:6px 11px;border-radius:99px;background:var(--bg3);border:1px solid var(--line)}
+.pill.new{color:#7fb0ff}.pill.learn{color:#ff9c7a}.pill.due{color:#6fd9a0}
+.big{font-size:18px;padding:18px}
+.ladder{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:4px}
+.rung{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:10px 4px 8px;text-align:center}
+.rung .bar{height:64px;width:12px;margin:0 auto 8px;border-radius:99px;background:var(--bg3);position:relative;overflow:hidden}
+.rung .bar i{position:absolute;left:0;right:0;bottom:0;border-radius:99px;background:var(--c)}
+.rung .bar b{position:absolute;left:0;right:0;bottom:0;border-radius:99px;background:var(--c);opacity:.35}
+.rung .l{font-weight:800;font-size:13px;color:var(--c)}
+.rung .n{font-size:11px;color:var(--muted);margin-top:2px}
+.tip{margin-top:14px;padding:14px 16px;border-radius:18px;background:var(--bg2);border:1px solid var(--line);font-size:14px;line-height:1.5;color:#c9c5bd}
+.tip b{color:var(--gold2)}
+.banner{margin-bottom:14px;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,rgba(63,127,240,.18),rgba(63,127,240,.06));border:1px solid rgba(63,127,240,.35);font-size:14px;line-height:1.5}
+.banner b{color:#9cc1ff}
+.banner .x{float:right;background:none;border:0;color:var(--muted);font-size:20px;line-height:1;padding:0 0 0 10px}
+.empty{text-align:center;padding:30px 10px}
+.empty .big-emoji{font-size:56px}
+
+/* session */
+#view.session{display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 10px) 16px calc(env(safe-area-inset-bottom) + 14px);overflow:hidden}
+.s-top{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.icon-btn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);display:grid;place-items:center;flex:none}
+.icon-btn svg{width:20px;height:20px}
+.icon-btn:disabled{opacity:.3}
+.prog{flex:1;height:8px;border-radius:99px;background:var(--bg3);overflow:hidden}
+.prog i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .4s}
+.s-counts{display:flex;gap:10px;font-weight:800;font-size:14px;font-variant-numeric:tabular-nums}
+.s-counts .new{color:#7fb0ff}.s-counts .learn{color:#ff9c7a}.s-counts .due{color:#6fd9a0}
+.s-counts u{text-decoration:underline;text-underline-offset:3px}
+.card-wrap{flex:1;display:flex;flex-direction:column;min-height:0;overflow-y:auto;scrollbar-width:none}
+.card-wrap::-webkit-scrollbar{display:none}
+.card{position:relative;flex:1;min-height:280px;background:linear-gradient(180deg,var(--paper),var(--paper2));color:var(--ink);border-radius:28px;padding:20px 22px 22px;box-shadow:0 30px 60px -22px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.8);display:flex;flex-direction:column;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:var(--g,transparent);transition:background .3s}
+.card.enter{animation:cardIn .38s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes cardIn{from{opacity:0;transform:translateY(18px) scale(.97)}}
+.card-meta{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--ink2)}
+.card-meta .dir{letter-spacing:.08em}
+.card-meta .sp{margin-left:auto}
+.speak{width:42px;height:42px;border-radius:50%;border:0;background:rgba(29,27,24,.07);display:grid;place-items:center;color:var(--ink)}
+.speak svg{width:20px;height:20px}
+.lvl{display:inline-block;font-size:11px;font-weight:800;padding:3px 8px;border-radius:7px;color:#fff;background:var(--c)}
+.leech{font-size:11px;font-weight:800;padding:3px 8px;border-radius:7px;background:rgba(229,72,77,.14);color:#c0353a}
+.q{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:14px 0}
+.word{font-family:var(--serif);font-size:clamp(30px,9.5vw,46px);font-weight:650;line-height:1.12;letter-spacing:-.01em;word-break:break-word}
+.word.en{font-family:var(--sans);font-weight:700;font-size:clamp(26px,8vw,38px);letter-spacing:-.02em}
+.art{color:var(--g)}
+.plural{margin-top:8px;font-size:15px;color:var(--ink2)}
+.hint{margin-top:10px;font-size:13px;color:var(--ink2);font-weight:600}
+.tap-hint{text-align:center;font-size:12px;color:var(--ink2);opacity:.7;font-weight:600}
+.ans{border-top:1.5px dashed rgba(29,27,24,.18);padding-top:16px;text-align:center;animation:rise .35s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.ans .a-main{font-family:var(--serif);font-size:clamp(24px,7vw,34px);font-weight:650;line-height:1.2}
+.ans .a-main.en{font-family:var(--sans);font-weight:700;letter-spacing:-.01em}
+.ex{margin-top:12px;font-family:var(--serif);font-style:italic;font-size:17px;line-height:1.45;color:#3d3830;display:flex;gap:8px;justify-content:center;align-items:flex-start}
+.ex button{flex:none;border:0;background:none;color:var(--ink2);padding:2px}
+.ex button svg{width:16px;height:16px}
+.fb{margin-top:12px;font-weight:700;font-size:15px;padding:9px 12px;border-radius:12px;display:inline-block}
+.fb.ok{background:rgba(47,168,109,.14);color:#1f8a56}
+.fb.mid{background:rgba(242,138,56,.16);color:#b85f15}
+.fb.bad{background:rgba(229,72,77,.13);color:#c0353a}
+.fb s{opacity:.7}
+.type-area{margin-top:12px}
+.type-row{display:flex;gap:8px}
+.type-row input{flex:1;min-width:0;font-size:18px;padding:15px 16px;border-radius:15px;border:1.5px solid var(--line);background:var(--bg2);color:var(--text);outline:none;font-family:var(--serif)}
+.type-row input:focus{border-color:var(--gold)}
+.umlauts{display:flex;gap:6px;margin-top:8px}
+.umlauts button{flex:1;padding:9px 0;border-radius:11px;border:1px solid var(--line);background:var(--bg2);font-size:17px;font-family:var(--serif)}
+.bottom{margin-top:12px}
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.grades button{border:1px solid var(--line);border-radius:16px;padding:12px 4px 10px;background:var(--bg2);display:flex;flex-direction:column;align-items:center;gap:3px;transition:transform .12s}
+.grades button:active{transform:scale(.95)}
+.grades .gl{font-weight:750;font-size:15px}
+.grades .gi{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.grades .g1 .gl{color:#ff7b7f}.grades .g2 .gl{color:#ffab6b}.grades .g3 .gl{color:#6fd9a0}.grades .g4 .gl{color:#86b4ff}
+.grades button.rec{border-color:currentColor;box-shadow:0 0 0 2px rgba(242,181,68,.55);background:var(--bg3)}
+.done-wrap{flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:10px;padding:20px}
+.done-wrap .big-emoji{font-size:64px;animation:pop .6s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+
+/* forms */
+.lbl{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:16px 0 7px;letter-spacing:.02em}
+.lbl span{font-weight:500;opacity:.7}
+.inp{width:100%;font-size:17px;padding:14px 15px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg2);color:var(--text);outline:none;font-family:var(--sans);transition:border-color .2s}
+.inp:focus{border-color:var(--gold)}
+.inp.serif{font-family:var(--serif);font-size:21px}
+textarea.inp{resize:vertical;line-height:1.4}
+.seg{display:flex;gap:6px;background:var(--bg2);border:1px solid var(--line);padding:4px;border-radius:14px}
+.seg button{flex:1;border:0;background:none;padding:10px 0;border-radius:10px;font-weight:700;font-size:15px;color:var(--muted);transition:all .18s}
+.seg button.on{background:var(--bg3);color:var(--text);box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.seg button.der.on{background:var(--der);color:#fff}.seg button.die.on{background:var(--die);color:#fff}.seg button.das.on{background:var(--das);color:#fff}
+.seg.lvls button.on{background:var(--c);color:#fff}
+.seg+.inp{margin-top:8px}
+.inp+.inp{margin-top:8px}
+.card-panel{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:4px 16px 18px}
+.hintline{font-size:13px;color:var(--muted);line-height:1.5;margin:8px 0 0}
+.hintline code{background:var(--bg3);padding:1px 6px;border-radius:6px;color:var(--gold2);font-size:12px}
+
+/* words */
+.search{position:sticky;top:-8px;z-index:2;background:linear-gradient(var(--bg) 70%,transparent);padding:8px 0 10px;margin-top:-8px}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:8px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--bg2);border-radius:99px;padding:7px 13px;font-weight:700;font-size:13px;color:var(--muted)}
+.chip.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.wrow{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:16px;background:var(--bg2);border:1px solid var(--line);margin-bottom:8px}
+.wrow:active{background:var(--bg3)}
+.wrow .m{flex:1;min-width:0}
+.wrow .de{font-family:var(--serif);font-size:19px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrow .en{font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.wrow .s{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.dots{display:flex;gap:3px}.dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--gold)}
+.art-der{color:var(--der)}.art-die{color:var(--die)}.art-das{color:var(--das)}
+
+/* stats */
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tile{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:15px 16px}
+.tile .v{font-family:var(--serif);font-size:34px;font-weight:700;line-height:1.05}
+.tile .k{font-size:13px;color:var(--muted);font-weight:600;margin-top:4px}
+.tile.wide{grid-column:span 2}
+.lvrow{display:grid;grid-template-columns:34px 1fr 64px;align-items:center;gap:10px;margin-bottom:10px;font-size:13px}
+.lvrow .l{font-weight:800;color:var(--c)}
+.stack{height:12px;border-radius:99px;background:var(--bg3);display:flex;overflow:hidden}
+.stack i{display:block;height:100%}
+.lvrow .n{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);margin-top:4px}
+.legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;background:var(--c);vertical-align:-1px}
+.fc{display:flex;align-items:flex-end;gap:8px;height:120px;padding:10px 4px 0}
+.fc div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:5px;font-size:11px;color:var(--muted);font-weight:700}
+.fc i{width:100%;border-radius:8px 8px 4px 4px;background:linear-gradient(180deg,var(--gold2),var(--gold));min-height:3px}
+.fc div:first-child i{background:linear-gradient(180deg,#7fb0ff,var(--der))}
+.heat{display:grid;grid-template-columns:repeat(14,1fr);gap:5px}
+.heat i{aspect-ratio:1;border-radius:5px;background:var(--bg3)}
+.setting{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.setting:last-child{border-bottom:0}
+.setting .t{font-weight:600;font-size:15px}
+.setting .d{font-size:12px;color:var(--muted);margin-top:2px}
+.setting .seg{flex:none}
+.setting .seg button{padding:8px 11px;font-size:13px}
+.toggle{width:52px;height:32px;border-radius:99px;border:0;background:var(--bg3);position:relative;flex:none;transition:background .2s}
+.toggle::after{content:"";position:absolute;left:3px;top:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:transform .2s}
+.toggle.on{background:var(--das)}.toggle.on::after{transform:translateX(20px)}
+.stack-btns{display:flex;flex-direction:column;gap:8px}
+.warn{color:#ffab6b}
+
+/* sheet & toast */
+.sheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet.hidden{display:none}
+.sheet-bg{position:absolute;inset:0;background:rgba(0,0,0,.55);animation:fade .2s}
+.sheet-panel{position:relative;width:100%;max-width:560px;max-height:92dvh;overflow-y:auto;background:var(--bg);border-top:1px solid var(--line);border-radius:26px 26px 0 0;padding:10px 18px calc(env(safe-area-inset-bottom) + 18px);animation:up .3s cubic-bezier(.2,.9,.3,1)}
+.sheet-panel .grab{width:40px;height:5px;border-radius:99px;background:var(--line);margin:0 auto 6px}
+@keyframes fade{from{opacity:0}}@keyframes up{from{transform:translateY(40%);opacity:.4}}
+#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 90px);transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);font-weight:700;font-size:14px;padding:11px 18px;border-radius:99px;opacity:0;transition:all .25s;z-index:30;pointer-events:none;white-space:nowrap;max-width:90vw;overflow:hidden;text-overflow:ellipsis}
+#toast.show{opacity:1;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="brand"><span class="logo">W</span>Wortschatz</div>
+    <div class="streak" id="streak"></div>
+  </header>
+  <main id="view"></main>
+  <nav class="tabs">
+    <button data-tab="learn" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="15" rx="3"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg>Learn</button>
+    <button data-tab="add" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Add</button>
+    <button data-tab="words" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>Words</button>
+    <button data-tab="stats" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Stats</button>
+  </nav>
+</div>
+<div id="sheet" class="sheet hidden"><div class="sheet-bg" data-act="close-sheet"></div><div class="sheet-panel" id="sheetPanel"></div></div>
+<div id="toast"></div>
+<input type="file" id="importFile" accept=".json,application/json" hidden>
+
+<script>
+'use strict';
+/* ================= helpers ================= */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MIN = 6e4, DAY = 864e5, ROLL = 4 * 36e5; // a new study day starts at 4am
+const LEVELS = ['A1','A2','B1','B2','C1','C2'];
+const KEY = 'wortschatz.v1';
+const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const standalone = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+
+const ICON = {
+  speak: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  undo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>',
+  flame: '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2s5 4.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 1-3.5s.5 2.5 2.5 2.5C10.5 8 12 2 12 2z"/></svg>'
+};
+
+/* ================= state ================= */
+const defaults = () => ({
+  v: 1, words: [], cards: {}, log: {}, lastBackup: 0, lastLevel: 'A1',
+  settings: { newPerDay: 20, mode: 'flip', dir: 'both', autoSpeak: true, rate: 0.9 }
+});
+let S = load();
+function load() {
+  try {
+    const d = JSON.parse(localStorage.getItem(KEY));
+    if (d && d.v) { const x = Object.assign(defaults(), d); x.settings = Object.assign(defaults().settings, d.settings); return x; }
+  } catch (e) {}
+  return defaults();
+}
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); }
+  catch (e) { toast('Could not save — storage full?'); }
+}
+let _wmap = null;
+const wmap = () => _wmap || (_wmap = new Map(S.words.map(w => [w.id, w])));
+const invalidate = () => { _wmap = null; };
+const getW = id => wmap().get(id);
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+
+/* ================= days ================= */
+function dayNum(t = Date.now()) { const d = new Date(t - ROLL); return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAY); }
+function dayStart(n) { const d = new Date(n * DAY); return new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 4).getTime(); }
+const dayKey = n => new Date(n * DAY).toISOString().slice(0, 10);
+function todayLog() { const k = dayKey(dayNum()); return S.log[k] || (S.log[k] = {}); }
+function streak() {
+  let d = dayNum(), n = 0;
+  if (!S.log[dayKey(d)]?.rev) d--;
+  while (S.log[dayKey(d)]?.rev) { n++; d--; }
+  return n;
+}
+
+/* ================= scheduler (SM-2 / Anki-style) ================= */
+const STEPS = [1, 10];   // learning steps (minutes)
+const RSTEP = 10;        // relearning step after forgetting (minutes)
+const newCard = () => ({ s: 'new', due: 0, ivl: 0, ease: 2.5, step: 0, reps: 0, lapses: 0 });
+function ensureCards(w) { for (const d of ['r', 'p']) if (!S.cards[w.id + '|' + d]) S.cards[w.id + '|' + d] = newCard(); }
+function graduate(c, ivl, today) { c.s = 'review'; c.ivl = Math.min(3650, Math.max(1, Math.round(ivl))); c.due = dayStart(today + c.ivl); c.step = 0; }
+const fuzz = (iv, off) => (off || iv < 3) ? iv : iv + (Math.random() * 2 - 1) * Math.max(1, iv * 0.05);
+function schedule(c, g, now, preview) {
+  const today = dayNum(now);
+  if (c.s === 'new' || c.s === 'learn') {
+    if (c.s === 'new') { c.s = 'learn'; c.step = 0; }
+    if (g === 1) { c.step = 0; c.due = now + STEPS[0] * MIN; }
+    else if (g === 2) { c.due = now + (c.step === 0 ? 6 : STEPS[c.step]) * MIN; }
+    else if (g === 3) { c.step++; if (c.step >= STEPS.length) graduate(c, 1, today); else c.due = now + STEPS[c.step] * MIN; }
+    else graduate(c, 4, today);
+  } else if (c.s === 'relearn') {
+    if (g === 1) c.due = now + RSTEP * MIN;
+    else if (g === 2) c.due = now + 15 * MIN;
+    else graduate(c, g === 4 ? c.ivl + 1 : c.ivl, today);
+  } else {
+    if (g === 1) {
+      c.lapses++; c.ease = Math.max(1.3, c.ease - 0.2);
+      c.ivl = Math.max(1, Math.round(c.ivl * 0.3)); c.s = 'relearn'; c.step = 0; c.due = now + RSTEP * MIN;
+    } else {
+      let iv;
+      if (g === 2) { iv = Math.max(c.ivl + 1, c.ivl * 1.2); c.ease = Math.max(1.3, c.ease - 0.15); }
+      else if (g === 3) iv = Math.max(c.ivl + 1, c.ivl * c.ease);
+      else { iv = Math.max(c.ivl + 2, c.ivl * c.ease * 1.3); c.ease += 0.15; }
+      graduate(c, fuzz(iv, preview), today);
+    }
+  }
+}
+function fmtIvl(c, now) {
+  if (c.s === 'review') {
+    const d = c.ivl;
+    if (d < 30) return d + 'd';
+    if (d < 365) return (d / 30).toFixed(d < 300 ? 1 : 0).replace('.0', '') + 'mo';
+    return (d / 365).toFixed(1).replace('.0', '') + 'y';
+  }
+  const m = Math.round((c.due - now) / MIN);
+  return m < 1 ? '<1m' : m + 'm';
+}
+function previewIvl(c, g) { const x = { ...c }; const now = Date.now(); schedule(x, g, now, true); return fmtIvl(x, now); }
+
+/* which cards are in play */
+const dirs = () => S.settings.dir === 'both' ? ['r', 'p'] : [S.settings.dir];
+function unlocked(wid, d) {
+  // Recognition first: German→English must graduate before English→German appears.
+  if (d === 'r' || S.settings.dir !== 'both') return true;
+  const r = S.cards[wid + '|r'];
+  return !!r && (r.s === 'review' || r.s === 'relearn');
+}
+function activeKey(k) { const [wid, d] = k.split('|'); return !!getW(wid) && dirs().includes(d); }
+const isLearning = c => c.s === 'learn' || c.s === 'relearn';
+function newLeft() { return Math.max(0, S.settings.newPerDay - (todayLog().new || 0)); }
+function counts() {
+  const now = Date.now(); let due = 0, learn = 0, newAvail = 0;
+  for (const w of S.words) for (const d of dirs()) {
+    const c = S.cards[w.id + '|' + d]; if (!c) continue;
+    if (c.s === 'new') { if (unlocked(w.id, d)) newAvail++; }
+    else if (c.s === 'review') { if (c.due <= now) due++; }
+    else learn++;
+  }
+  return { due, learn, newAvail, newToday: Math.min(newAvail, newLeft()) };
+}
+function wordStrength(w) {
+  let min = Infinity;
+  for (const d of dirs()) { const c = S.cards[w.id + '|' + d]; if (!c) continue;
+    const v = c.s === 'new' ? 0 : isLearning(c) ? 1 : c.ivl < 3 ? 2 : c.ivl < 7 ? 3 : c.ivl < 21 ? 4 : 5;
+    min = Math.min(min, v); }
+  return min === Infinity ? 0 : min;
+}
+const isMastered = w => wordStrength(w) >= 5;
+const isStarted = w => S.cards[w.id + '|r'] && S.cards[w.id + '|r'].s !== 'new';
+const lapses = w => dirs().reduce((a, d) => a + (S.cards[w.id + '|' + d]?.lapses || 0), 0);
+
+/* ================= speech ================= */
+let deVoice = null;
+function pickVoice() {
+  if (!('speechSynthesis' in window)) return;
+  const vs = speechSynthesis.getVoices().filter(v => /^de[-_]/i.test(v.lang));
+  deVoice = vs.find(v => /de[-_]DE/i.test(v.lang) && /Anna|Helena|Petra|Google|Enhanced|Premium/i.test(v.name)) || vs.find(v => /de[-_]DE/i.test(v.lang)) || vs[0] || null;
+}
+if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.addEventListener?.('voiceschanged', pickVoice); }
+function speak(text) {
+  if (!('speechSynthesis' in window) || !text) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'de-DE'; if (deVoice) u.voice = deVoice; u.rate = S.settings.rate;
+  speechSynthesis.speak(u);
+}
+const deFull = w => (w.art ? w.art + ' ' : '') + w.de;
+
+/* ================= answer checking ================= */
+function norm(s) {
+  return String(s).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
+    .replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function lev(a, b) {
+  const m = a.length, n = b.length; if (!m) return n; if (!n) return m;
+  let p = Array.from({ length: n + 1 }, (_, i) => i);
+  for (let i = 1; i <= m; i++) { const q = [i];
+    for (let j = 1; j <= n; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    p = q; }
+  return p[n];
+}
+const near = (a, b) => a.length > 3 && lev(a, b) <= (a.length > 8 ? 2 : 1);
+const stripEn = s => s.replace(/^(to|the|a|an) /, '');
+function check(input, w, d) {
+  const inp = norm(input);
+  if (!inp) return { res: 'bad', rec: 1, msg: 'No answer' };
+  if (d === 'r') {
+    const opts = w.en.split(/[,\/;]/).map(x => stripEn(norm(x))).filter(Boolean);
+    const i2 = stripEn(inp);
+    if (opts.includes(i2) || norm(w.en) === inp) return { res: 'ok', rec: 3, msg: 'Correct!' };
+    if (opts.some(o => near(o, i2))) return { res: 'ok', rec: 3, msg: 'Correct — small typo' };
+    return { res: 'bad', rec: 1, msg: 'Not quite' };
+  }
+  const alts = w.de.split(/[,\/;]/).map(x => norm(x)).filter(Boolean);
+  if (w.art) {
+    const m = inp.match(/^(der|die|das) (.+)$/);
+    const body = m ? m[2] : inp;
+    const hit = alts.includes(body) ? 'exact' : alts.some(a => near(a, body)) ? 'typo' : null;
+    if (hit) {
+      if (!m) return { res: 'mid', rec: 2, msg: `Right word — but it’s “${w.art}”. Always learn the article!` };
+      if (m[1] !== w.art) return { res: 'bad', rec: 1, msg: `Wrong article: it’s “${w.art}”, not “${m[1]}”` };
+      return { res: 'ok', rec: 3, msg: hit === 'exact' ? 'Correct!' : 'Correct — small typo' };
+    }
+    return { res: 'bad', rec: 1, msg: 'Not quite' };
+  }
+  if (alts.includes(inp)) return { res: 'ok', rec: 3, msg: 'Correct!' };
+  if (alts.some(a => near(a, inp))) return { res: 'ok', rec: 3, msg: 'Correct — small typo' };
+  return { res: 'bad', rec: 1, msg: 'Not quite' };
+}
+
+/* ================= parsing (bulk import) ================= */
+function splitArt(de) {
+  let art = '', pl = '';
+  const m = de.match(/^(der|die|das)\s+(.+)$/i);
+  if (m) { art = m[1].toLowerCase(); de = m[2].trim(); }
+  if (art) {
+    const pm = de.match(/^(.+?)\s*(?:,\s*(.+)|\((.+)\))$/);
+    if (pm) { de = pm[1].trim(); pl = (pm[2] || pm[3]).trim(); }
+  }
+  return { de, art, pl };
+}
+function parseLine(line, defLvl) {
+  line = line.trim(); if (!line || line.startsWith('#')) return null;
+  let parts;
+  if (line.includes('\t')) parts = line.split('\t');
+  else if (line.includes(' = ')) parts = line.split(' = ');
+  else if (/\s[-–—]\s/.test(line)) parts = line.split(/\s[-–—]\s/);
+  else if (line.includes(';')) parts = line.split(';');
+  else return null;
+  parts = parts.map(s => s.trim());
+  if (parts.length < 2 || !parts[0] || !parts[1]) return null;
+  const { de, art, pl } = splitArt(parts[0]);
+  let lvl = defLvl, ex = '';
+  for (const extra of parts.slice(2)) {
+    if (LEVELS.includes(extra.toUpperCase())) lvl = extra.toUpperCase(); else if (extra) ex = extra;
+  }
+  return { de, art, pl, en: parts[1], ex, lvl };
+}
+const dupKey = w => norm(w.de) + '|' + (w.art || '');
+function addWord(w) {
+  const word = { id: uid(), de: w.de, art: w.art || '', pl: w.pl || '', en: w.en, ex: w.ex || '', lvl: w.lvl || 'A1', created: Date.now() };
+  S.words.push(word); ensureCards(word); invalidate(); return word;
+}
+
+/* ================= starter words ================= */
+const STARTER = `das Haus, die Häuser	house	A1	Das Haus ist sehr alt.
+der Hund, die Hunde	dog	A1	Der Hund schläft auf dem Sofa.
+die Katze, die Katzen	cat	A1
+das Wasser	water	A1	Ein Glas Wasser, bitte.
+das Brot, die Brote	bread	A1
+der Apfel, die Äpfel	apple	A1
+die Milch	milk	A1
+der Tag, die Tage	day	A1	Guten Tag!
+die Nacht, die Nächte	night	A1	Gute Nacht!
+das Jahr, die Jahre	year	A1
+die Zeit, die Zeiten	time	A1	Ich habe keine Zeit.
+der Mann, die Männer	man / husband	A1
+die Frau, die Frauen	woman / wife	A1
+das Kind, die Kinder	child	A1
+die Stadt, die Städte	city / town	A1
+das Auto, die Autos	car	A1
+der Zug, die Züge	train	A1	Der Zug hat Verspätung.
+die Schule, die Schulen	school	A1
+das Buch, die Bücher	book	A1
+der Freund, die Freunde	friend	A1
+die Arbeit	work	A1	Ich gehe zur Arbeit.
+das Geld	money	A1
+gehen	to go / to walk	A1	Wir gehen nach Hause.
+kommen	to come	A1	Woher kommst du?
+sprechen	to speak	A1	Sprichst du Deutsch?
+essen	to eat	A1
+trinken	to drink	A1
+schlafen	to sleep	A1
+groß	big / tall	A1
+klein	small / little	A1
+heute	today	A1
+morgen	tomorrow	A1
+der Termin, die Termine	appointment	A2	Ich habe morgen einen Termin beim Arzt.
+sich erinnern an	to remember	A2	Ich erinnere mich an den Urlaub.
+die Erfahrung, die Erfahrungen	experience	B1	Sie hat viel Erfahrung.
+die Umwelt	environment	B1
+die Herausforderung, die Herausforderungen	challenge	B2	Das ist eine echte Herausforderung.
+die Nachhaltigkeit	sustainability	C1
+die Gepflogenheit, die Gepflogenheiten	custom / convention	C2	Er kennt die örtlichen Gepflogenheiten nicht.`;
+
+/* ================= UI plumbing ================= */
+let tab = 'learn', sess = null;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2200); }
+function openSheet(html) { $('#sheetPanel').innerHTML = '<div class="grab"></div>' + html; $('#sheet').classList.remove('hidden'); }
+function closeSheet() { $('#sheet').classList.add('hidden'); }
+const lvlChip = l => `<span class="lvl" style="--c:var(--${l})">${l}</span>`;
+const deHTML = w => (w.art ? `<span class="art art-${w.art}">${w.art}</span> ` : '') + esc(w.de);
+
+function render(keepScroll) {
+  const inSess = !!sess && tab === 'learn';
+  document.body.classList.toggle('in-session', inSess);
+  $$('nav.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+  const n = streak(); const st = $('#streak');
+  st.className = 'streak' + (n ? '' : ' zero'); st.innerHTML = ICON.flame + n;
+  st.title = n + '-day streak';
+  const v = $('#view'); const y = v.scrollTop; v.className = '';
+  if (tab === 'learn') inSess ? renderSession(v) : renderHome(v);
+  else if (tab === 'add') renderAdd(v);
+  else if (tab === 'words') renderWords(v);
+  else renderStats(v);
+  v.scrollTop = keepScroll ? y : 0;
+}
+
+/* ================= HOME ================= */
+function renderHome(v) {
+  let html = '';
+  if (isIOS && !standalone && !localStorage.getItem('ws.hideBanner')) {
+    html += `<div class="banner"><button class="x" data-act="hide-banner" aria-label="Dismiss">×</button>
+      <b>Install first:</b> tap <b>Share</b> → <b>Add to Home Screen</b>, then open Wortschatz from there.
+      Safari and the Home-Screen app keep <i>separate</i> word lists, and Safari may wipe data after 7 days of no use.</div>`;
+  }
+  if (!S.words.length) {
+    v.innerHTML = html + `<div class="empty"><img src="icon-180.png" alt="" width="96" height="96" style="border-radius:24px;box-shadow:0 18px 40px -14px rgba(242,181,68,.45)"><h2>Willkommen!</h2>
+      <p class="muted" style="line-height:1.5">Add the German words you meet. The app shows each one right before you’d forget it — first German→English, then English→German once you recognise it.</p>
+      <div class="stack-btns" style="margin-top:22px"><button class="btn primary big" data-act="tab" data-tab="add">Add my first word</button>
+      <button class="btn" data-act="starter">Load 39 starter words (A1–C2)</button></div></div>`;
+    return;
+  }
+  const c = counts(); const total = c.due + c.learn + c.newToday;
+  const date = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'short' });
+  html += `<section class="hero"><div class="hero-date">${date}</div>`;
+  if (total) {
+    html += `<div class="hero-num">${total}</div><div class="hero-label">card${total === 1 ? '' : 's'} ready to study</div>
+      <div class="pills">${c.newToday ? `<span class="pill new">${c.newToday} new</span>` : ''}${c.learn ? `<span class="pill learn">${c.learn} learning</span>` : ''}${c.due ? `<span class="pill due">${c.due} review</span>` : ''}</div>
+      <button class="btn primary big block" data-act="start">Start learning</button>`;
+  } else {
+    html += `<div class="hero-num">✓</div><div class="hero-label">All done for today. ${nextDueText()}</div>
+      <div class="row-btns"><button class="btn" data-act="tab" data-tab="add">Add words</button>${c.newAvail ? `<button class="btn" data-act="extra-new">+10 new cards</button>` : ''}</div>`;
+  }
+  html += `</section><h3>Your ladder · A1 → C2</h3><div class="ladder">`;
+  for (const l of LEVELS) {
+    const ws = S.words.filter(w => w.lvl === l); const m = ws.filter(isMastered).length; const s = ws.filter(isStarted).length;
+    const pm = ws.length ? m / ws.length * 100 : 0, ps = ws.length ? s / ws.length * 100 : 0;
+    html += `<div class="rung" style="--c:var(--${l})"><div class="bar"><b style="height:${ps}%"></b><i style="height:${pm}%"></i></div><div class="l">${l}</div><div class="n">${m}/${ws.length}</div></div>`;
+  }
+  html += `</div><div class="tip">${tipOfDay()}</div>`;
+  v.innerHTML = html;
+}
+function nextDueText() {
+  let next = Infinity;
+  for (const k in S.cards) { const c = S.cards[k]; if (c.s !== 'new' && activeKey(k)) next = Math.min(next, c.due); }
+  if (next === Infinity) return '';
+  const m = Math.round((next - Date.now()) / MIN);
+  if (m < 60) return `Next card in ${Math.max(1, m)} min.`;
+  const d = dayNum(next) - dayNum();
+  return d <= 0 ? `Next card in ${Math.round(m / 60)} h.` : d === 1 ? 'Next reviews tomorrow.' : `Next reviews in ${d} days.`;
+}
+const TIPS = [
+  '<b>Short & daily beats long & rare.</b> 10 minutes every day builds a streak and lets spaced repetition do its job.',
+  '<b>Never learn a noun without its article.</b> The colour stripe helps: <span class="art-der">der</span> blue, <span class="art-die">die</span> red, <span class="art-das">das</span> green.',
+  '<b>Add an example sentence</b> for tricky words — context makes words stick far better than isolated pairs.',
+  '<b>Be honest with “Again”.</b> Pressing Good when you weren’t sure makes the card come back too late.',
+  '<b>Switch to Type mode</b> in Stats → Settings once a level feels easy. Producing a word is harder than recognising it.',
+  '<b>Say it out loud.</b> Tap the speaker and repeat — pronunciation and memory reinforce each other.',
+  '<b>Keep new cards steady.</b> 20 new/day ≈ 7,000 words a year — roughly the vocabulary range of C1.'
+];
+const tipOfDay = () => TIPS[dayNum() % TIPS.length];
+
+/* ================= SESSION ================= */
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function startSession(extraNew = 0) {
+  const now = Date.now(), rev = [], nw = [];
+  const words = [...S.words].sort((a, b) => a.created - b.created);
+  for (const w of words) for (const d of dirs()) {
+    const k = w.id + '|' + d, c = S.cards[k]; if (!c) continue;
+    if (c.s === 'review' && c.due <= now) rev.push(k);
+    else if (c.s === 'new' && unlocked(w.id, d)) nw.push(k);
+  }
+  shuffle(rev);
+  const news = nw.slice(0, newLeft() + extraNew);
+  // interleave: one new card after every few reviews
+  const queue = []; const gap = news.length ? Math.max(1, Math.floor(rev.length / news.length)) : 0;
+  let ri = 0;
+  for (const n of news) { for (let i = 0; i < gap && ri < rev.length; i++) queue.push(rev[ri++]); queue.push(n); }
+  while (ri < rev.length) queue.push(rev[ri++]);
+  sess = { queue, done: 0, cur: null, from: null, prev: null, revealed: false, chk: null, undo: null, fresh: true };
+  nextCard();
+}
+function learnDue(limit) {
+  let best = null, bd = Infinity;
+  for (const k in S.cards) { const c = S.cards[k]; if (isLearning(c) && c.due <= limit && c.due < bd && activeKey(k)) { best = k; bd = c.due; } }
+  return best;
+}
+function nextCard() {
+  const now = Date.now();
+  let k = learnDue(now), from = 'learn';
+  if (k && k === sess.prev && sess.queue.length) k = null;
+  if (!k && sess.queue.length) { k = sess.queue[0]; from = 'queue'; }
+  if (!k) { k = learnDue(now + 20 * MIN); from = 'learn'; } // learn ahead up to 20 min
+  sess.cur = k; sess.from = from; sess.revealed = false; sess.chk = null; sess.fresh = true;
+  render();
+  if (k && S.settings.autoSpeak && k.endsWith('|r')) speak(deFull(getW(k.split('|')[0])));
+}
+function reveal(input) {
+  if (!sess || !sess.cur || sess.revealed) return;
+  const [wid, d] = sess.cur.split('|'); const w = getW(wid);
+  if (S.settings.mode === 'type') sess.chk = { ...check(input ?? '', w, d), input: input ?? '' };
+  sess.revealed = true; sess.fresh = false;
+  render();
+  if (S.settings.autoSpeak && d === 'p') speak(deFull(w));
+}
+function grade(g) {
+  if (!sess || !sess.cur || !sess.revealed) return;
+  const k = sess.cur, c = S.cards[k];
+  const L = todayLog();
+  sess.undo = { k, card: { ...c }, log: { ...L }, queue: sess.queue.slice(), from: sess.from, done: sess.done };
+  const wasNew = c.s === 'new', wasReview = c.s === 'review';
+  schedule(c, g, Date.now(), false);
+  c.reps++; c.last = Date.now();
+  L.rev = (L.rev || 0) + 1;
+  if (wasNew) L.new = (L.new || 0) + 1;
+  if (wasReview) { L.rr = (L.rr || 0) + 1; if (g > 1) L.rok = (L.rok || 0) + 1; }
+  if (sess.from === 'queue') sess.queue.shift();
+  if (c.s === 'review') sess.done++;
+  sess.prev = k;
+  save(); nextCard();
+}
+function undo() {
+  const u = sess?.undo; if (!u) return;
+  S.cards[u.k] = u.card; S.log[dayKey(dayNum())] = u.log;
+  sess.queue = u.queue; sess.done = u.done; sess.cur = u.k; sess.from = u.from;
+  sess.revealed = false; sess.chk = null; sess.undo = null; sess.fresh = true;
+  save(); render(); toast('Undone');
+}
+function renderSession(v) {
+  v.className = 'session';
+  const top = (extra = '') => `<div class="s-top"><button class="icon-btn" data-act="end" aria-label="End session">${ICON.close}</button>${extra}</div>`;
+  if (!sess.cur) {
+    const reviewed = sess.done;
+    v.innerHTML = top() + `<div class="done-wrap"><div class="big-emoji">🎉</div><h2 style="margin:0">Geschafft!</h2>
+      <p class="muted">Session complete${reviewed ? ` — ${reviewed} card${reviewed === 1 ? '' : 's'} moved forward` : ''}. ${nextDueText()}</p>
+      <button class="btn primary big" data-act="end" style="margin-top:10px">Back home</button></div>`;
+    return;
+  }
+  const [wid, d] = sess.cur.split('|'); const w = getW(wid); const c = S.cards[sess.cur];
+  // counts left
+  let nN = 0, nR = 0; for (const k of sess.queue) (S.cards[k].s === 'new' ? nN++ : nR++);
+  let nL = 0; for (const k in S.cards) if (isLearning(S.cards[k]) && activeKey(k)) nL++;
+  const cls = c.s === 'new' ? 'new' : isLearning(c) ? 'learn' : 'due';
+  const left = nN + nR + nL; const pct = sess.done + left ? sess.done / (sess.done + left) * 100 : 0;
+  const showGender = d === 'r' || sess.revealed;
+  const g = showGender && w.art ? `var(--${w.art})` : 'transparent';
+  const front = d === 'r'
+    ? `<div class="word">${deHTML(w)}</div>${w.pl ? `<div class="plural">Pl. ${esc(w.pl)}</div>` : ''}`
+    : `<div class="word en">${esc(w.en)}</div><div class="hint">${w.art ? 'noun — say it with der / die / das' : 'in German?'}</div>`;
+  let back = '';
+  if (sess.revealed) {
+    back = `<div class="ans">` + (d === 'r'
+      ? `<div class="a-main en">${esc(w.en)}</div>`
+      : `<div class="a-main">${deHTML(w)}</div>${w.pl ? `<div class="plural">Pl. ${esc(w.pl)}</div>` : ''}`);
+    if (sess.chk) {
+      const ch = sess.chk; const k2 = ch.res === 'ok' ? 'ok' : ch.res === 'mid' ? 'mid' : 'bad';
+      back += `<div class="fb ${k2}">${ch.res === 'ok' ? '✓' : ch.res === 'mid' ? '≈' : '✗'} ${esc(ch.msg)}${ch.res === 'bad' && ch.input ? ` · you wrote <s>${esc(ch.input)}</s>` : ''}</div>`;
+    }
+    if (w.ex) back += `<div class="ex"><span>${esc(w.ex)}</span><button data-act="speak" data-text="${esc(w.ex)}" aria-label="Speak example">${ICON.speak}</button></div>`;
+    back += `</div>`;
+  }
+  const canSpeak = d === 'r' || sess.revealed;
+  const tricky = c.lapses >= 4 ? '<span class="leech">tricky</span>' : '';
+  const card = `<div class="card ${sess.fresh ? 'enter' : ''}" style="--g:${g}" ${!sess.revealed && S.settings.mode === 'flip' ? 'data-act="reveal"' : ''}>
+      <div class="card-meta">${lvlChip(w.lvl)}<span class="dir">${d === 'r' ? 'DE → EN' : 'EN → DE'}</span>${tricky}
+        <span class="sp">${canSpeak ? `<button class="speak" data-act="speak" data-text="${esc(deFull(w))}" aria-label="Pronounce">${ICON.speak}</button>` : ''}</span></div>
+      <div class="q">${front}</div>${back}
+      ${!sess.revealed && S.settings.mode === 'flip' ? '<div class="tap-hint">tap card to reveal</div>' : ''}
+    </div>`;
+  let bottom;
+  if (!sess.revealed) {
+    bottom = S.settings.mode === 'type'
+      ? `<div class="type-area"><form class="type-row" data-form="check"><input id="ans" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="${d === 'r' ? 'English…' : 'Deutsch…'}" lang="${d === 'r' ? 'en' : 'de'}"><button class="btn primary" type="submit">Check</button></form>
+         ${d === 'p' ? `<div class="umlauts">${['ä', 'ö', 'ü', 'ß', 'der', 'die', 'das'].map(x => `<button type="button" data-act="ins" data-v="${x}">${x}</button>`).join('')}</div>` : ''}
+         <button class="btn ghost block sm" data-act="reveal" style="margin-top:8px">I don’t know — show me</button></div>`
+      : `<button class="btn primary big block" data-act="reveal">Show answer</button>`;
+  } else {
+    const rec = sess.chk?.rec;
+    const labels = ['Again', 'Hard', 'Good', 'Easy'];
+    bottom = `<div class="grades">${labels.map((l, i) => `<button class="g${i + 1} ${rec === i + 1 ? 'rec' : ''}" data-act="grade" data-g="${i + 1}"><span class="gl">${l}</span><span class="gi">${previewIvl(c, i + 1)}</span></button>`).join('')}</div>`;
+  }
+  v.innerHTML = top(`<div class="prog"><i style="width:${pct}%"></i></div>
+      <div class="s-counts"><span class="new">${cls === 'new' ? `<u>${nN}</u>` : nN}</span><span class="learn">${cls === 'learn' ? `<u>${nL}</u>` : nL}</span><span class="due">${cls === 'due' ? `<u>${nR}</u>` : nR}</span></div>
+      <button class="icon-btn" data-act="undo" aria-label="Undo" ${sess.undo ? '' : 'disabled'}>${ICON.undo}</button>`)
+    + `<div class="card-wrap">${card}</div><div class="bottom">${bottom}</div>`;
+  sess.fresh = false;
+  const inp = $('#ans'); if (inp) inp.focus({ preventScroll: true });
+}
+
+/* ================= ADD ================= */
+function formHTML(w = {}) {
+  const art = w.art || '', lvl = w.lvl || S.lastLevel || 'A1';
+  return `<div class="wform" data-art="${art}" data-lvl="${lvl}">
+    <label class="lbl">German</label>
+    <div class="seg arts">${['', 'der', 'die', 'das'].map(a => `<button type="button" class="${a} ${art === a ? 'on' : ''}" data-act="pick-art" data-v="${a}">${a || '—'}</button>`).join('')}</div>
+    <input class="inp serif" name="de" placeholder="Hund" value="${esc(w.de)}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" lang="de">
+    <input class="inp" name="pl" placeholder="Plural (optional) — die Hunde" value="${esc(w.pl)}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" lang="de">
+    <label class="lbl">English</label>
+    <input class="inp" name="en" placeholder="dog" value="${esc(w.en)}" autocomplete="off" autocapitalize="off">
+    <label class="lbl">Example sentence <span>· optional, but it helps a lot</span></label>
+    <textarea class="inp" name="ex" rows="2" placeholder="Der Hund schläft auf dem Sofa." lang="de" autocapitalize="sentences">${esc(w.ex)}</textarea>
+    <label class="lbl">Level</label>
+    <div class="seg lvls">${LEVELS.map(l => `<button type="button" style="--c:var(--${l})" class="${lvl === l ? 'on' : ''}" data-act="pick-lvl" data-v="${l}">${l}</button>`).join('')}</div>
+  </div>`;
+}
+function readForm(root) {
+  const f = $('.wform', root); const g = n => $(`[name=${n}]`, f).value.trim();
+  let de = g('de'), art = f.dataset.art;
+  const sp = splitArt(de); if (sp.art) { de = sp.de; if (!art) art = sp.art; }
+  return { de, art, pl: g('pl') || sp.pl, en: g('en'), ex: g('ex'), lvl: f.dataset.lvl };
+}
+function renderAdd(v) {
+  v.innerHTML = `<h2>Add a word</h2><div class="card-panel">${formHTML()}
+      <button class="btn primary big block" data-act="save-word" style="margin-top:18px">Add word</button></div>
+    <h3>Bulk import</h3><div class="card-panel" style="padding-top:12px">
+      <p class="hintline">One word per line. Paste a <b>Quizlet export</b> (tab-separated) or type:<br>
+      <code>der Hund, die Hunde = dog</code><br><code>gehen - to go - A1 - Wir gehen nach Hause.</code></p>
+      <textarea class="inp" id="bulk" rows="6" placeholder="die Katze = cat&#10;schnell = fast" style="margin-top:10px;font-family:var(--serif)" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+      <p class="hintline">Lines without a level get the level selected above (${esc(S.lastLevel)}).</p>
+      <button class="btn block" data-act="bulk" style="margin-top:12px">Import lines</button></div>`;
+}
+function saveNewWord() {
+  const v = $('#view'); const w = readForm(v);
+  if (!w.de || !w.en) { toast('German and English are both needed'); return; }
+  if (S.words.some(x => dupKey(x) === dupKey(w)) && !confirm(`“${deFull(w)}” is already in your list. Add anyway?`)) return;
+  addWord(w); S.lastLevel = w.lvl; save();
+  toast(`Added · ${deFull(w)}`);
+  renderAdd(v); $('.wform', v).dataset.lvl = w.lvl;
+  $('[name=de]', v).focus();
+}
+function bulkImport(text, lvl) {
+  const have = new Set(S.words.map(dupKey)); let added = 0, dup = 0, bad = 0;
+  for (const line of text.split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    const w = parseLine(line, lvl); if (!w) { bad++; continue; }
+    if (have.has(dupKey(w))) { dup++; continue; }
+    have.add(dupKey(w)); addWord(w); added++;
+  }
+  save(); return { added, dup, bad };
+}
+
+/* ================= WORDS ================= */
+let wf = { q: '', lvl: 'all', sort: 'new', limit: 200 };
+function renderWords(v) {
+  v.innerHTML = `<h2>Your words <span class="muted" style="font-size:18px">${S.words.length}</span></h2>
+    <div class="search"><input class="inp" id="q" type="search" placeholder="Search German or English…" value="${esc(wf.q)}" autocomplete="off" autocorrect="off" autocapitalize="off">
+    <div class="chips">${['all', ...LEVELS, 'tricky'].map(l => `<button class="chip ${wf.lvl === l ? 'on' : ''}" data-act="wf-lvl" data-v="${l}">${l === 'all' ? 'All' : l === 'tricky' ? '⚠︎ Tricky' : l}</button>`).join('')}
+    <span style="width:8px;flex:none"></span>${[['new', 'Newest'], ['az', 'A–Z'], ['weak', 'Weakest']].map(([k, l]) => `<button class="chip ${wf.sort === k ? 'on' : ''}" data-act="wf-sort" data-v="${k}">${l}</button>`).join('')}</div></div>
+    <div id="list"></div>`;
+  updateList();
+}
+function updateList() {
+  const q = norm(wf.q);
+  let ws = S.words.filter(w => (wf.lvl === 'all' || w.lvl === wf.lvl || (wf.lvl === 'tricky' && lapses(w) >= 3)) && (!q || norm(deFull(w) + ' ' + w.en).includes(q)));
+  if (wf.sort === 'az') ws.sort((a, b) => a.de.localeCompare(b.de, 'de'));
+  else if (wf.sort === 'weak') ws.sort((a, b) => (wordStrength(a) - wordStrength(b)) || (lapses(b) - lapses(a)));
+  else ws.sort((a, b) => b.created - a.created);
+  const shown = ws.slice(0, wf.limit);
+  $('#list').innerHTML = !ws.length ? `<p class="muted" style="text-align:center;padding:30px 0">${S.words.length ? 'No matches.' : 'No words yet — add some in the Add tab.'}</p>`
+    : shown.map(w => { const s = wordStrength(w);
+      return `<div class="wrow" data-act="edit" data-id="${w.id}"><div class="m"><div class="de">${deHTML(w)}</div><div class="en">${esc(w.en)}</div></div>
+        <div class="s">${lvlChip(w.lvl)}<div class="dots">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= s ? 'on' : ''}"></i>`).join('')}</div></div></div>`; }).join('')
+      + (ws.length > shown.length ? `<button class="btn block" data-act="more">Show more (${ws.length - shown.length})</button>` : '');
+}
+function openEdit(id) {
+  const w = getW(id); if (!w) return;
+  const info = dirs().map(d => { const c = S.cards[id + '|' + d]; if (!c) return '';
+    const st = c.s === 'new' ? (unlocked(id, d) ? 'new' : 'locked until DE→EN is learned') : isLearning(c) ? 'learning' : `every ${fmtIvl(c)}, next ${new Date(c.due).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}`;
+    return `<div>${d === 'r' ? 'DE → EN' : 'EN → DE'}: <b>${st}</b>${c.lapses ? ` · forgot ${c.lapses}×` : ''}</div>`; }).join('');
+  openSheet(`<h2 style="margin-top:4px">Edit word</h2><div class="hintline" style="line-height:1.7">${info}</div>${formHTML(w)}
+    <button class="btn primary big block" data-act="save-edit" data-id="${id}" style="margin-top:18px">Save</button>
+    <div class="row-btns" style="margin-top:10px"><button class="btn sm" data-act="reset-word" data-id="${id}">Reset progress</button><button class="btn sm danger" data-act="del-word" data-id="${id}">Delete</button></div>`);
+}
+
+/* ================= STATS ================= */
+function renderStats(v) {
+  const today = dayNum(); const L = todayLog();
+  let rr = 0, rok = 0;
+  for (let i = 0; i < 30; i++) { const l = S.log[dayKey(today - i)]; if (l) { rr += l.rr || 0; rok += l.rok || 0; } }
+  const mastered = S.words.filter(isMastered).length;
+  const ret = rr ? Math.round(rok / rr * 100) + '%' : '—';
+  // forecast
+  const fc = Array(7).fill(0);
+  for (const k in S.cards) { const c = S.cards[k]; if (c.s !== 'review' || !activeKey(k)) continue; const d = Math.max(0, dayNum(c.due) - today); if (d < 7) fc[d]++; }
+  const fmax = Math.max(1, ...fc);
+  const dn = i => i === 0 ? 'Today' : new Date(dayStart(today + i)).toLocaleDateString('en-GB', { weekday: 'short' });
+  // heat
+  const heat = []; let hmax = 1;
+  for (let i = 27; i >= 0; i--) { const n = S.log[dayKey(today - i)]?.rev || 0; heat.push(n); hmax = Math.max(hmax, n); }
+  const sdays = S.lastBackup ? dayNum() - dayNum(S.lastBackup) : null;
+  const backupNote = !S.words.length ? '' : sdays === null ? '<span class="warn">Never backed up</span>' : sdays === 0 ? 'Backed up today' : `<span class="${sdays > 13 ? 'warn' : ''}">Last backup ${sdays} day${sdays === 1 ? '' : 's'} ago</span>`;
+  const set = S.settings;
+  const seg = (k, opts) => `<div class="seg">${opts.map(([val, lab]) => `<button class="${set[k] === val ? 'on' : ''}" data-act="set" data-k="${k}" data-v="${val}">${lab}</button>`).join('')}</div>`;
+  v.innerHTML = `<h2>Progress</h2>
+    <div class="tiles">
+      <div class="tile"><div class="v" style="color:var(--gold2)">${streak()}</div><div class="k">day streak 🔥</div></div>
+      <div class="tile"><div class="v">${L.rev || 0}</div><div class="k">reviews today</div></div>
+      <div class="tile"><div class="v">${S.words.length}</div><div class="k">words total</div></div>
+      <div class="tile"><div class="v">${mastered}</div><div class="k">mastered (21+ days)</div></div>
+      <div class="tile wide"><div class="v">${ret}</div><div class="k">recall rate on reviews · last 30 days ${rr ? '(aim for 85–90%)' : ''}</div></div>
+    </div>
+    <h3>By level</h3>
+    ${LEVELS.map(l => { const ws = S.words.filter(w => w.lvl === l); const n = ws.length || 1;
+      const m = ws.filter(isMastered).length, s = ws.filter(w => isStarted(w) && !isMastered(w)).length;
+      return `<div class="lvrow" style="--c:var(--${l})"><span class="l">${l}</span><div class="stack"><i style="width:${m / n * 100}%;background:var(--${l})"></i><i style="width:${s / n * 100}%;background:var(--${l});opacity:.35"></i></div><span class="n">${m}/${ws.length}</span></div>`; }).join('')}
+    <div class="legend"><span style="--c:var(--text)">mastered</span><span style="--c:rgba(239,234,226,.35)">learning</span><span style="--c:var(--bg3)">not started</span></div>
+    <h3>Reviews coming up</h3>
+    <div class="fc">${fc.map((n, i) => `<div><span>${n}</span><i style="height:${n / fmax * 80}%"></i><span>${dn(i)}</span></div>`).join('')}</div>
+    <h3>Last 4 weeks</h3>
+    <div class="heat">${heat.map(n => `<i style="background:${n ? `rgba(242,181,68,${0.25 + 0.75 * n / hmax})` : 'var(--bg3)'}"></i>`).join('')}</div>
+    <h3>Settings</h3>
+    <div class="card-panel">
+      <div class="setting"><div><div class="t">New cards / day</div><div class="d">20 ≈ 7,000 words a year</div></div>${seg('newPerDay', [[10, '10'], [20, '20'], [30, '30'], [50, '50']])}</div>
+      <div class="setting"><div><div class="t">Answer mode</div><div class="d">Typing is harder but sticks better</div></div>${seg('mode', [['flip', 'Flip'], ['type', 'Type']])}</div>
+      <div class="setting"><div><div class="t">Directions</div><div class="d">Both = DE→EN first, then EN→DE</div></div>${seg('dir', [['both', 'Both'], ['r', 'DE→EN'], ['p', 'EN→DE']])}</div>
+      <div class="setting"><div><div class="t">Auto-pronounce</div><div class="d">Speak German words aloud</div></div><button class="toggle ${set.autoSpeak ? 'on' : ''}" data-act="toggle-speak" aria-label="Auto-pronounce"></button></div>
+      <div class="setting"><div><div class="t">Speech speed</div></div>${seg('rate', [[0.7, 'Slow'], [0.9, 'Normal'], [1.05, 'Fast']])}</div>
+    </div>
+    <h3>Backup · ${backupNote}</h3>
+    <div class="stack-btns">
+      <button class="btn" data-act="export">⤓ Export backup (.json)</button>
+      <button class="btn" data-act="import">⤒ Restore from backup</button>
+      <button class="btn" data-act="export-tsv">Export word list for Quizlet / Anki</button>
+      ${S.words.length ? '' : '<button class="btn" data-act="starter">Load 39 starter words</button>'}
+      <button class="btn danger" data-act="wipe">Delete everything</button>
+    </div>
+    <p class="hintline" style="text-align:center;margin-top:18px">Your words live only on this device. Export a backup now and then (save it to Files / iCloud Drive).</p>`;
+}
+async function shareFile(name, text, mime) {
+  const blob = new Blob([text], { type: mime });
+  try {
+    const file = new File([blob], name, { type: mime });
+    if ((isIOS || matchMedia('(pointer:coarse)').matches) && navigator.canShare && navigator.canShare({ files: [file] })) {
+      await navigator.share({ files: [file], title: name }); return true;
+    }
+  } catch (e) { if (e.name === 'AbortError') return false; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  return true;
+}
+
+/* ================= events ================= */
+const ACT = {
+  tab: el => { tab = el.dataset.tab; if (tab !== 'learn' && sess) sess = null; closeSheet(); render(); },
+  'hide-banner': () => { localStorage.setItem('ws.hideBanner', '1'); render(); },
+  starter: () => { const r = bulkImport(STARTER, 'A1'); toast(`Loaded ${r.added} starter words`); tab = 'learn'; render(); },
+  start: () => startSession(),
+  'extra-new': () => startSession(10),
+  end: () => { sess = null; render(); },
+  reveal: () => { if (S.settings.mode === 'type') reveal($('#ans')?.value || ''); else reveal(); },
+  grade: el => grade(+el.dataset.g),
+  undo: () => undo(),
+  speak: (el, e) => { e.stopPropagation(); speak(el.dataset.text); },
+  ins: el => { const i = $('#ans'); if (!i) return; const v = el.dataset.v; const art = v.length > 1;
+    if (art) i.value = v + ' ' + i.value.replace(/^(der|die|das)\s+/i, ''); else { const p = i.selectionStart ?? i.value.length; i.value = i.value.slice(0, p) + v + i.value.slice(i.selectionEnd ?? p); i.setSelectionRange(p + 1, p + 1); }
+    i.focus(); },
+  'pick-art': el => { const f = el.closest('.wform'); f.dataset.art = el.dataset.v; $$('.arts button', f).forEach(b => b.classList.toggle('on', b === el)); },
+  'pick-lvl': el => { const f = el.closest('.wform'); f.dataset.lvl = el.dataset.v; $$('.lvls button', f).forEach(b => b.classList.toggle('on', b === el)); S.lastLevel = el.dataset.v; save(); },
+  'save-word': () => saveNewWord(),
+  bulk: () => { const t = $('#bulk').value; if (!t.trim()) { toast('Paste some lines first'); return; }
+    const lvl = $('.wform')?.dataset.lvl || S.lastLevel;
+    const r = bulkImport(t, lvl); toast(`Imported ${r.added}${r.dup ? ` · ${r.dup} duplicates skipped` : ''}${r.bad ? ` · ${r.bad} lines unreadable` : ''}`);
+    if (r.added) $('#bulk').value = ''; },
+  'wf-lvl': el => { wf.lvl = el.dataset.v; wf.limit = 200; $$('[data-act=wf-lvl]').forEach(b => b.classList.toggle('on', b === el)); updateList(); },
+  'wf-sort': el => { wf.sort = el.dataset.v; $$('[data-act=wf-sort]').forEach(b => b.classList.toggle('on', b === el)); updateList(); },
+  more: () => { wf.limit += 200; updateList(); },
+  edit: el => openEdit(el.dataset.id),
+  'close-sheet': () => closeSheet(),
+  'save-edit': el => { const w = getW(el.dataset.id); const n = readForm($('#sheetPanel'));
+    if (!n.de || !n.en) { toast('German and English are both needed'); return; }
+    Object.assign(w, n); save(); closeSheet(); render(); toast('Saved'); },
+  'reset-word': el => { if (!confirm('Reset learning progress for this word?')) return; const id = el.dataset.id;
+    S.cards[id + '|r'] = newCard(); S.cards[id + '|p'] = newCard(); save(); closeSheet(); render(); toast('Progress reset'); },
+  'del-word': el => { const w = getW(el.dataset.id); if (!confirm(`Delete “${deFull(w)}”?`)) return;
+    S.words = S.words.filter(x => x.id !== w.id); delete S.cards[w.id + '|r']; delete S.cards[w.id + '|p']; invalidate(); save(); closeSheet(); render(); toast('Deleted'); },
+  set: el => { const k = el.dataset.k; let v = el.dataset.v; if (k === 'newPerDay' || k === 'rate') v = +v; S.settings[k] = v; save(); render(true); },
+  'toggle-speak': () => { S.settings.autoSpeak = !S.settings.autoSpeak; save(); render(true); if (S.settings.autoSpeak) speak('Hallo!'); },
+  export: async () => { const d = new Date().toISOString().slice(0, 10);
+    const ok = await shareFile(`wortschatz-backup-${d}.json`, JSON.stringify(S), 'application/json');
+    if (ok) { S.lastBackup = Date.now(); save(); render(); toast('Backup exported'); } },
+  'export-tsv': () => shareFile('wortschatz-words.txt', S.words.map(w => `${deFull(w)}${w.pl ? ', ' + w.pl : ''}\t${w.en}`).join('\n'), 'text/plain'),
+  import: () => $('#importFile').click(),
+  wipe: () => { if (!confirm('Delete ALL words and progress? This cannot be undone.')) return; if (!confirm('Really? Consider exporting a backup first.')) return;
+    S = defaults(); invalidate(); save(); render(); toast('Everything deleted'); }
+};
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-act]'); if (!el) return;
+  const f = ACT[el.dataset.act]; if (f) f(el, e);
+});
+document.addEventListener('submit', e => {
+  e.preventDefault();
+  if (e.target.dataset.form === 'check') reveal($('#ans').value);
+});
+document.addEventListener('input', e => {
+  if (e.target.id === 'q') { wf.q = e.target.value; wf.limit = 200; updateList(); }
+  // typing "der Hund" selects the article button automatically
+  if (e.target.name === 'de') {
+    const m = e.target.value.match(/^(der|die|das)\s+(\S.*)$/i); const f = e.target.closest('.wform');
+    if (m && f) { e.target.value = m[2]; f.dataset.art = m[1].toLowerCase(); $$('.arts button', f).forEach(b => b.classList.toggle('on', b.dataset.v === f.dataset.art)); }
+  }
+});
+document.addEventListener('keydown', e => {
+  if (!sess || tab !== 'learn' || !sess.cur || !$('#sheet').classList.contains('hidden')) return;
+  const typing = e.target.tagName === 'INPUT';
+  if (!sess.revealed) {
+    if (!typing && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); ACT.reveal(); }
+  } else {
+    if (/^[1-4]$/.test(e.key)) grade(+e.key);
+    else if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); grade(sess.chk?.rec || 3); }
+  }
+  if (!typing && (e.key === 'z' || e.key === 'u') && sess.undo) undo();
+});
+$('#importFile').addEventListener('change', async e => {
+  const file = e.target.files[0]; e.target.value = ''; if (!file) return;
+  try {
+    const d = JSON.parse(await file.text());
+    if (!d || !Array.isArray(d.words) || typeof d.cards !== 'object') throw new Error('bad');
+    if (!confirm(`Restore ${d.words.length} words from this backup? Your current list (${S.words.length} words) will be replaced.`)) return;
+    S = Object.assign(defaults(), d); S.settings = Object.assign(defaults().settings, d.settings);
+    S.words.forEach(ensureCards); invalidate(); save(); render(); toast(`Restored ${S.words.length} words`);
+  } catch (err) { toast('That file is not a Wortschatz backup'); }
+});
+// refresh the home screen when the app comes back to the foreground (due counts change over time)
+document.addEventListener('visibilitychange', () => { if (!document.hidden && !sess && tab === 'learn') render(); });
+
+/* ================= icon, storage, offline ================= */
+navigator.storage?.persist?.().catch(() => {});
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+render();
+</script>
+</body>
+</html>

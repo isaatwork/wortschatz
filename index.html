@@ -12,6 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="grammar.css">
 <style>
 :root{
   --bg:#0e0f13;--bg2:#15171e;--bg3:#1c1f28;--line:#282c38;--text:#efeae2;--muted:#8d91a0;
@@ -271,9 +272,9 @@ mark{background:linear-gradient(transparent 58%,rgba(242,181,68,.55) 58%);color:
   </header>
   <main id="view"></main>
   <nav class="tabs">
-    <button data-tab="learn" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="15" rx="3"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg>Learn</button>
+    <button data-tab="grammar" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="13" width="6" height="7" rx="1.5"/><rect x="9" y="13" width="6" height="7" rx="1.5"/><rect x="16" y="13" width="6" height="7" rx="1.5"/><rect x="5.5" y="4" width="6" height="7" rx="1.5"/><rect x="12.5" y="4" width="6" height="7" rx="1.5"/></svg>Satzbau</button>
+    <button data-tab="learn" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="15" rx="3"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg>Cards</button>
     <button data-tab="course" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>Course</button>
-    <button data-tab="add" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Add</button>
     <button data-tab="words" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>Words</button>
     <button data-tab="stats" data-act="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Stats</button>
   </nav>
@@ -282,6 +283,8 @@ mark{background:linear-gradient(transparent 58%,rgba(242,181,68,.55) 58%);color:
 <div id="toast"></div>
 <input type="file" id="importFile" accept=".json,application/json" hidden>
 
+<script src="grammar.js"></script>
+<script src="grammar/lessons-a2.js"></script>
 <script>
 'use strict';
 /* ================= helpers ================= */
@@ -305,12 +308,14 @@ const ICON = {
 const defaults = () => ({
   v: 1, words: [], cards: {}, log: {}, lastBackup: 0, lastLevel: 'A1',
   settings: { newPerDay: 20, mode: 'flip', dir: 'both', autoSpeak: true, rate: 0.9 },
-  course: { on: false, start: 'A1', added: {} }
+  course: { on: false, start: 'A1', added: {} },
+  gram: { cards: {}, done: {}, gloss: true }
 });
 function fromSaved(d) {
   const x = Object.assign(defaults(), d);
   x.settings = Object.assign(defaults().settings, d.settings);
   x.course = Object.assign(defaults().course, d.course);
+  x.gram = Object.assign(defaults().gram, d.gram);
   return x;
 }
 let S = load();
@@ -593,7 +598,7 @@ const clozeEx = s => esc(s).replace(/\[([^\]]+)\]/g, (m, x) => `<span class="bla
 const bracketForm = s => (String(s || '').match(/\[([^\]]+)\]/) || [])[1] || '';
 
 /* ================= UI plumbing ================= */
-let tab = 'learn', sess = null;
+let tab = 'grammar', sess = null;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2200); }
 const sheetOpen = () => !$('#sheet').classList.contains('hidden');
 function openSheet(html) {
@@ -639,14 +644,15 @@ const lvlChip = l => `<span class="lvl" style="--c:var(--${l})">${l}</span>`;
 const deHTML = w => (w.art ? `<span class="art art-${w.art}">${w.art}</span> ` : '') + esc(w.de);
 
 function render(keepScroll) {
-  const inSess = !!sess && tab === 'learn';
+  const inSess = (!!sess && tab === 'learn') || (!!gs && tab === 'grammar');
   document.body.classList.toggle('in-session', inSess);
   $$('nav.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
   const n = streak(); const st = $('#streak');
   st.className = 'streak' + (n ? '' : ' zero'); st.innerHTML = ICON.flame + n;
   st.title = n + '-day streak';
   const v = $('#view'); const y = v.scrollTop; v.className = '';
-  if (tab === 'learn') inSess ? renderSession(v) : renderHome(v);
+  if (tab === 'grammar') renderGrammar(v);
+  else if (tab === 'learn') inSess ? renderSession(v) : renderHome(v);
   else if (tab === 'course') renderCourse(v);
   else if (tab === 'add') renderAdd(v);
   else if (tab === 'words') renderWords(v);
@@ -976,7 +982,7 @@ function bulkImport(text, lvl) {
 /* ================= WORDS ================= */
 let wf = { q: '', lvl: 'all', sort: 'new', limit: 200 };
 function renderWords(v) {
-  v.innerHTML = `<h2>Your words <span class="muted" style="font-size:18px">${S.words.length}</span></h2>
+  v.innerHTML = `<div style="display:flex;align-items:center;justify-content:space-between"><h2>Your words <span class="muted" style="font-size:18px">${S.words.length}</span></h2><button class="btn primary sm" data-act="tab" data-tab="add">+ Add</button></div>
     <div class="search"><input class="inp" id="q" type="search" placeholder="Search German or English…" value="${esc(wf.q)}" autocomplete="off" autocorrect="off" autocapitalize="off">
     <div class="chips">${['all', ...LEVELS, 'tricky'].map(l => `<button class="chip ${wf.lvl === l ? 'on' : ''}" data-act="wf-lvl" data-v="${l}">${l === 'all' ? 'All' : l === 'tricky' ? '⚠︎ Tricky' : l}</button>`).join('')}
     <span style="width:8px;flex:none"></span>${[['new', 'Newest'], ['az', 'A–Z'], ['weak', 'Weakest']].map(([k, l]) => `<button class="chip ${wf.sort === k ? 'on' : ''}" data-act="wf-sort" data-v="${k}">${l}</button>`).join('')}</div></div>
@@ -1074,7 +1080,7 @@ async function shareFile(name, text, mime) {
 
 /* ================= events ================= */
 const ACT = {
-  tab: el => { tab = el.dataset.tab; if (el.dataset.lvl) courseLvl = el.dataset.lvl; if (tab !== 'learn' && sess) sess = null; closeSheet(); render(); },
+  tab: el => { if (tab === 'grammar' && el.dataset.tab === 'grammar') { gs = null; gview = null; } tab = el.dataset.tab; if (el.dataset.lvl) courseLvl = el.dataset.lvl; if (tab !== 'learn' && sess) sess = null; closeSheet(); render(); },
   'hide-banner': () => { localStorage.setItem('ws.hideBanner', '1'); render(); },
   'course-start': async el => { S.course.on = true; S.course.start = el.dataset.v; courseLvl = el.dataset.v; save(); await loadCourse(); tab = 'learn'; render();
     toast(courseState === 'ready' ? `Course on — starting at ${el.dataset.v}` : 'Course will load when you’re online'); },
@@ -1135,6 +1141,7 @@ const ACT = {
   wipe: () => { if (!confirm('Delete ALL words and progress? This cannot be undone.')) return; if (!confirm('Really? Consider exporting a backup first.')) return;
     S = defaults(); invalidate(); save(); render(); toast('Everything deleted'); }
 };
+Object.assign(ACT, GACT);
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
   const f = ACT[el.dataset.act]; if (f) f(el, e);

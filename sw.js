@@ -1,6 +1,7 @@
 // Offline support: network first (so updates arrive), cached copy when offline.
-const CACHE = 'wortschatz-v2';
+const CACHE = 'wortschatz-v3';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-512.png',
+  'grammar.js', 'grammar.css', 'grammar/lessons-a2.js',
   'course/a1.txt', 'course/a2.txt', 'course/b1.txt', 'course/b2.txt', 'course/c1.txt'];
 
 self.addEventListener('install', e => {

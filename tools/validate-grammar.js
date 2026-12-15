@@ -8,7 +8,7 @@ const files = fs.readdirSync(path.join(root, 'grammar')).filter(f => f.endsWith(
 for (const f of files) vm.runInContext(fs.readFileSync(path.join(root, 'grammar', f), 'utf8'), ctx, { filename: f });
 const ROLES = 'S V VE VF A D G P T K M L N C J Q R X'.split(' ');
 const parse = s => s.split(' / ').map(b => { const m = b.trim().match(/^(.*?)(?:=(.*?))?:([A-Z]{1,2})$/); return m ? { t: m[1].trim(), g: m[2], r: m[3] } : null; });
-const norm = s => s.toLowerCase().replace(/^\^/, '').trim();
+const norm = s => s.toLowerCase().replace(/^,\s*/, '').replace(/^\^/, '').trim();
 let problems = 0, nEx = 0; const ids = new Set(), nums = new Set();
 const bad = (where, msg) => { problems++; console.log(`✗ ${where}: ${msg}`); };
 function checkSentence(where, s) {
@@ -16,7 +16,7 @@ function checkSentence(where, s) {
   const bl = parse(s);
   if (bl.some(b => !b)) return bad(where, `unparseable block in "${s}"`);
   bl.forEach(b => { if (!ROLES.includes(b.r)) bad(where, `unknown role ${b.r} in "${s}"`); if (!b.g) bad(where, `block "${b.t}" has no gloss`); });
-  const vs = bl.filter(b => b.r === 'V').length; if (vs > 1) bad(where, `more than one V in "${s}"`);
+  const vs = bl.filter(b => b.r === 'V').length; const joins = bl.filter(b => b.r === 'C' || /^,/.test(b.t)).length; if (vs > 1 + joins) bad(where, `more than one V in "${s}"`);
   if (bl.some(b => b.r === 'J') && !bl.some(b => b.r === 'VF')) bad(where, `J without VF in "${s}"`);
   return bl;
 }

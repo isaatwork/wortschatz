@@ -84,6 +84,25 @@ const TOOLS = {
   treppe: { icon: '🪜', name: 'Die Satztreppe', tag: 'build a sentence step by step', body: `
     <p>Start tiny, add one piece at a time, and watch which parts move. (The same idea as the Michel Thomas method: build, don’t memorise.)</p>
     <p class="ex">Ich gehe.<br>Ich gehe nach Hause.<br>Ich gehe heute früh nach Hause.<br>Heute gehe ich früh nach Hause.<br>Heute muss ich früh nach Hause gehen.<br>…, weil ich heute früh nach Hause gehen muss.</p>` },
+  signal: { icon: '🚦', name: 'Die Signal-Regel', tag: 'adjective endings in one rule', body: `
+    <p>German wants to show gender and case <b>once</b> before a noun — like a signal.</p>
+    <p><b>The article shows it</b> (der, die, das, den, dem…) → the adjective relaxes: just <b>-e</b> or <b>-en</b>.<br><span class="ex">der neu<b>e</b> Kollege · den neu<b>en</b> Kollegen · mit der neu<b>en</b> Kollegin</span></p>
+    <p><b>The article is silent</b> (ein Mann / ein Kind look the same) → the adjective shows the signal: <span class="ex">ein neu<b>er</b> Laptop · ein neu<b>es</b> Handy</span></p>
+    <p><b>No article at all</b> → the adjective does the article’s job: <span class="ex">schwarz<b>er</b> Kaffee · mit freundlich<b>en</b> Grüßen · bei schlecht<b>em</b> Wetter</span></p>
+    <p>After der/die/das the ending is <b>-e</b> only in the five “easy” spots (Nominativ der/die/das, Akkusativ die/das) — <b>-en</b> everywhere else.</p>` },
+  werden: { icon: '🔀', name: 'werden: 3 Jobs', tag: 'become · future · passive', body: `
+    <p><b>werden</b> is the busiest verb in German. Look at what stands at the end of the sentence to know which job it has:</p>
+    <p><b>1. alone / + noun or adjective → become</b><br><span class="ex">Ich <b>werde</b> Ingenieur. · Es <b>wird</b> kalt.</span></p>
+    <p><b>2. + infinitive → future</b><br><span class="ex">Ich <b>werde</b> dich morgen <b>anrufen</b>.</span></p>
+    <p><b>3. + Partizip II → passive</b><br><span class="ex">Das Auto <b>wird</b> gerade <b>repariert</b>.</span></p>
+    <p>And <b>würde</b> + infinitive = <i>would</i> (Konjunktiv II): <span class="ex">Ich <b>würde</b> gern <b>kommen</b>.</span></p>` },
+  redemittel: { icon: '🎤', name: 'Redemittel für die Prüfung', tag: 'ready-made frames for B1', body: `
+    <p>The B1 exam (Goethe / telc / DTZ) rewards <b>clear frames</b>. Learn these and only change the content:</p>
+    <p><b>Opinion:</b> <span class="ex">Meiner Meinung nach <b>ist</b> … · Ich bin der Meinung, dass … <b>ist</b>. · Ich finde es wichtig, … zu …</span></p>
+    <p><b>Pro & contra:</b> <span class="ex">Einerseits <b>ist</b> …, andererseits <b>gibt</b> es … · Ein Vorteil ist, dass … · Ein Nachteil ist, dass …</span></p>
+    <p><b>Experience:</b> <span class="ex">In meinem Heimatland <b>ist</b> das anders. · Ich habe die Erfahrung gemacht, dass …</span></p>
+    <p><b>Letters:</b> <span class="ex">Sehr geehrte Damen und Herren, · ich schreibe Ihnen, weil … · Könnten Sie mir bitte mitteilen, ob …? · Mit freundlichen Grüßen</span></p>
+    <p>Notice: every frame is just V2, a verb kicker or a zu-infinitive — the same rules from this course.</p>` },
   chunks: { icon: '🧩', name: 'Chunks', tag: 'learn phrases, not words', body: `
     <p>Fluent speakers don’t build every sentence from scratch — they reuse <b>chunks</b>: <i>Ich hätte gern…, Kann ich kurz…?, Es tut mir leid, dass…</i></p>
     <p>Learn a chunk once, understand <i>why</i> it is built like that, then swap the pieces: <span class="ex">Ich muss leider <b>früher gehen</b> → Ich muss leider <b>den Termin absagen</b>.</span></p>` }
@@ -101,7 +120,8 @@ const COMMA_C = new Set(['aber', 'sondern', 'denn', 'doch']);
 function gText(blocks, end = '.') {
   let out = '';
   blocks.forEach((b, k) => {
-    let t = b.t.replace(/^\^/, '');
+    let t = bt(b);
+    if (k > 0 && /^,/.test(b.t)) { out += ', ' + t; return; }
     if (k > 0) {
       const prev = blocks[k - 1];
       const comma = (b.r === 'J' && prev.r !== 'C') || (b.r === 'C' && COMMA_C.has(t.toLowerCase())) || (prev.r === 'VF' && b.r !== 'J' && b.r !== 'C' && k < blocks.length);
@@ -112,7 +132,9 @@ function gText(blocks, end = '.') {
   out = out.charAt(0).toUpperCase() + out.slice(1);
   return out + (/[.?!]$/.test(out) ? '' : end);
 }
-const tileText = (b, first) => { const t = b.t.replace(/^\^/, ''); return first && !b.t.startsWith('^') ? t.charAt(0).toLowerCase() + t.slice(1) : t; };
+// block text without the markers: leading "," (comma before it) and "^" (keep capital letter)
+function bt(b) { return b.t.replace(/^,\s*/, '').replace(/^\^/, ''); }
+const tileText = (b, first) => { const t = bt(b); return first && !b.t.startsWith('^') ? t.charAt(0).toLowerCase() + t.slice(1) : t; };
 const gNorm = s => String(s).toLowerCase().replace(/[.,!?;:„“"']/g, '').replace(/\s+/g, ' ').trim();
 
 // split into units: a whole verb-kicker clause counts as one unit (it can fill position 1)
@@ -124,13 +146,15 @@ function gUnits(blocks) {
   }
   return units;
 }
+// units that stand before position 1: ADUSO words, and a „je …“ clause (je mehr …, desto …)
+const gZero = u => (u.length === 1 && u[0].r === 'C') || (u[0].r === 'J' && /^je$/i.test(bt(u[0])));
 // position labels for the main clause: 0, 1, 2, Ende
 function gPositions(blocks) {
   const lab = new Array(blocks.length).fill('');
   const units = gUnits(blocks); let pos = 0, idx = 0;
   const vUnit = units.findIndex(u => u.length === 1 && u[0].r === 'V');
   units.forEach((u, ui) => {
-    const isC = u.length === 1 && u[0].r === 'C' && pos === 0 && ui < vUnit;
+    const isC = gZero(u) && pos === 0 && ui < vUnit;
     if (isC) lab[idx] = '0';
     else { pos++; if (vUnit >= 0 && ui === vUnit) lab[idx] = String(pos); else if (pos === 1 && vUnit > ui) lab[idx] = '1'; }
     u.forEach((b, j) => { if (b.r === 'VF') lab[idx + j] = 'Ende'; });
@@ -147,7 +171,7 @@ function gSentenceHTML(str, opts = {}) {
   const gloss = S.gram.gloss !== false;
   const chips = blocks.map((b, k) => {
     const R = ROLES[b.r] || ROLES.X;
-    return `<button class="blk r-${b.r}" data-act="g-blk" data-r="${b.r}" data-t="${esc(b.t.replace(/^\^/, ''))}">${lab[k] ? `<em>${lab[k]}</em>` : ''}<i>${R.n}</i><b>${esc(k === 0 ? cap(b.t.replace(/^\^/, '')) : b.t.replace(/^\^/, ''))}</b>${gloss && b.g ? `<u>${esc(b.g)}</u>` : ''}</button>`;
+    return `<button class="blk r-${b.r}" data-act="g-blk" data-r="${b.r}" data-t="${esc(bt(b))}">${lab[k] ? `<em>${lab[k]}</em>` : ''}<i>${R.n}</i><b>${esc(k === 0 ? cap(bt(b)) : bt(b))}</b>${gloss && b.g ? `<u>${esc(b.g)}</u>` : ''}</button>`;
   }).join('');
   const txt = gText(blocks, end);
   return `<div class="sent"><div class="blks">${chips}</div>
@@ -311,7 +335,7 @@ function gDiagnose(placed, c) {
   const real = placed.filter(t => !t.b.extra).map(t => t.b);
   if (real.length < target.length) { msgs.push(`Some blocks are still missing — every block is needed.`); return msgs; }
   const tu = gUnits(target), uu = gUnits(real);
-  const vIdx = units => { let p = 0; for (let k = 0; k < units.length; k++) { const u = units[k]; if (u.length === 1 && u[0].r === 'C' && p === 0) continue; if (u.length === 1 && u[0].r === 'V') return p; p++; } return -1; };
+  const vIdx = units => { let p = 0; for (let k = 0; k < units.length; k++) { const u = units[k]; if (gZero(u) && p === 0) continue; if (u.length === 1 && u[0].r === 'V') return p; p++; } return -1; };
   const tv = vIdx(tu), uv = vIdx(uu); const vb = target.find(b => b.r === 'V');
   if (vb && tv !== uv) {
     if (tv === 1) msgs.push(`<b>V2-Regel:</b> the conjugated verb <b>„${esc(vb.t)}“</b> must be the <b>2nd block</b> of the main clause. ${uv === 0 ? 'Starting with the verb makes it a yes/no question or a command.' : 'Whatever stands in position 1, the verb comes right after it — the subject then moves behind the verb.'}`);
